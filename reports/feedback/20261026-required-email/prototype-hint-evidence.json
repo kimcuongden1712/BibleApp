@@ -1,0 +1,19 @@
+{
+  "source_filename": "ngoi-loi-prototype.html",
+  "source_sha256": "94548deee2f09354ae76ffe4ba360d3aa5fa08022fb5f08dde89f587e6b640fe",
+  "repository_prototype_overwritten": false,
+  "helper_copy": "Chạm vào câu để lưu dấu trang, hoặc chọn “Lưu câu”.",
+  "styles": [
+    "#nl-mockup .nl-reading-hint{font:13px/1.5 \"Segoe UI\",Arial,sans-serif;color:var(--nl-muted);padding:10px 12px;border-radius:10px;background:var(--nl-soft);margin:0 0 20px;display:flex;gap:8px;align-items:flex-start}",
+    "#nl-mockup .nl-reading-hint svg{width:16px;height:16px;margin-top:2px}",
+    "#nl-mockup .nl-reading-hint>span{flex:1;min-width:0}",
+    "#nl-mockup .nl-reading-hint .nl-icon-button{margin:-8px -10px -8px -2px}"
+  ],
+  "behavior_evidence": [
+    "  function snapshot(c) { return { tab: c.tab, bookId: c.bookId, chapter: c.chapter, verse: c.verse, readerOffset: c.readerOffset, focusedVerse: c.focusedVerse, searchScroll: c.searchScroll, font: c.font, theme: c.theme, query: '', fold: c.fold, saved: [...c.saved], hintDismissed: Boolean(c.hintDismissed) }; }",
+    "    commitPatch({ saved, hintDismissed: true }, { failure: has ? 'Chưa bỏ được dấu trang. Dấu trang cũ vẫn được giữ; hãy thử lại.' : 'Chưa lưu được dấu trang này. Nội dung câu vẫn ở đây; hãy thử lại.', success: has ? 'Đã bỏ dấu trang' : 'Đã lưu dấu trang trên thiết bị', onSuccess: () => { closeSheet(); render(); } });",
+    "    else if (a === 'dismiss-reading-hint') commitPatch({ hintDismissed: true }, { failure: 'Chưa lưu được tùy chọn ẩn hướng dẫn. Bạn có thể thử lại.', onSuccess: render });"
+  ],
+  "observed_layout": "soft rounded background;bookmark icon;copy;X labelled Ẩn hướng dẫn lưu câu",
+  "inspection": "HTML/CSS/source read;not Android screenshot or proprietary tooling dependency"
+}

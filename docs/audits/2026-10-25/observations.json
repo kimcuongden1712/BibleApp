@@ -1,0 +1,1673 @@
+{
+  "captured_at_utc": "2026-10-25T09:04:50.561405+00:00",
+  "scope": "Stage 1/2 audit only; no consolidation, approval, build or test execution.",
+  "root": "D:\\2.Git\\BibleApp",
+  "audit_directory": "D:\\2.Git\\BibleApp\\docs\\audits\\2026-10-25",
+  "original_file_count": 88,
+  "original_files": {
+    "design/assets/lucide-LICENSE": {
+      "size_bytes": 3208,
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "modified_at_utc": "2026-10-25T01:35:59.689703+00:00",
+      "utf8_valid": true,
+      "character_count": 3208,
+      "line_count": 43,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/assets/lucide.min.js": {
+      "size_bytes": 397450,
+      "sha256": "ab85225ecc1daa2033607856f03dd2dabcbc08e2d260a5b97e17c690aa929766",
+      "modified_at_utc": "2026-10-25T01:35:59.687703+00:00",
+      "utf8_valid": true,
+      "character_count": 397450,
+      "line_count": 12,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/audit/search-empty-review.png": {
+      "size_bytes": 30719,
+      "sha256": "a9262f87a69578bea63cccddb5c957c5b2e5d1cbb60bf9c5f5ef0749ebd2ae30",
+      "modified_at_utc": "2026-10-25T00:04:31.152061+00:00",
+      "image_format": "JPEG",
+      "dimensions": [
+        815,
+        816
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false,
+      "filename_format_mismatch": true
+    },
+    "design/figma-foundations.json": {
+      "size_bytes": 7526,
+      "sha256": "9cf7f78e0b0c373c29f888633ca3d3f62f598b7ff2aa0effb9c15dd37c6a6707",
+      "modified_at_utc": "2026-10-24T18:05:08.831208+00:00",
+      "utf8_valid": true,
+      "character_count": 7526,
+      "line_count": 353,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/figma-handoff.json": {
+      "size_bytes": 3968,
+      "sha256": "3bd16ec87f34638c09bc4d65bec8aa8e382d389fb6121a4c9650c8b9f52e2c6b",
+      "modified_at_utc": "2026-10-25T00:40:10.174080+00:00",
+      "utf8_valid": true,
+      "character_count": 3968,
+      "line_count": 103,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/figma-icons.json": {
+      "size_bytes": 7035,
+      "sha256": "90efea84151c4bd3b99a6d2d458bad61c1a78c5f89dd5871ef356f0565298c52",
+      "modified_at_utc": "2026-10-24T18:04:30.732717+00:00",
+      "utf8_valid": true,
+      "character_count": 7035,
+      "line_count": 23,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/figma-prototype-state.json": {
+      "size_bytes": 14723,
+      "sha256": "23553f558e59e4fc8d7d571335e2e2030807e5a1e75b26134d2b1a5905ffc723",
+      "modified_at_utc": "2026-10-24T18:17:33.754737+00:00",
+      "utf8_valid": true,
+      "character_count": 14723,
+      "line_count": 1069,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/figma-revision-attempt.json": {
+      "size_bytes": 1622,
+      "sha256": "79ec0191e844792d1da3e1b8720c97168ab98e0fe2c89ddbda7fb7282cd1f51e",
+      "modified_at_utc": "2026-10-25T00:40:10.183082+00:00",
+      "utf8_valid": true,
+      "character_count": 1622,
+      "line_count": 41,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/figma-screens.json": {
+      "size_bytes": 53595,
+      "sha256": "6bd9eef0cf26807c7110a5861a84628ed19292fdf2b31a6e4e4d30389bd85060",
+      "modified_at_utc": "2026-10-24T18:10:48.085929+00:00",
+      "utf8_valid": true,
+      "character_count": 53202,
+      "line_count": 2783,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/mockup-overview.png": {
+      "size_bytes": 704198,
+      "sha256": "08cab0e76eb3807c92a9287b97de8f7ac2daab0fccb0d2097249c61541736243",
+      "modified_at_utc": "2026-10-25T01:38:15.277876+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        1752,
+        1910
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation Visually viewed as a stored image by peer UX audit agent; not rerendered, not a live Figma canvas or native acceptance test.",
+      "visually_reviewed_during_audit": true
+    },
+    "design/prototype-app.js": {
+      "size_bytes": 41277,
+      "sha256": "ff24f1ed06e26a9a7730525788e91464017bc480fa6c33cf4ad768d8bcfe27a1",
+      "modified_at_utc": "2026-10-25T01:35:57.776155+00:00",
+      "utf8_valid": true,
+      "character_count": 39772,
+      "line_count": 313,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/prototype-data.js": {
+      "size_bytes": 26849,
+      "sha256": "2fecf4144aca926e6833a642693d9e0d7b2071c12ec4bf03684ce3b74daf294e",
+      "modified_at_utc": "2026-10-24T17:58:57.791617+00:00",
+      "utf8_valid": true,
+      "character_count": 22486,
+      "line_count": 1,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/prototype-data.json": {
+      "size_bytes": 26825,
+      "sha256": "55a082c9d8b214a35079be32c9cdddf71fd4892f9e7762d9199a347127b253db",
+      "modified_at_utc": "2026-10-24T17:58:57.790617+00:00",
+      "utf8_valid": true,
+      "character_count": 22462,
+      "line_count": 1,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/prototype-failure-qa.json": {
+      "size_bytes": 856,
+      "sha256": "254158465a2645107d56cf1569b3be9b38b692abda27f2a90d1a619ce1c083d6",
+      "modified_at_utc": "2026-10-25T01:36:54.750676+00:00",
+      "utf8_valid": true,
+      "character_count": 856,
+      "line_count": 18,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/prototype-fragment.html": {
+      "size_bytes": 28871,
+      "sha256": "6887697d8038941ec029694f7711f6e836f4e6776f7a0725a8efdca99a450529",
+      "modified_at_utc": "2026-10-25T01:35:56.374315+00:00",
+      "utf8_valid": true,
+      "character_count": 28759,
+      "line_count": 178,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/prototype-qa.json": {
+      "size_bytes": 3402,
+      "sha256": "e74e39f07d74786cb8d0f7c821f3da433679e98a20c49c053616710d8618d2c1",
+      "modified_at_utc": "2026-10-25T01:36:46.796084+00:00",
+      "utf8_valid": true,
+      "character_count": 3402,
+      "line_count": 97,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/prototype-shell.html": {
+      "size_bytes": 1406,
+      "sha256": "e03e873559aab374f34ccc64ffbeef404f24e2aaab69012dad8116cb5013bbfa",
+      "modified_at_utc": "2026-10-25T00:39:37.105672+00:00",
+      "utf8_valid": true,
+      "character_count": 1400,
+      "line_count": 12,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/prototype.html": {
+      "size_bytes": 98683,
+      "sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "modified_at_utc": "2026-10-25T01:35:59.686703+00:00",
+      "utf8_valid": true,
+      "character_count": 92697,
+      "line_count": 508,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/README.md": {
+      "size_bytes": 4819,
+      "sha256": "c35a3705d78aaf07de1dd2d94126e2e296f37f48d3112961e2ff1d13e4ed9486",
+      "modified_at_utc": "2026-10-25T01:37:56.252010+00:00",
+      "utf8_valid": true,
+      "character_count": 3891,
+      "line_count": 37,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "design/screens/01-reader.png": {
+      "size_bytes": 60016,
+      "sha256": "5122f35708d87c5b5ae7652bbe51e0080dbc0f4c40936b71c49e4981ad07eb4d",
+      "modified_at_utc": "2026-10-25T01:38:13.456464+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/02-picker.png": {
+      "size_bytes": 34361,
+      "sha256": "1ce1bea82ccb5a1494cc597c4a540ca1e380926b997476a99202172960cc1def",
+      "modified_at_utc": "2026-10-25T01:38:13.644237+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/03-search.png": {
+      "size_bytes": 47907,
+      "sha256": "edbad6225f2187f944a473b2166c6f59fc02f9f52ab30f320a874b951bb9fe4f",
+      "modified_at_utc": "2026-10-25T01:38:13.853503+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/04-saved.png": {
+      "size_bytes": 34696,
+      "sha256": "e89e9b419d1942cf4a572d886002b803c18b0149cfa52392ae6ac763f22e225b",
+      "modified_at_utc": "2026-10-25T01:38:14.007583+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/05-appearance.png": {
+      "size_bytes": 42926,
+      "sha256": "4ec20373021426f83bae0c6ee398a879e7be5b73becc05d1bc10ecfa2f06fdb8",
+      "modified_at_utc": "2026-10-25T01:38:14.193613+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/06-reader-dark.png": {
+      "size_bytes": 65207,
+      "sha256": "9bb1f97e12f48f3ae2ec7c8cf522faec94b64cf2635391b5b0ee7761530c047d",
+      "modified_at_utc": "2026-10-25T01:38:14.353603+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/07-search-empty.png": {
+      "size_bytes": 31259,
+      "sha256": "cf8c4def7bb947e4fcf1e265a9b2e0cc6fed170f663de4d78bf9ff427cbec0ac",
+      "modified_at_utc": "2026-10-25T01:38:14.534977+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/08-settings.png": {
+      "size_bytes": 37696,
+      "sha256": "4c34b3d6b67f421651f5c3d1fea557edd351067992b3328b01f1bb9e6f9422b8",
+      "modified_at_utc": "2026-10-25T01:38:14.695316+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/09-feedback-live.png": {
+      "size_bytes": 42965,
+      "sha256": "541f89344b6722e4d72e0c7608b54ef797439512dca4d8718110c532baec5d9d",
+      "modified_at_utc": "2026-10-25T01:36:30.526915+00:00",
+      "image_format": "JPEG",
+      "dimensions": [
+        830,
+        831
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false,
+      "filename_format_mismatch": true
+    },
+    "design/screens/09-feedback.png": {
+      "size_bytes": 41221,
+      "sha256": "c101e64ad16af6b167889c7191d9208cbb4a564f945e3d4a4b5ce4fe769f8e3b",
+      "modified_at_utc": "2026-10-25T01:36:46.592863+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation Visually viewed as a stored image by peer UX audit agent; not rerendered, not a live Figma canvas or native acceptance test.",
+      "visually_reviewed_during_audit": true
+    },
+    "design/screens/10-feedback-preview.png": {
+      "size_bytes": 39368,
+      "sha256": "a59e43025e7ac299528f9cd43afe7b2bca7e946e79f8dad393a2818374076273",
+      "modified_at_utc": "2026-10-25T01:36:46.794079+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        845
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/11-settings-footer-live.png": {
+      "size_bytes": 42559,
+      "sha256": "569b87b2f933cbbeea4edefcfd92ca5d280afac6e75363a79002e9ce895a15a4",
+      "modified_at_utc": "2026-10-25T01:38:38.664939+00:00",
+      "image_format": "JPEG",
+      "dimensions": [
+        830,
+        831
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation Visually viewed as a stored image by peer UX audit agent; not rerendered, not a live Figma canvas or native acceptance test.",
+      "visually_reviewed_during_audit": true,
+      "filename_format_mismatch": true
+    },
+    "design/screens/figma-native-appearance.png": {
+      "size_bytes": 28840,
+      "sha256": "a95bcb117a01828150bff65dfa70ac120829fdf0fbea12f2882d3b55f705a8da",
+      "modified_at_utc": "2026-10-24T18:20:14.251757+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        844
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/figma-native-dark.png": {
+      "size_bytes": 55692,
+      "sha256": "1929a9c33e495ff19e4c60e4ad4dc2d75cbb77fb794df6e91d7ce96d682d4e3c",
+      "modified_at_utc": "2026-10-24T18:20:20.536598+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        844
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/figma-native-overview-known-issue.png": {
+      "size_bytes": 90000,
+      "sha256": "c1299bd1ef2d53edc142420ffa85db6cf2aad1fbaee4b86fd60e33c276c54e1d",
+      "modified_at_utc": "2026-10-24T18:20:40.350428+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        643,
+        2048
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/figma-native-picker-known-issue.png": {
+      "size_bytes": 30013,
+      "sha256": "a82151aa7f8968671ee94e4420fc70df3328fdc091eb386636bb4430edb767cc",
+      "modified_at_utc": "2026-10-24T18:20:25.284774+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        844
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation Visually viewed as a stored image by peer UX audit agent; not rerendered, not a live Figma canvas or native acceptance test.",
+      "visually_reviewed_during_audit": true
+    },
+    "design/screens/figma-native-reader.png": {
+      "size_bytes": 55637,
+      "sha256": "9a3ffc4f3798cca497b28a605cfd475f83d9afc5d8882f481d95ad727283fddd",
+      "modified_at_utc": "2026-10-24T18:20:14.200018+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        390,
+        844
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "design/screens/figma-ui-guest-blocker.png": {
+      "size_bytes": 59778,
+      "sha256": "55f6e07532eeb477cbf8dc379dc926d5412058bdbbf4fabf2fed726074cdc997",
+      "modified_at_utc": "2026-10-25T00:39:39.561285+00:00",
+      "image_format": "JPEG",
+      "dimensions": [
+        1280,
+        720
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false,
+      "filename_format_mismatch": true
+    },
+    "design/tokens.json": {
+      "size_bytes": 7232,
+      "sha256": "2be80e6415f7c598458d91e1c14258536d7f97ebb53d5995df1c955988ecf6d0",
+      "modified_at_utc": "2026-10-25T01:37:54.878333+00:00",
+      "utf8_valid": true,
+      "character_count": 7212,
+      "line_count": 314,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/01-yeu-cau-san-pham.md": {
+      "size_bytes": 24614,
+      "sha256": "3e03e049bd7a43ba11d31f781776f45b11fb83f6ecf78fe66ed87e09d4d9d0a7",
+      "modified_at_utc": "2026-10-24T18:10:30.347451+00:00",
+      "utf8_valid": true,
+      "character_count": 18986,
+      "line_count": 208,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/02-khao-sat-va-quyet-dinh.md": {
+      "size_bytes": 11204,
+      "sha256": "53db897a0f94a31f71d70fb77fd46299edfd9cdee833c74f95fe83066d0d3595",
+      "modified_at_utc": "2026-10-24T18:16:05.677632+00:00",
+      "utf8_valid": true,
+      "character_count": 8591,
+      "line_count": 98,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/03-product-backlog.md": {
+      "size_bytes": 15280,
+      "sha256": "97049f6cbc1424120909e9ef22154924d12dfae98558be576e7049d8e304cb7e",
+      "modified_at_utc": "2026-10-24T15:27:36.745348+00:00",
+      "utf8_valid": true,
+      "character_count": 11846,
+      "line_count": 155,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/04-chuyen-doi-pdf-mot-lan.md": {
+      "size_bytes": 21222,
+      "sha256": "ebc5a8939217040624615ea9d4e47bb707b3cf6a3f93c947422cdf252dedcad2",
+      "modified_at_utc": "2026-10-24T15:29:51.007201+00:00",
+      "utf8_valid": true,
+      "character_count": 16465,
+      "line_count": 173,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/05-ten-ung-dung-va-aso.md": {
+      "size_bytes": 6778,
+      "sha256": "1d7a3b8d884fb9df4bb0af425f122c033ed0aa05e2fafd02721389716551fef1",
+      "modified_at_utc": "2026-10-24T15:48:48.979261+00:00",
+      "utf8_valid": true,
+      "character_count": 5447,
+      "line_count": 63,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/06-nen-tang-va-lo-trinh.md": {
+      "size_bytes": 4848,
+      "sha256": "55041b87f0fb8537cc8d6672d36bedb938bd32e48a919b9464eea886452db522",
+      "modified_at_utc": "2026-10-24T15:23:43.490329+00:00",
+      "utf8_valid": true,
+      "character_count": 3823,
+      "line_count": 41,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/07-thiet-ke-ux-va-handoff.md": {
+      "size_bytes": 17538,
+      "sha256": "b27145097ab63c623ea66b1243180fcbfbc7eb83bafa8420f54f61280a3dbf3e",
+      "modified_at_utc": "2026-10-25T01:37:57.629724+00:00",
+      "utf8_valid": true,
+      "character_count": 14003,
+      "line_count": 166,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/08-danh-gia-ux-va-do-phu-requirements.md": {
+      "size_bytes": 15696,
+      "sha256": "39ca7429dd867afe06e11074097ca095a3ca6b217094da5b37d8e62a4919ce98",
+      "modified_at_utc": "2026-10-25T00:50:05.429495+00:00",
+      "utf8_valid": true,
+      "character_count": 12356,
+      "line_count": 102,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/09-cap-nhat-thiet-ke-sau-ux-review.md": {
+      "size_bytes": 5764,
+      "sha256": "c1916b968271012c2115bcebd06db9ef5f08aef953d9ad6141beb780d56bbda6",
+      "modified_at_utc": "2026-10-25T00:50:04.036284+00:00",
+      "utf8_valid": true,
+      "character_count": 4596,
+      "line_count": 56,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "docs/10-cai-dat-gop-y-va-cau-kinh.md": {
+      "size_bytes": 3323,
+      "sha256": "d22b28e3f64ec3a3e0d2d07d1e86b7eccbe6a88bc879c01db184a67cf036e60c",
+      "modified_at_utc": "2026-10-25T01:38:00.398121+00:00",
+      "utf8_valid": true,
+      "character_count": 2639,
+      "line_count": 31,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/bb.delivery-check.json": {
+      "size_bytes": 1057,
+      "sha256": "6e35a60adc56260638a48ac8785d5d73a296c565c8f6623c605f63d39ac98466",
+      "modified_at_utc": "2026-10-24T15:30:44.977013+00:00",
+      "utf8_valid": true,
+      "character_count": 1057,
+      "line_count": 38,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/bb.manifest.json": {
+      "size_bytes": 27845,
+      "sha256": "78fccae28ee2e790121b690e415ac18290f082621b18cf5ff22fa7e91f0c88f5",
+      "modified_at_utc": "2026-10-24T15:24:00.337759+00:00",
+      "utf8_valid": true,
+      "character_count": 27844,
+      "line_count": 2467,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/bb.pages.jsonl": {
+      "size_bytes": 5679666,
+      "sha256": "2cb075fdececb152e58a430e7b8450a8a4645e10eae4e10feecea06e8c470763",
+      "modified_at_utc": "2026-10-24T15:24:00.244876+00:00",
+      "utf8_valid": true,
+      "character_count": 4392890,
+      "line_count": 2422,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/bb.raw-qa.json": {
+      "size_bytes": 3879,
+      "sha256": "c5bf4eb505b76d112a1f375d7b7b78bf417d2802ca4f0e7fad2741d2ac0cb95a",
+      "modified_at_utc": "2026-10-24T15:27:07.486498+00:00",
+      "utf8_valid": true,
+      "character_count": 3879,
+      "line_count": 145,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/bb.raw.txt": {
+      "size_bytes": 5471702,
+      "sha256": "4b618f0a51245dd9e50754832b0fa82de648d1ac53fa95cf1d3601d44b0706c9",
+      "modified_at_utc": "2026-10-24T15:24:00.244876+00:00",
+      "utf8_valid": true,
+      "character_count": 4184926,
+      "line_count": 76125,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/bb.reading.txt": {
+      "size_bytes": 5566733,
+      "sha256": "0fe4ba4597c8bf88435094b897bd7f98ae8bd0224229b533a9bb9437a8f8f27d",
+      "modified_at_utc": "2026-10-24T15:28:55.953350+00:00",
+      "utf8_valid": true,
+      "character_count": 4279995,
+      "line_count": 70953,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/bb.structure-report.json": {
+      "size_bytes": 32389,
+      "sha256": "46c8d32ab575ea0a6b715241f97cfdff844c27a5f7739ce9b64c757969bd7a5c",
+      "modified_at_utc": "2026-10-24T15:28:55.998636+00:00",
+      "utf8_valid": true,
+      "character_count": 32059,
+      "line_count": 1349,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/bb.structured.json": {
+      "size_bytes": 14045631,
+      "sha256": "bcf11c5bbecd509acc48fd2f17da41f59a6c34e6906db5f2f28bdf144f6c05cf",
+      "modified_at_utc": "2026-10-24T15:28:55.915672+00:00",
+      "utf8_valid": true,
+      "character_count": 12758728,
+      "line_count": 295718,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "output/bible/README.md": {
+      "size_bytes": 4802,
+      "sha256": "2da1a60622df816514bdd3ce5f06fed66c81ad3ee420c0c742f8ca0aad6eaefb",
+      "modified_at_utc": "2026-10-24T15:30:42.119253+00:00",
+      "utf8_valid": true,
+      "character_count": 3860,
+      "line_count": 42,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "README.md": {
+      "size_bytes": 3943,
+      "sha256": "844c76bd79a5b44189b1f0a7de9ec3c97779b3cfae25c63747fa658ef87f0d0f",
+      "modified_at_utc": "2026-10-25T01:37:59.013182+00:00",
+      "utf8_valid": true,
+      "character_count": 3224,
+      "line_count": 27,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/build_prototype.py": {
+      "size_bytes": 1599,
+      "sha256": "38fe481e4bf6789071e19f3defdc2214138c7b4d88fa0c1fb8dcc9b016bf48c5",
+      "modified_at_utc": "2026-10-25T00:42:59.150141+00:00",
+      "utf8_valid": true,
+      "character_count": 1599,
+      "line_count": 25,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/export_mockup_overview.py": {
+      "size_bytes": 1347,
+      "sha256": "56e2b20ca07bb8205f7a286228029a985c5c7ff0a5cd66723b343dcd060282a0",
+      "modified_at_utc": "2026-10-25T01:37:53.463434+00:00",
+      "utf8_valid": true,
+      "character_count": 1305,
+      "line_count": 27,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/export_prototype_screens.cjs": {
+      "size_bytes": 1334,
+      "sha256": "d0c22371a6d34bd91b6cdc168a7a96a7c591a8dcabc6fe85104164bd9086447f",
+      "modified_at_utc": "2026-10-25T00:52:45.724026+00:00",
+      "utf8_valid": true,
+      "character_count": 1334,
+      "line_count": 16,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/extract_pdf_text.py": {
+      "size_bytes": 4426,
+      "sha256": "6807420859aed5247f66c7b2a163fa7ed1093e55e1ce307671a2b512f4e0939c",
+      "modified_at_utc": "2026-10-24T15:21:51.846781+00:00",
+      "utf8_valid": true,
+      "character_count": 4426,
+      "line_count": 108,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/figma/01-foundations.generated.js": {
+      "size_bytes": 22396,
+      "sha256": "ec787b21967100eed6cbe91eff3e981d95c8f3e7c059ec6c75280c62cc18f5a8",
+      "modified_at_utc": "2026-10-24T18:04:30.747093+00:00",
+      "utf8_valid": true,
+      "character_count": 22301,
+      "line_count": 79,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/figma/01-foundations.js": {
+      "size_bytes": 11072,
+      "sha256": "0020151907d28c511f8c0935764048b6912c9f6c7b63ac070cfe126b9f706d0a",
+      "modified_at_utc": "2026-10-24T18:12:47.071338+00:00",
+      "utf8_valid": true,
+      "character_count": 10997,
+      "line_count": 77,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/figma/02-screens.generated.js": {
+      "size_bytes": 54047,
+      "sha256": "b976b56369e1490be29906e79976c707e06485676c2408138cb4f08a2e3802fb",
+      "modified_at_utc": "2026-10-24T18:09:05.715670+00:00",
+      "utf8_valid": true,
+      "character_count": 48925,
+      "line_count": 123,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/figma/02-screens.js": {
+      "size_bytes": 21573,
+      "sha256": "7f5101048bc0551e872dd1070eb83f2ca33a5752cd969e832cd822dca65f9a8d",
+      "modified_at_utc": "2026-10-24T18:12:47.072317+00:00",
+      "utf8_valid": true,
+      "character_count": 20814,
+      "line_count": 121,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/figma/03-polish-and-prototype.generated.js": {
+      "size_bytes": 25144,
+      "sha256": "4de0a0e234c2cdce885b591f7672ffcec18b111624d606268ad8da9ea070350d",
+      "modified_at_utc": "2026-10-24T18:16:55.798418+00:00",
+      "utf8_valid": true,
+      "character_count": 24805,
+      "line_count": 63,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/figma/03-polish-and-prototype.js": {
+      "size_bytes": 7511,
+      "sha256": "00b25931aab4de18835ad9e37ebae28b015d405ea8075d2189e2666ba74e3d57",
+      "modified_at_utc": "2026-10-24T18:16:55.794867+00:00",
+      "utf8_valid": true,
+      "character_count": 7450,
+      "line_count": 60,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/figma/04-number-cell-repair.js": {
+      "size_bytes": 1147,
+      "sha256": "8d2f5f3b2d3a53d52629dc7d16653da8e56e4bac568ab6c0ea2a4523ea89e7b7",
+      "modified_at_utc": "2026-10-24T18:19:50.813635+00:00",
+      "utf8_valid": true,
+      "character_count": 1147,
+      "line_count": 19,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/figma/05-ux-revision-pending.md": {
+      "size_bytes": 2826,
+      "sha256": "c202083f5373c70c75f6c7196f617de4074a1647b21932b41d2faae927805b4b",
+      "modified_at_utc": "2026-10-25T00:40:11.678015+00:00",
+      "utf8_valid": true,
+      "character_count": 2817,
+      "line_count": 23,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/structure_bible_text.py": {
+      "size_bytes": 14516,
+      "sha256": "f77b6795df34a53de0009c7a3e1cde253fd9ebd932a922c430c47d57cde2b757",
+      "modified_at_utc": "2026-10-24T15:28:47.668830+00:00",
+      "utf8_valid": true,
+      "character_count": 14421,
+      "line_count": 283,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/verify_prototype.cjs": {
+      "size_bytes": 27115,
+      "sha256": "3e6fc9177c14c0b018b1787c8aab0e36a70c8246156f86b57195f81684f0cae0",
+      "modified_at_utc": "2026-10-25T01:36:36.537805+00:00",
+      "utf8_valid": true,
+      "character_count": 26933,
+      "line_count": 385,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "scripts/verify_prototype_failures.cjs": {
+      "size_bytes": 7756,
+      "sha256": "aa2db5870a3387bed0e4417ec2861c808a0324ad890d389957e00cf02d1a2fb8",
+      "modified_at_utc": "2026-10-25T00:47:31.326812+00:00",
+      "utf8_valid": true,
+      "character_count": 7733,
+      "line_count": 115,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    },
+    "tmp/pdfs/source-review/contact-1.png": {
+      "size_bytes": 873166,
+      "sha256": "bf9fee59027b33fe0c8dd36c9a77357d5f800fc375c1bb89d4c0a9d260fe57cb",
+      "modified_at_utc": "2026-10-24T15:24:50.258205+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        1590,
+        1400
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/contact-2.png": {
+      "size_bytes": 678585,
+      "sha256": "b8697da0f70f357aeca432165e238cf1d9e57032bb24fbbe60015a21a1c040fd",
+      "modified_at_utc": "2026-10-24T15:24:50.328183+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        1590,
+        1400
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-0001.png": {
+      "size_bytes": 160081,
+      "sha256": "f883b9655857ddf707c3cdf34d657e901059bba3f84262ee8a0de449a28b00fc",
+      "modified_at_utc": "2026-10-24T15:24:49.633637+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-0003.png": {
+      "size_bytes": 154657,
+      "sha256": "c07c0e68ab3d10c0fcd9b9831edbf9ec70f00960e337f119f81fc4b3127d3821",
+      "modified_at_utc": "2026-10-24T15:24:49.670779+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-0020.png": {
+      "size_bytes": 162445,
+      "sha256": "574cb3c203125a9f5c424029ef95f689c19b32ec68e0b95ef943f067ca9c32ae",
+      "modified_at_utc": "2026-10-24T15:24:49.707418+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-0100.png": {
+      "size_bytes": 169620,
+      "sha256": "9dae1ae3ec5a71a6d5aa00cbd86fd11829502bb8ab93f6ae2477ff83921a4fd8",
+      "modified_at_utc": "2026-10-24T15:24:49.745717+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-0500.png": {
+      "size_bytes": 182720,
+      "sha256": "c05eb0d1b165b52ccb4dda430aa6e3d2714a996696cbd01b44793013f6b6aeb6",
+      "modified_at_utc": "2026-10-24T15:24:49.809443+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-1000.png": {
+      "size_bytes": 93877,
+      "sha256": "d6737abff1f996aaa496ad721ead12fee2ea4403f4f7840b6443c7e15cbb77be",
+      "modified_at_utc": "2026-10-24T15:24:49.874254+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-1198.png": {
+      "size_bytes": 15886,
+      "sha256": "4a421682317e94659b5f4f7487ce50943c7b9afd74d619aa6d09b2f6cce8b1c6",
+      "modified_at_utc": "2026-10-24T15:24:49.904464+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-1500.png": {
+      "size_bytes": 101810,
+      "sha256": "204399835250aec42035d780d091b03d65c83adf073c3b64f46ce88ff3e1bcd5",
+      "modified_at_utc": "2026-10-24T15:24:49.954680+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-1919.png": {
+      "size_bytes": 139390,
+      "sha256": "a7d8e740742b73c46e420a4f13c786515134dd357852e5f8f464573365ee77b2",
+      "modified_at_utc": "2026-10-24T15:24:50.013812+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-2200.png": {
+      "size_bytes": 149453,
+      "sha256": "aa972a5b0fc497badc3884492a9533b301005136c85cf7c7e8ff4165713b5dae",
+      "modified_at_utc": "2026-10-24T15:24:50.069747+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-2391.png": {
+      "size_bytes": 150318,
+      "sha256": "b52fa5d691b2d448ac8ffc243f0c95689fcfc3218dd7cb2013778d8ed3a703ab",
+      "modified_at_utc": "2026-10-24T15:24:50.122936+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/pdfs/source-review/page-2422.png": {
+      "size_bytes": 159320,
+      "sha256": "5ef2aad873fc75002d27530f9dd92639733bd4f4d24a8fdcff814f33caf4be25",
+      "modified_at_utc": "2026-10-24T15:24:50.164103+00:00",
+      "image_format": "PNG",
+      "dimensions": [
+        674,
+        872
+      ],
+      "inspection": "Stored binary image signature/header dimensions and full byte hash; no UTF-8 interpretation",
+      "visually_reviewed_during_audit": false
+    },
+    "tmp/prototype-inline-preview.html": {
+      "size_bytes": 168542,
+      "sha256": "156ee6dee9f3011a46d16d9599c7ec96c076bacd9204420b0655109a80b9aa7d",
+      "modified_at_utc": "2026-10-24T18:17:12.956889+00:00",
+      "utf8_valid": true,
+      "character_count": 163199,
+      "line_count": 2797,
+      "inspection": "Entire UTF-8 content read; text/code inspected; structured content parsed when applicable"
+    }
+  },
+  "content_observations": {
+    "design/figma-foundations.json": {
+      "top_level_keys": [
+        "createdNodeIds",
+        "mutatedNodeIds",
+        "pageId",
+        "screenSectionId",
+        "fonts",
+        "styles",
+        "collections",
+        "modes",
+        "variables",
+        "darkVariables",
+        "numeric",
+        "allVariableIds",
+        "components",
+        "nodeCount",
+        "status",
+        "libraryReuseDecision"
+      ],
+      "declared_status": "foundations_created"
+    },
+    "design/figma-handoff.json": {
+      "top_level_keys": [
+        "fileKey",
+        "fileUrl",
+        "readerUrl",
+        "sessionId",
+        "updated",
+        "status",
+        "pageId",
+        "sectionId",
+        "screenCount",
+        "reactionCount",
+        "screens",
+        "knownIssues",
+        "verified",
+        "limitations",
+        "latestRevisionAttempt"
+      ],
+      "declared_status": "native_mockup_created_visual_qa_incomplete"
+    },
+    "design/figma-icons.json": {
+      "top_level_keys": [
+        "ArrowLeft",
+        "ArrowRight",
+        "BookOpen",
+        "Bookmark",
+        "Check",
+        "ChevronDown",
+        "ChevronLeft",
+        "ChevronRight",
+        "CircleAlert",
+        "Info",
+        "Minus",
+        "Moon",
+        "Plus",
+        "Search",
+        "Settings",
+        "SlidersHorizontal",
+        "Sun",
+        "Trash2",
+        "Type",
+        "WifiOff",
+        "X"
+      ],
+      "declared_status": null
+    },
+    "design/figma-prototype-state.json": {
+      "top_level_keys": [
+        "createdNodeIds",
+        "mutatedNodeIds",
+        "removedNodeIds",
+        "screens",
+        "reactionCount",
+        "screenCount",
+        "sectionId",
+        "pageId",
+        "textReflowEvidence",
+        "status"
+      ],
+      "declared_status": "prototype_linked_and_layout_fixed"
+    },
+    "design/figma-revision-attempt.json": {
+      "top_level_keys": [
+        "date",
+        "requested_by",
+        "fileKey",
+        "sessionId",
+        "plan_confirmed",
+        "action",
+        "result",
+        "provider_message",
+        "canvas_mutations_applied",
+        "repairScript",
+        "no_retry_or_paid_upgrade_performed",
+        "pending_native_scope",
+        "preserved",
+        "uiFallback",
+        "remainingBlocker"
+      ],
+      "declared_status": null
+    },
+    "design/figma-screens.json": {
+      "top_level_keys": [
+        "createdNodeIds",
+        "mutatedNodeIds",
+        "screens",
+        "targets",
+        "pageId",
+        "sectionId",
+        "screenCount",
+        "frameBounds",
+        "textCount",
+        "instanceCount",
+        "status",
+        "prototypeLimitations"
+      ],
+      "declared_status": "screens_created"
+    },
+    "design/prototype-data.json": {
+      "top_level_keys": [
+        "books",
+        "chapters",
+        "source"
+      ],
+      "declared_status": null
+    },
+    "design/prototype-failure-qa.json": {
+      "top_level_keys": [
+        "status",
+        "generatedAt",
+        "prototypeSha256",
+        "checks",
+        "checkNames",
+        "runtimeErrors",
+        "isolation",
+        "limitations"
+      ],
+      "declared_status": "passed"
+    },
+    "design/prototype-qa.json": {
+      "top_level_keys": [
+        "status",
+        "generatedAt",
+        "prototypeSha256",
+        "runtimeErrors",
+        "checks",
+        "checkNames",
+        "viewportChecks",
+        "screens",
+        "limitations"
+      ],
+      "declared_status": "passed"
+    },
+    "design/tokens.json": {
+      "top_level_keys": [
+        "name",
+        "version",
+        "updated",
+        "status",
+        "description",
+        "color",
+        "typography",
+        "spacing",
+        "radius",
+        "layout",
+        "stroke",
+        "motion",
+        "component",
+        "format",
+        "revisionNote"
+      ],
+      "declared_status": "prototype_revision_tokens_pending_figma_sync"
+    },
+    "output/bible/bb.delivery-check.json": {
+      "top_level_keys": [
+        "source_lines_reconstructed_exactly",
+        "all_lines_preserved",
+        "structured_output_hashes_match",
+        "markdown_link_checks_pass",
+        "source_password_not_in_project_docs_or_scripts",
+        "summary",
+        "parser_version_verified",
+        "structure_script_sha256"
+      ],
+      "declared_status": null
+    },
+    "output/bible/bb.manifest.json": {
+      "top_level_keys": [
+        "schema_version",
+        "status",
+        "source",
+        "source_size_bytes",
+        "source_sha256",
+        "source_encrypted",
+        "source_metadata",
+        "extracted_at_utc",
+        "tool",
+        "ocr_used",
+        "page_count",
+        "text_char_count",
+        "empty_pages",
+        "replacement_character_pages",
+        "per_page_char_counts",
+        "files",
+        "limitations"
+      ],
+      "declared_status": "extracted_text_unreviewed"
+    },
+    "output/bible/bb.pages.jsonl": {
+      "record_count": 2422,
+      "record_keys": [
+        "page",
+        "width",
+        "height",
+        "char_count",
+        "text"
+      ]
+    },
+    "output/bible/bb.raw-qa.json": {
+      "top_level_keys": [
+        "status",
+        "pages",
+        "characters",
+        "utf8_valid",
+        "sequential_page_ids",
+        "file_hashes_match",
+        "empty_pages",
+        "replacement_character_pages",
+        "unexpected_control_character_pages",
+        "hangul_pages",
+        "visual_review_pages",
+        "independent_extractor_sample",
+        "source_pdf_modified",
+        "password_persisted_in_project_files",
+        "publication_ready",
+        "limitations",
+        "independent_extractor_review",
+        "noncharacter_pages",
+        "source_hash_rechecked"
+      ],
+      "declared_status": "raw_extraction_verified_not_proofread"
+    },
+    "output/bible/bb.structure-report.json": {
+      "top_level_keys": [
+        "status",
+        "release_ready",
+        "generated_at_utc",
+        "parser_version",
+        "script_sha256",
+        "source",
+        "verification",
+        "summary",
+        "book_summary",
+        "exceptions",
+        "limitations",
+        "files"
+      ],
+      "declared_status": "draft_requires_content_review"
+    },
+    "output/bible/bb.structured.json": {
+      "top_level_keys": [
+        "schema_version",
+        "parser_version",
+        "status",
+        "source",
+        "limitations",
+        "unassigned_blocks",
+        "books"
+      ],
+      "declared_status": "draft_not_release_ready"
+    }
+  },
+  "markdown_local_targets": [
+    {
+      "source": "design/README.md",
+      "target": "../docs/10-cai-dat-gop-y-va-cau-kinh.md",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "../docs/09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "figma-handoff.json",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "prototype.html",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "mockup-overview.png",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "../docs/07-thiet-ke-ux-va-handoff.md",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "tokens.json",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "prototype-qa.json",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "prototype-failure-qa.json",
+      "exists": true
+    },
+    {
+      "source": "design/README.md",
+      "target": "../docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "exists": true
+    },
+    {
+      "source": "docs/01-yeu-cau-san-pham.md",
+      "target": "04-chuyen-doi-pdf-mot-lan.md",
+      "exists": true
+    },
+    {
+      "source": "docs/01-yeu-cau-san-pham.md",
+      "target": "06-nen-tang-va-lo-trinh.md",
+      "exists": true
+    },
+    {
+      "source": "docs/07-thiet-ke-ux-va-handoff.md",
+      "target": "09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "exists": true
+    },
+    {
+      "source": "docs/07-thiet-ke-ux-va-handoff.md",
+      "target": "10-cai-dat-gop-y-va-cau-kinh.md",
+      "exists": true
+    },
+    {
+      "source": "docs/07-thiet-ke-ux-va-handoff.md",
+      "target": "01-yeu-cau-san-pham.md",
+      "exists": true
+    },
+    {
+      "source": "docs/07-thiet-ke-ux-va-handoff.md",
+      "target": "03-product-backlog.md",
+      "exists": true
+    },
+    {
+      "source": "docs/07-thiet-ke-ux-va-handoff.md",
+      "target": "../design/tokens.json",
+      "exists": true
+    },
+    {
+      "source": "docs/07-thiet-ke-ux-va-handoff.md",
+      "target": "../design/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "target": "09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "exists": true
+    },
+    {
+      "source": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "target": "01-yeu-cau-san-pham.md",
+      "exists": true
+    },
+    {
+      "source": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "target": "03-product-backlog.md",
+      "exists": true
+    },
+    {
+      "source": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "target": "07-thiet-ke-ux-va-handoff.md",
+      "exists": true
+    },
+    {
+      "source": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "target": "../design/prototype-qa.json",
+      "exists": true
+    },
+    {
+      "source": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "target": "../design/screens/figma-native-picker-known-issue.png",
+      "exists": true
+    },
+    {
+      "source": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "target": "../design/audit/search-empty-review.png",
+      "exists": true
+    },
+    {
+      "source": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "target": "../design/screens/figma-native-picker-known-issue.png",
+      "exists": true
+    },
+    {
+      "source": "docs/09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "target": "08-danh-gia-ux-va-do-phu-requirements.md",
+      "exists": true
+    },
+    {
+      "source": "docs/09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "target": "../design/prototype-qa.json",
+      "exists": true
+    },
+    {
+      "source": "docs/09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "target": "../design/prototype-failure-qa.json",
+      "exists": true
+    },
+    {
+      "source": "docs/09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "target": "../design/figma-revision-attempt.json",
+      "exists": true
+    },
+    {
+      "source": "docs/09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "target": "../design/figma-handoff.json",
+      "exists": true
+    },
+    {
+      "source": "docs/10-cai-dat-gop-y-va-cau-kinh.md",
+      "target": "../design/prototype-qa.json",
+      "exists": true
+    },
+    {
+      "source": "docs/10-cai-dat-gop-y-va-cau-kinh.md",
+      "target": "../design/prototype-failure-qa.json",
+      "exists": true
+    },
+    {
+      "source": "docs/10-cai-dat-gop-y-va-cau-kinh.md",
+      "target": "../design/screens/09-feedback.png",
+      "exists": true
+    },
+    {
+      "source": "docs/10-cai-dat-gop-y-va-cau-kinh.md",
+      "target": "../design/screens/10-feedback-preview.png",
+      "exists": true
+    },
+    {
+      "source": "docs/10-cai-dat-gop-y-va-cau-kinh.md",
+      "target": "../design/figma-handoff.json",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "bb.raw.txt",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "bb.reading.txt",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "bb.pages.jsonl",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "bb.structured.json",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "bb.manifest.json",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "bb.raw-qa.json",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "bb.structure-report.json",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "bb.delivery-check.json",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "../../scripts/extract_pdf_text.py",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "../../scripts/structure_bible_text.py",
+      "exists": true
+    },
+    {
+      "source": "output/bible/README.md",
+      "target": "../../docs/04-chuyen-doi-pdf-mot-lan.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/05-ten-ung-dung-va-aso.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/01-yeu-cau-san-pham.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/02-khao-sat-va-quyet-dinh.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/03-product-backlog.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/04-chuyen-doi-pdf-mot-lan.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/05-ten-ung-dung-va-aso.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/06-nen-tang-va-lo-trinh.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/07-thiet-ke-ux-va-handoff.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "design/README.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/08-danh-gia-ux-va-do-phu-requirements.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/09-cap-nhat-thiet-ke-sau-ux-review.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "docs/10-cai-dat-gop-y-va-cau-kinh.md",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "output/bible/bb.raw.txt",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "output/bible/bb.pages.jsonl",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "output/bible/bb.manifest.json",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "output/bible/bb.raw-qa.json",
+      "exists": true
+    },
+    {
+      "source": "README.md",
+      "target": "output/bible/README.md",
+      "exists": true
+    }
+  ],
+  "limitations": [
+    "Git history and branch unavailable when git commands fail.",
+    "All stored images inspected structurally; four explicitly listed images also visually reviewed by the peer UX audit agent, not a live-canvas/native acceptance test.",
+    "PDF hashed without decryption; no source proofreading or rights determination.",
+    "Remote Figma is a reference; no authenticated canvas read or external change.",
+    "Conversation evidence is partial and has no export/message IDs or per-message timestamps.",
+    "Existing test reports inspected and hashes verified; tests not rerun."
+  ],
+  "external_artifacts": {
+    "external:source-pdf": {
+      "location": "D:\\BB.pdf",
+      "available_as_local_file": true,
+      "sha256": "81c0c45531336d0693302433d520282a806c5cabffbfb2321619b3e04b5d52be",
+      "size_bytes": 53763833
+    },
+    "external:inline-preview": {
+      "location": "C:\\Users\\kimcu\\.codex\\visualizations\\2026\\10\\24\\01a16e74-f101-7651-ab35-e672b5367624\\ngoi-loi-prototype.html",
+      "available_as_local_file": true,
+      "sha256": "94548deee2f09354ae76ffe4ba360d3aa5fa08022fb5f08dde89f587e6b640fe",
+      "size_bytes": 97296,
+      "inspection": "Entire UTF-8 fragment read and compared against in-memory assembly"
+    },
+    "external:figma-file": {
+      "location": "https://www.figma.com/design/HEP1h675BGTd6rVhVtn4H4",
+      "available_as_local_file": false
+    },
+    "external:accessible-chat": {
+      "location": "Accessible conversation context; no repository export or message IDs",
+      "available_as_local_file": false
+    }
+  },
+  "git_checks": [
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    {
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: not a git repository (or any of the parent directories): .git"
+    }
+  ],
+  "git_metadata_present_at_root": false,
+  "markdown_local_target_count": 64,
+  "markdown_broken_targets": [],
+  "prototype_test_evidence": {
+    "design/prototype-qa.json": {
+      "recorded_status": "passed",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "recorded_checks": 25,
+      "recorded_runtime_errors": [],
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "matches_current_html": true,
+      "tests_rerun_by_audit": false
+    },
+    "design/prototype-failure-qa.json": {
+      "recorded_status": "passed",
+      "recorded_at": "2026-10-25T01:36:54.748Z",
+      "recorded_checks": 4,
+      "recorded_runtime_errors": [],
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "matches_current_html": true,
+      "tests_rerun_by_audit": false
+    }
+  },
+  "prototype_assembly": {
+    "html_matches_sources": true,
+    "inline_matches_sources": true,
+    "fixture_json_js_equal": true,
+    "generated_fragment_bytes": 96800
+  },
+  "data_counts": {
+    "pages": 2422,
+    "sequential_page_ids": true,
+    "text_characters": 4136489,
+    "char_counts_match": true,
+    "books": 66,
+    "chapters": 1189,
+    "candidate_markers": 31069,
+    "candidate_issue_chapters": 40,
+    "chapter_statuses": [
+      "chapter_draft_unproofread"
+    ],
+    "fixture_books": 66,
+    "fixture_chapters": 4,
+    "fixture_verses": 113,
+    "limitations": "Counts and checksums do not establish proofread text, edition identity, permission or source completeness."
+  },
+  "data_provenance_hash_checks": [
+    {
+      "manifest": "bb.manifest.json",
+      "file": "bb.pages.jsonl",
+      "sha256_matches": true
+    },
+    {
+      "manifest": "bb.manifest.json",
+      "file": "bb.raw.txt",
+      "sha256_matches": true
+    },
+    {
+      "manifest": "bb.structure-report.json",
+      "file": "bb.structured.json",
+      "sha256_matches": true
+    },
+    {
+      "manifest": "bb.structure-report.json",
+      "file": "bb.reading.txt",
+      "sha256_matches": true
+    },
+    {
+      "file": "external:source-pdf",
+      "sha256_matches": true
+    },
+    {
+      "file": "scripts/structure_bible_text.py",
+      "sha256_matches": true
+    }
+  ],
+  "android_or_dependency_configs_found": [],
+  "exact_duplicate_groups": [],
+  "generated_figma_source_comparison": [
+    {
+      "generated": "scripts/figma/01-foundations.generated.js",
+      "base": "scripts/figma/01-foundations.js",
+      "base_body_suffix_equal_ignoring_edge_whitespace": false,
+      "embedded_versions": [
+        "0.1.0"
+      ]
+    },
+    {
+      "generated": "scripts/figma/02-screens.generated.js",
+      "base": "scripts/figma/02-screens.js",
+      "base_body_suffix_equal_ignoring_edge_whitespace": false,
+      "embedded_versions": []
+    },
+    {
+      "generated": "scripts/figma/03-polish-and-prototype.generated.js",
+      "base": "scripts/figma/03-polish-and-prototype.js",
+      "base_body_suffix_equal_ignoring_edge_whitespace": true,
+      "embedded_versions": []
+    }
+  ],
+  "preservation_check": {
+    "original_files_rehashed": 88,
+    "changed_or_missing": [],
+    "no_original_content_changed_during_capture": true
+  },
+  "inventory_row_count": 92
+}

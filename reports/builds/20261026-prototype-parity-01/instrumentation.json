@@ -1,0 +1,263 @@
+{
+  "status": "passed",
+  "recorded_at_utc": "2026-10-26T05:31:58.461852+00:00",
+  "device_serial": "emulator-5580",
+  "android_api": "35",
+  "version_name": "0.1.0-dev",
+  "airplane_mode_during_test": true,
+  "package": "vn.ngoiloibible.app.sample",
+  "app_apk_sha256": "91e982a26a854f1fcf131103e76de37074d5a897b6b584a44dc4bb786f24ed25",
+  "test_apk_sha256": "e35345ea2b15007ceca1fbcb90147fec3cf579e60cebf0374693945078006fda",
+  "source_sha256": {
+    "app/src/main/AndroidManifest.xml": "8e8ea1a15bf491c5b382ed9171f68d09ca83e7e27d89a4691e3443eab591136e",
+    "app/src/androidTest/java/vn/ngoiloibible/FeedbackFormTest.kt": "2345ba9523680c22d43bf6830e7572741d97057dff0451b1669abfcb2b8ba049",
+    "app/src/androidTest/java/vn/ngoiloibible/FeedbackGatewayTest.kt": "30ae5eec639ae07cb621676974bd2c184863b92030fbabc3dcdeed01c491cadd",
+    "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt": "418637ada507a2ed2c6e497df31ca7bb31b0707737eb378d5368d8557395d0e4",
+    "app/src/androidTest/java/vn/ngoiloibible/PrototypeParityTest.kt": "a6e590fe9bcd0ed4e064ad01e1259538dbd60254e726a759a134ac7c8cd4f0db",
+    "app/src/androidTest/java/vn/ngoiloibible/ReaderInteractionTest.kt": "a6751015466edc44d6337eb9d5a3ba249bd807949229c1aa81e266496f678236",
+    "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt": "9a2435e7e0f302d9de0890688a87fb907aa6086b251945199c57e5b4f6e0939f",
+    "app/src/androidTest/java/vn/ngoiloibible/SearchHighlightUiTest.kt": "5ce35437ecb739497234da2494e23a6b6a6ecbcbac4b45d496f75ae4819d9c3e",
+    "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt": "3500e6873709f9bc8148254fafa1f0629d18a39c0c301f637073fb37824eb18d",
+    "app/src/debug/assets/bible_content.json": "37940adf7a7c1d7b951faec99047e65798bcafcd254fcb3951f08cb0bb7e7cbb",
+    "app/src/debug/assets/bible_content.manifest.json": "1f0f269c0fedc4d241e8f65913dfd04ec15a84cb91195a09dda22aabf112ee91",
+    "app/src/main/java/vn/ngoiloibible/AppState.kt": "1c10dd63ca893e13af41298bbec6e75e9c0dfbc856e668dc48e07f22614342e2",
+    "app/src/main/java/vn/ngoiloibible/BibleViewModel.kt": "11662f63f0210d462c699dafdf6145c354274239a7f5465f4f9c58bcc60c37a0",
+    "app/src/main/java/vn/ngoiloibible/MainActivity.kt": "81bda84b557fbe6cade86263892897ede0662cbc3e03aaa0f7bae8a5950cf92e",
+    "app/src/main/java/vn/ngoiloibible/data/BibleContentLoader.kt": "0f2706fa3a66d61c5ad833b8a4d4825a37a681d114d9d27557b28b64e89e5227",
+    "app/src/main/java/vn/ngoiloibible/data/FeedbackGateway.kt": "5d3c066e244a30cb32186e1c83c8ab7391638835ae9b006d51f430935f3b49e2",
+    "app/src/main/java/vn/ngoiloibible/data/PersonalStateStore.kt": "c11f22f6aeb87e2c9f2a2d3de548be7404f8eb75803a7fc5fc4242b316bdad5b",
+    "app/src/main/java/vn/ngoiloibible/data/SampleContentLoader.kt": "79134cfebfd58a7098dd2691f716bd78b49579eeb092752b6ae979992abf096c",
+    "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt": "cf52312952e6aac68fb0bdaa3806732bbd3d93e36ece5576b7796f635ef08c35",
+    "app/src/main/java/vn/ngoiloibible/ui/ReaderScreen.kt": "9f5ecd880526965afc3e870c75ab04383c8b9b76202cec9962cc246c8f404eb3",
+    "app/src/main/java/vn/ngoiloibible/ui/Screens.kt": "300c274c8115d0d05c95bcabd302dc8c4cda3cc871d6b5c8c978d926207269ac",
+    "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt": "dc2f6f151692df937b1007d39e8a82242918c13b27f40e643646daefc670c714",
+    "app/src/main/java/vn/ngoiloibible/ui/Theme.kt": "4309566288aec2e69a08a0a634780eb488ca44542eb376acaf1370464fe53b53",
+    "app/src/main/res/drawable/ic_launcher_foreground.xml": "ebba255fa3dfd8f959657065a9617b6be45e9f602db9ab57355a81df5852973b",
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": "38520c67a78f3185f304d4256a2a44ba5c997c58588fd587dfbf254b97bb0eb3",
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml": "38520c67a78f3185f304d4256a2a44ba5c997c58588fd587dfbf254b97bb0eb3",
+    "app/src/main/res/values/launcher_colors.xml": "35dc18e3a058ee6c36237825a2765e71187dcb31acd3e26e2db238d9bbe7e9bb",
+    "app/src/main/res/values/styles.xml": "3c65989e1dbd4255a693eeb3fef68d45c862421bc9da06518efb819251e11809",
+    "app/src/main/res/xml/data_extraction_rules.xml": "cb029b35db0e976c087100424e16e14a6256b46962398887520e51508c3b5842",
+    "core/src/main/kotlin/vn/ngoiloibible/core/BibleModels.kt": "864e2fda6be537b49db4d065cb3ccc128692646a9e334be945121ce28600b2d2",
+    "core/src/main/kotlin/vn/ngoiloibible/core/BibleSearch.kt": "cfd5f5551d6bc396567fcd30744f7dc3dc33a97b5b051b168f9f32750a3a0ad0",
+    "core/src/main/kotlin/vn/ngoiloibible/core/Feedback.kt": "9d0442f766aa4e3c44316774e7ac19ec4fe4206abb863ebd54f163b8c3a645ff",
+    "core/src/main/kotlin/vn/ngoiloibible/core/SearchHighlight.kt": "00c31ed4461a65089cfa6823962aa969ef04fa6d6c75dbe0e3f0633787012efc",
+    "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt": "8becdc3315a43a45ec926b8dd6a1f47ca8a6dab5e4b1e689153304acca67c96a",
+    "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt": "a1f3ba0d294295ee358c0f66fd672d25f61f1ce2aa7d509e6d078d34e590c1ea",
+    "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt": "aafa53e19626bf33509018c176737ca7c9c4072443a0aa60b70551db2c2f1d7e",
+    "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt": "b1def6963ff66e81f6fd931b6a7c77adb2b9f1f9025cd462c948fb9e054d4798",
+    "backend/feedback-apps-script/appsscript.json": "3805717c46e0c28f3b7b398acff0a96f5271508dcc25c69c9eb925c79cc284a6",
+    "backend/feedback-apps-script/Code.gs": "15d5617af0f53da2484fa1d1cdf526070c8c7cd747aa54d6e130d99b3c38fe0d",
+    "backend/feedback-apps-script/test.cjs": "bbc9f618b458297a1f6dd7d7632c4f4c508c257f220f0f08f317f1284c9ae463",
+    "settings.gradle.kts": "c5f80dc4c42ee592196d5d31293b510559863c004f40276c9abd4af0c716e26c",
+    "build.gradle.kts": "4d0948dc59ae714f76ad2e2cf4e3cd18839aa78a5a249912c72c658f51b993e6",
+    "gradle.properties": "d83e273790ac248fa6c70b82fbdeec7d8146773136a9028845247cb63873ffee",
+    "app/build.gradle.kts": "b05a2461ecc322195abdf7eddb7faaa5ed9350436c17538d2e8c90f5424db1a7",
+    "app/gradle.lockfile": "d6bab54c083010a201ea3f0d20e86bc9c788b4ba9afb84c56e14ab4c74d94786",
+    "app/proguard-rules.pro": "20006e2a4d36ebc3691f013a553460a8d9d7592a4e592fbde4699b4e7663016b",
+    "core/build.gradle.kts": "32e6e04d22c30e066d8cd417933471b459969fb6c785676f1f414d0fd9038be0",
+    "core/gradle.lockfile": "9e81188d77b2bc3800ed42bd6a526bd403f927630a62a0cd839426ddf13d6429",
+    "gradle/wrapper/gradle-wrapper.properties": "621f2d464bd0e701220e48e19909bcb71e462d705859b16d773e4447f6a8a469",
+    "gradle/wrapper/gradle-wrapper.jar": "76805e32c009c0cf0dd5d206bddc9fb22ea42e84db904b764f3047de095493f3"
+  },
+  "cases": [
+    {
+      "name": "vn.ngoiloibible.FeedbackFormTest.sendingDisablesRepeatedSubmissionAndEditing",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.FeedbackFormTest.validApprovedFormSubmitsAndRetainsDraftOnFailure",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.FeedbackGatewayTest.unconfiguredAndUntrustedEndpointsNeverCallTransport",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.FeedbackGatewayTest.acceptedReplyMatchesRequestAndContainsNoUnchosenFields",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.FeedbackGatewayTest.wrongReceiptOrServerErrorIsNeverReportedAsAccepted",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PersonalStateStoreTest.blockedCommitDoesNotReturnSuccessOrRemoveExistingTarget",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PersonalStateStoreTest.editionsKeepIndependentPersonalState",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PersonalStateStoreTest.stateRoundTripsAcrossNewStoreInstance",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PersonalStateStoreTest.corruptStateIsReportedAndNotSilentlyRewritten",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PersonalStateStoreTest.interruptedLegacyAtomicWriteRecoversBackup",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PersonalStateStoreTest.unresolvedReferencesArePreservedInsteadOfRemapped",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PrototypeParityTest.currentChapterAndAllThreePickerStepsAreVisible",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PrototypeParityTest.appearanceProvidesPreviewFontButtonsAndThreeThemeTiles",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.PrototypeParityTest.suggestedSearchPopulatesInputAndReturnsRealCorpusResults",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderInteractionTest.saveVerseToolbarRemainsAnAlternativeToTappingText",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderInteractionTest.tappingVerseOpensItsAddressTextAndSaveAction",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderInteractionTest.locationPickerStartsAtCurrentChapterAndKeepsBookSearch",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderSmokeTest.finalBookCanBeFoundAndOpenedBeyondFormerSample",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderSmokeTest.accentFreeSearchFindsActualSampleReference",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderSmokeTest.settingsHasFeedbackAndNoSourceEntry",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderSmokeTest.startsIntoOfflineReaderAndShowsBundledScripture",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderSmokeTest.longPsalmOutsideSampleCanBeOpenedAtItsLastVerse",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderSmokeTest.sourceCombinedRangeResolvesBothLabelsWithoutInventedVerses",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.ReaderSmokeTest.fullContentContainsEveryBookAndChapterOffline",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.SearchHighlightUiTest.searchResultsDisplayYellowBoldMatchesWithoutChangingScripture",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.SearchHighlightUiTest.typingSearchTextShowsClearButtonAndClearingRestoresSuggestions",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.SettingsRevisionTest.aboutDisplaysTheExactProductOwnerContent",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.SettingsRevisionTest.installedApplicationHasTheRequestedLauncherAndInstallerLabel",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.SettingsRevisionTest.correctedRevelationWordsAreBundledAndDisplayedWithoutSplitLetters",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    },
+    {
+      "name": "vn.ngoiloibible.SettingsRevisionTest.settingsFooterChangesOnReentryButNotOnRecompositionOrRepeatedTabTap",
+      "status": "PASS",
+      "status_code": 0,
+      "failure": null
+    }
+  ],
+  "screens": [
+    "reports/builds/20261026-prototype-parity-01/screens/reader.png",
+    "reports/builds/20261026-prototype-parity-01/screens/settings.png",
+    "reports/builds/20261026-prototype-parity-01/screens/settings-top.png",
+    "reports/builds/20261026-prototype-parity-01/screens/last-chapter.png",
+    "reports/builds/20261026-prototype-parity-01/screens/verse-popup.png",
+    "reports/builds/20261026-prototype-parity-01/screens/current-chapter-picker.png",
+    "reports/builds/20261026-prototype-parity-01/screens/about.png",
+    "reports/builds/20261026-prototype-parity-01/screens/search-highlight.png",
+    "reports/builds/20261026-prototype-parity-01/screens/picker-three-steps.png",
+    "reports/builds/20261026-prototype-parity-01/screens/search-suggestions.png",
+    "reports/builds/20261026-prototype-parity-01/screens/appearance-dark-tiles.png",
+    "reports/builds/20261026-prototype-parity-01/screens/appearance-prototype-layout.png"
+  ],
+  "limitations": [
+    "Isolated emulator with development-only unreviewed full corpus;not approval of scripture accuracy or publication rights.",
+    "No certification of TalkBack,200%systemfont,full-corpus performance or production feedback."
+  ]
+}

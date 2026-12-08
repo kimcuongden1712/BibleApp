@@ -1,0 +1,54 @@
+{
+  "status": "SOURCE_COMPILED_DEVICE_VERIFICATION_PENDING",
+  "date": "2026-10-29",
+  "source": "PO provides Privacy Policy URL;continuation D-29/CHG-015",
+  "policy_url": "https://sites.google.com/view/dev7jobs-ngoi-loi/home",
+  "page_observation": {
+    "method": "IAB accessibility tree",
+    "title": "Ngôi lời: Bible Kinh Thánh",
+    "sign_in_prompt_visible": false,
+    "anonymous_access_verified": false,
+    "web_tool": "Could not access;not a website-failure determination",
+    "shell_http": "Network restricted;not a website-failure determination",
+    "draft_issues": {
+      "section3": "Thời hạn giữ thư hỗ trợ và quy trình xóa thư: đang chờ chủ vận hành xác nhận; chưa công bố một thời hạn cụ thể.",
+      "section8": "Bản dự thảo hiện tại chưa có ngày hiệu lực."
+    }
+  },
+  "public_page_modified": false,
+  "source_sha256": {
+    "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt": "559d038cf7ad50300f43a51b21e3d36ce536ddf5a3f958f0571db0a388a66272",
+    "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt": "bab36cb79bccde6d76165daee85670209ac38234416c960c5803261bcfe26025"
+  },
+  "previous_source_sha256": {
+    "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt": "a705b38cd001fd1e34790e91eeb5efd4c1477e5bb6fb25512da62c02871d1b49",
+    "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt": "5fc7391816a381b982a93a33f202d7b04a16e1ef5030e405a97105c62cf118d2"
+  },
+  "build_exit_code": 0,
+  "build_log": "reports/releases/20261029-policy-link/build.log",
+  "build_log_sha256": "228d1d7cc18c4e31f27ac59175f67876ebe6e37acc750391bc8385ef633a6e19",
+  "lint": {
+    "errors": 0,
+    "warnings": 6,
+    "warning_ids": [
+      "ConfigurationScreenWidthHeight",
+      "ConfigurationScreenWidthHeight",
+      "ObsoleteSdkInt",
+      "VectorPath",
+      "MonochromeLauncherIcon",
+      "MonochromeLauncherIcon"
+    ]
+  },
+  "device_tests": "NOT_RUN",
+  "new_aab_built": false,
+  "previous_aab_contains_link": false,
+  "network_permission_added": false,
+  "uploaded": false,
+  "published": false,
+  "policy_approval": "PENDING_OWNER_RETENTION_AND_EFFECTIVE_DATE",
+  "limitations": [
+    "Compile/lint is not runtime navigation/no-browser verification",
+    "Existing signed/unsigned artifacts do not include this source delta",
+    "Corpus licensing/review and upload key remain separate unresolved inputs"
+  ]
+}

@@ -1,0 +1,19 @@
+﻿finding_id,classification,title,type,policy_refs,status,report
+GP-01,Blocker,Quyền nội dung và danh tính bản dịch chưa xác minh,quyền nội dung; cần PO/chủ thể quyền xác nhận.,P05,OPEN / audit only,README.md
+GP-02,Blocker,Chưa có gói AAB release có nội dung và chữ ký hợp lệ,kỹ thuật/release engineering.,"P02,P06",OPEN / audit only,README.md
+GP-03,Blocker,Privacy Policy hiện chưa đầy đủ và chưa có URL công khai được xác minh,khoảng trống yêu cầu policy trước submission.,P03,OPEN / audit only,README.md
+GP-04,High,Chưa có bộ khai báo Data safety khớp gửi góp ý,hồ sơ compliance; tình trạng form trong Console chưa xác minh.,P04,OPEN / audit only,README.md
+GP-05,High,Chưa chốt retention và quy trình xóa góp ý ở mailbox,quyết định vận hành/quyền riêng tư.,"P03,P04",OPEN / audit only,README.md
+GP-06,High,Chưa có nghiệm thu release trên ma trận thiết bị phù hợp,"quality/verification gap, chưa phải chứng minh app đang lỗi.",P06,OPEN / audit only,README.md
+GP-07,High,Kênh góp ý công khai có hạn mức toàn cục nhỏ và dễ bị chiếm quota,kỹ thuật/vận hành; không có bằng chứng vi phạm policy trực tiếp.,"P03,P06",OPEN / audit only,README.md
+GP-08,Medium,Corpus chưa hiệu đính/duyệt và còn ngoại lệ nguồn,chất lượng nội dung; tách khỏi quyền ở GP-01.,"P06,P10",OPEN / audit only,README.md
+GP-09,Medium,Copy còn trạng thái nội bộ và mô tả mục đích cần PO duyệt cho public,UX/metadata/editorial review; không tự kết luận vi phạm tôn giáo.,"P06,P10,P13",OPEN / audit only,README.md
+GP-10,Medium,Tài liệu bàn giao còn thông tin đã cũ/mâu thuẫn trạng thái,governance/reproducibility.,,OPEN / audit only,README.md
+GP-11,Medium,Chưa có hồ sơ kiểm điều kiện license của dependencies/assets,license distribution evidence gap.,P05,OPEN / audit only,README.md
+GP-12,Medium,"Khả năng co giãn layout chưa được xác minh, lint có cảnh báo liên quan",UX/compatibility.,P06,OPEN / audit only,README.md
+GP-13,Low,"Launcher chưa có monochrome icon, vector dài",polish/performance recommendation.,"P06,P10",OPEN / audit only,README.md
+GP-14,Not Verified,"Tài khoản, xác minh và điều kiện production access",chỉ xác minh trong Console; có thể là blocker.,"P08,P12",OPEN / audit only,README.md
+GP-15,Not Verified,"App content, tuổi mục tiêu và phân loại nội dung",Console + PO; mandatory forms chưa có bằng chứng.,"P09,P13,P14",OPEN / audit only,README.md
+GP-16,Not Verified,Bảo mật/SDK release và hành vi mạng thực tế,verification gap; không có bằng chứng SDK độc hại hay CVE cụ thể.,"P03,P11",OPEN / audit only,README.md
+GP-17,Not Verified,Store listing và định danh/chữ ký/version phát hành,PO/Console/release assets; có thể chặn submission.,"P02,P10,P12",OPEN / audit only,README.md
+GP-18,Not Verified,16KB runtime và bundle-generated APK,compatibility verification gap; kiểm tĩnh hiện tại đạt trong phạm vi nêu dưới.,"P01,P07,P14",OPEN / audit only,README.md

@@ -1,0 +1,361 @@
+{
+  "status": "immutable historical evidence;not current specification",
+  "captured_at_utc": "2026-10-25T09:17:12.520400+00:00",
+  "source_audit": "docs/audits/2026-10-25/observations.json",
+  "files": {
+    "design/assets/lucide-LICENSE": {
+      "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+      "bytes": 3208
+    },
+    "design/assets/lucide.min.js": {
+      "sha256": "ab85225ecc1daa2033607856f03dd2dabcbc08e2d260a5b97e17c690aa929766",
+      "bytes": 397450
+    },
+    "design/audit/search-empty-review.png": {
+      "sha256": "a9262f87a69578bea63cccddb5c957c5b2e5d1cbb60bf9c5f5ef0749ebd2ae30",
+      "bytes": 30719
+    },
+    "design/figma-foundations.json": {
+      "sha256": "9cf7f78e0b0c373c29f888633ca3d3f62f598b7ff2aa0effb9c15dd37c6a6707",
+      "bytes": 7526
+    },
+    "design/figma-handoff.json": {
+      "sha256": "3bd16ec87f34638c09bc4d65bec8aa8e382d389fb6121a4c9650c8b9f52e2c6b",
+      "bytes": 3968
+    },
+    "design/figma-icons.json": {
+      "sha256": "90efea84151c4bd3b99a6d2d458bad61c1a78c5f89dd5871ef356f0565298c52",
+      "bytes": 7035
+    },
+    "design/figma-prototype-state.json": {
+      "sha256": "23553f558e59e4fc8d7d571335e2e2030807e5a1e75b26134d2b1a5905ffc723",
+      "bytes": 14723
+    },
+    "design/figma-revision-attempt.json": {
+      "sha256": "79ec0191e844792d1da3e1b8720c97168ab98e0fe2c89ddbda7fb7282cd1f51e",
+      "bytes": 1622
+    },
+    "design/figma-screens.json": {
+      "sha256": "6bd9eef0cf26807c7110a5861a84628ed19292fdf2b31a6e4e4d30389bd85060",
+      "bytes": 53595
+    },
+    "design/mockup-overview.png": {
+      "sha256": "08cab0e76eb3807c92a9287b97de8f7ac2daab0fccb0d2097249c61541736243",
+      "bytes": 704198
+    },
+    "design/prototype-app.js": {
+      "sha256": "ff24f1ed06e26a9a7730525788e91464017bc480fa6c33cf4ad768d8bcfe27a1",
+      "bytes": 41277
+    },
+    "design/prototype-data.js": {
+      "sha256": "2fecf4144aca926e6833a642693d9e0d7b2071c12ec4bf03684ce3b74daf294e",
+      "bytes": 26849
+    },
+    "design/prototype-data.json": {
+      "sha256": "55a082c9d8b214a35079be32c9cdddf71fd4892f9e7762d9199a347127b253db",
+      "bytes": 26825
+    },
+    "design/prototype-failure-qa.json": {
+      "sha256": "254158465a2645107d56cf1569b3be9b38b692abda27f2a90d1a619ce1c083d6",
+      "bytes": 856
+    },
+    "design/prototype-fragment.html": {
+      "sha256": "6887697d8038941ec029694f7711f6e836f4e6776f7a0725a8efdca99a450529",
+      "bytes": 28871
+    },
+    "design/prototype-qa.json": {
+      "sha256": "e74e39f07d74786cb8d0f7c821f3da433679e98a20c49c053616710d8618d2c1",
+      "bytes": 3402
+    },
+    "design/prototype-shell.html": {
+      "sha256": "e03e873559aab374f34ccc64ffbeef404f24e2aaab69012dad8116cb5013bbfa",
+      "bytes": 1406
+    },
+    "design/prototype.html": {
+      "sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "bytes": 98683
+    },
+    "design/README.md": {
+      "sha256": "c35a3705d78aaf07de1dd2d94126e2e296f37f48d3112961e2ff1d13e4ed9486",
+      "bytes": 4819
+    },
+    "design/screens/01-reader.png": {
+      "sha256": "5122f35708d87c5b5ae7652bbe51e0080dbc0f4c40936b71c49e4981ad07eb4d",
+      "bytes": 60016
+    },
+    "design/screens/02-picker.png": {
+      "sha256": "1ce1bea82ccb5a1494cc597c4a540ca1e380926b997476a99202172960cc1def",
+      "bytes": 34361
+    },
+    "design/screens/03-search.png": {
+      "sha256": "edbad6225f2187f944a473b2166c6f59fc02f9f52ab30f320a874b951bb9fe4f",
+      "bytes": 47907
+    },
+    "design/screens/04-saved.png": {
+      "sha256": "e89e9b419d1942cf4a572d886002b803c18b0149cfa52392ae6ac763f22e225b",
+      "bytes": 34696
+    },
+    "design/screens/05-appearance.png": {
+      "sha256": "4ec20373021426f83bae0c6ee398a879e7be5b73becc05d1bc10ecfa2f06fdb8",
+      "bytes": 42926
+    },
+    "design/screens/06-reader-dark.png": {
+      "sha256": "9bb1f97e12f48f3ae2ec7c8cf522faec94b64cf2635391b5b0ee7761530c047d",
+      "bytes": 65207
+    },
+    "design/screens/07-search-empty.png": {
+      "sha256": "cf8c4def7bb947e4fcf1e265a9b2e0cc6fed170f663de4d78bf9ff427cbec0ac",
+      "bytes": 31259
+    },
+    "design/screens/08-settings.png": {
+      "sha256": "4c34b3d6b67f421651f5c3d1fea557edd351067992b3328b01f1bb9e6f9422b8",
+      "bytes": 37696
+    },
+    "design/screens/09-feedback-live.png": {
+      "sha256": "541f89344b6722e4d72e0c7608b54ef797439512dca4d8718110c532baec5d9d",
+      "bytes": 42965
+    },
+    "design/screens/09-feedback.png": {
+      "sha256": "c101e64ad16af6b167889c7191d9208cbb4a564f945e3d4a4b5ce4fe769f8e3b",
+      "bytes": 41221
+    },
+    "design/screens/10-feedback-preview.png": {
+      "sha256": "a59e43025e7ac299528f9cd43afe7b2bca7e946e79f8dad393a2818374076273",
+      "bytes": 39368
+    },
+    "design/screens/11-settings-footer-live.png": {
+      "sha256": "569b87b2f933cbbeea4edefcfd92ca5d280afac6e75363a79002e9ce895a15a4",
+      "bytes": 42559
+    },
+    "design/screens/figma-native-appearance.png": {
+      "sha256": "a95bcb117a01828150bff65dfa70ac120829fdf0fbea12f2882d3b55f705a8da",
+      "bytes": 28840
+    },
+    "design/screens/figma-native-dark.png": {
+      "sha256": "1929a9c33e495ff19e4c60e4ad4dc2d75cbb77fb794df6e91d7ce96d682d4e3c",
+      "bytes": 55692
+    },
+    "design/screens/figma-native-overview-known-issue.png": {
+      "sha256": "c1299bd1ef2d53edc142420ffa85db6cf2aad1fbaee4b86fd60e33c276c54e1d",
+      "bytes": 90000
+    },
+    "design/screens/figma-native-picker-known-issue.png": {
+      "sha256": "a82151aa7f8968671ee94e4420fc70df3328fdc091eb386636bb4430edb767cc",
+      "bytes": 30013
+    },
+    "design/screens/figma-native-reader.png": {
+      "sha256": "9a3ffc4f3798cca497b28a605cfd475f83d9afc5d8882f481d95ad727283fddd",
+      "bytes": 55637
+    },
+    "design/screens/figma-ui-guest-blocker.png": {
+      "sha256": "55f6e07532eeb477cbf8dc379dc926d5412058bdbbf4fabf2fed726074cdc997",
+      "bytes": 59778
+    },
+    "design/tokens.json": {
+      "sha256": "2be80e6415f7c598458d91e1c14258536d7f97ebb53d5995df1c955988ecf6d0",
+      "bytes": 7232
+    },
+    "docs/01-yeu-cau-san-pham.md": {
+      "sha256": "3e03e049bd7a43ba11d31f781776f45b11fb83f6ecf78fe66ed87e09d4d9d0a7",
+      "bytes": 24614
+    },
+    "docs/02-khao-sat-va-quyet-dinh.md": {
+      "sha256": "53db897a0f94a31f71d70fb77fd46299edfd9cdee833c74f95fe83066d0d3595",
+      "bytes": 11204
+    },
+    "docs/03-product-backlog.md": {
+      "sha256": "97049f6cbc1424120909e9ef22154924d12dfae98558be576e7049d8e304cb7e",
+      "bytes": 15280
+    },
+    "docs/04-chuyen-doi-pdf-mot-lan.md": {
+      "sha256": "ebc5a8939217040624615ea9d4e47bb707b3cf6a3f93c947422cdf252dedcad2",
+      "bytes": 21222
+    },
+    "docs/05-ten-ung-dung-va-aso.md": {
+      "sha256": "1d7a3b8d884fb9df4bb0af425f122c033ed0aa05e2fafd02721389716551fef1",
+      "bytes": 6778
+    },
+    "docs/06-nen-tang-va-lo-trinh.md": {
+      "sha256": "55041b87f0fb8537cc8d6672d36bedb938bd32e48a919b9464eea886452db522",
+      "bytes": 4848
+    },
+    "docs/07-thiet-ke-ux-va-handoff.md": {
+      "sha256": "b27145097ab63c623ea66b1243180fcbfbc7eb83bafa8420f54f61280a3dbf3e",
+      "bytes": 17538
+    },
+    "docs/08-danh-gia-ux-va-do-phu-requirements.md": {
+      "sha256": "39ca7429dd867afe06e11074097ca095a3ca6b217094da5b37d8e62a4919ce98",
+      "bytes": 15696
+    },
+    "docs/09-cap-nhat-thiet-ke-sau-ux-review.md": {
+      "sha256": "c1916b968271012c2115bcebd06db9ef5f08aef953d9ad6141beb780d56bbda6",
+      "bytes": 5764
+    },
+    "docs/10-cai-dat-gop-y-va-cau-kinh.md": {
+      "sha256": "d22b28e3f64ec3a3e0d2d07d1e86b7eccbe6a88bc879c01db184a67cf036e60c",
+      "bytes": 3323
+    },
+    "output/bible/bb.delivery-check.json": {
+      "sha256": "6e35a60adc56260638a48ac8785d5d73a296c565c8f6623c605f63d39ac98466",
+      "bytes": 1057
+    },
+    "output/bible/bb.manifest.json": {
+      "sha256": "78fccae28ee2e790121b690e415ac18290f082621b18cf5ff22fa7e91f0c88f5",
+      "bytes": 27845
+    },
+    "output/bible/bb.pages.jsonl": {
+      "sha256": "2cb075fdececb152e58a430e7b8450a8a4645e10eae4e10feecea06e8c470763",
+      "bytes": 5679666
+    },
+    "output/bible/bb.raw-qa.json": {
+      "sha256": "c5bf4eb505b76d112a1f375d7b7b78bf417d2802ca4f0e7fad2741d2ac0cb95a",
+      "bytes": 3879
+    },
+    "output/bible/bb.raw.txt": {
+      "sha256": "4b618f0a51245dd9e50754832b0fa82de648d1ac53fa95cf1d3601d44b0706c9",
+      "bytes": 5471702
+    },
+    "output/bible/bb.reading.txt": {
+      "sha256": "0fe4ba4597c8bf88435094b897bd7f98ae8bd0224229b533a9bb9437a8f8f27d",
+      "bytes": 5566733
+    },
+    "output/bible/bb.structure-report.json": {
+      "sha256": "46c8d32ab575ea0a6b715241f97cfdff844c27a5f7739ce9b64c757969bd7a5c",
+      "bytes": 32389
+    },
+    "output/bible/bb.structured.json": {
+      "sha256": "bcf11c5bbecd509acc48fd2f17da41f59a6c34e6906db5f2f28bdf144f6c05cf",
+      "bytes": 14045631
+    },
+    "output/bible/README.md": {
+      "sha256": "2da1a60622df816514bdd3ce5f06fed66c81ad3ee420c0c742f8ca0aad6eaefb",
+      "bytes": 4802
+    },
+    "README.md": {
+      "sha256": "844c76bd79a5b44189b1f0a7de9ec3c97779b3cfae25c63747fa658ef87f0d0f",
+      "bytes": 3943
+    },
+    "scripts/build_prototype.py": {
+      "sha256": "38fe481e4bf6789071e19f3defdc2214138c7b4d88fa0c1fb8dcc9b016bf48c5",
+      "bytes": 1599
+    },
+    "scripts/export_mockup_overview.py": {
+      "sha256": "56e2b20ca07bb8205f7a286228029a985c5c7ff0a5cd66723b343dcd060282a0",
+      "bytes": 1347
+    },
+    "scripts/export_prototype_screens.cjs": {
+      "sha256": "d0c22371a6d34bd91b6cdc168a7a96a7c591a8dcabc6fe85104164bd9086447f",
+      "bytes": 1334
+    },
+    "scripts/extract_pdf_text.py": {
+      "sha256": "6807420859aed5247f66c7b2a163fa7ed1093e55e1ce307671a2b512f4e0939c",
+      "bytes": 4426
+    },
+    "scripts/figma/01-foundations.generated.js": {
+      "sha256": "ec787b21967100eed6cbe91eff3e981d95c8f3e7c059ec6c75280c62cc18f5a8",
+      "bytes": 22396
+    },
+    "scripts/figma/01-foundations.js": {
+      "sha256": "0020151907d28c511f8c0935764048b6912c9f6c7b63ac070cfe126b9f706d0a",
+      "bytes": 11072
+    },
+    "scripts/figma/02-screens.generated.js": {
+      "sha256": "b976b56369e1490be29906e79976c707e06485676c2408138cb4f08a2e3802fb",
+      "bytes": 54047
+    },
+    "scripts/figma/02-screens.js": {
+      "sha256": "7f5101048bc0551e872dd1070eb83f2ca33a5752cd969e832cd822dca65f9a8d",
+      "bytes": 21573
+    },
+    "scripts/figma/03-polish-and-prototype.generated.js": {
+      "sha256": "4de0a0e234c2cdce885b591f7672ffcec18b111624d606268ad8da9ea070350d",
+      "bytes": 25144
+    },
+    "scripts/figma/03-polish-and-prototype.js": {
+      "sha256": "00b25931aab4de18835ad9e37ebae28b015d405ea8075d2189e2666ba74e3d57",
+      "bytes": 7511
+    },
+    "scripts/figma/04-number-cell-repair.js": {
+      "sha256": "8d2f5f3b2d3a53d52629dc7d16653da8e56e4bac568ab6c0ea2a4523ea89e7b7",
+      "bytes": 1147
+    },
+    "scripts/figma/05-ux-revision-pending.md": {
+      "sha256": "c202083f5373c70c75f6c7196f617de4074a1647b21932b41d2faae927805b4b",
+      "bytes": 2826
+    },
+    "scripts/structure_bible_text.py": {
+      "sha256": "f77b6795df34a53de0009c7a3e1cde253fd9ebd932a922c430c47d57cde2b757",
+      "bytes": 14516
+    },
+    "scripts/verify_prototype.cjs": {
+      "sha256": "3e6fc9177c14c0b018b1787c8aab0e36a70c8246156f86b57195f81684f0cae0",
+      "bytes": 27115
+    },
+    "scripts/verify_prototype_failures.cjs": {
+      "sha256": "aa2db5870a3387bed0e4417ec2861c808a0324ad890d389957e00cf02d1a2fb8",
+      "bytes": 7756
+    },
+    "tmp/pdfs/source-review/contact-1.png": {
+      "sha256": "bf9fee59027b33fe0c8dd36c9a77357d5f800fc375c1bb89d4c0a9d260fe57cb",
+      "bytes": 873166
+    },
+    "tmp/pdfs/source-review/contact-2.png": {
+      "sha256": "b8697da0f70f357aeca432165e238cf1d9e57032bb24fbbe60015a21a1c040fd",
+      "bytes": 678585
+    },
+    "tmp/pdfs/source-review/page-0001.png": {
+      "sha256": "f883b9655857ddf707c3cdf34d657e901059bba3f84262ee8a0de449a28b00fc",
+      "bytes": 160081
+    },
+    "tmp/pdfs/source-review/page-0003.png": {
+      "sha256": "c07c0e68ab3d10c0fcd9b9831edbf9ec70f00960e337f119f81fc4b3127d3821",
+      "bytes": 154657
+    },
+    "tmp/pdfs/source-review/page-0020.png": {
+      "sha256": "574cb3c203125a9f5c424029ef95f689c19b32ec68e0b95ef943f067ca9c32ae",
+      "bytes": 162445
+    },
+    "tmp/pdfs/source-review/page-0100.png": {
+      "sha256": "9dae1ae3ec5a71a6d5aa00cbd86fd11829502bb8ab93f6ae2477ff83921a4fd8",
+      "bytes": 169620
+    },
+    "tmp/pdfs/source-review/page-0500.png": {
+      "sha256": "c05eb0d1b165b52ccb4dda430aa6e3d2714a996696cbd01b44793013f6b6aeb6",
+      "bytes": 182720
+    },
+    "tmp/pdfs/source-review/page-1000.png": {
+      "sha256": "d6737abff1f996aaa496ad721ead12fee2ea4403f4f7840b6443c7e15cbb77be",
+      "bytes": 93877
+    },
+    "tmp/pdfs/source-review/page-1198.png": {
+      "sha256": "4a421682317e94659b5f4f7487ce50943c7b9afd74d619aa6d09b2f6cce8b1c6",
+      "bytes": 15886
+    },
+    "tmp/pdfs/source-review/page-1500.png": {
+      "sha256": "204399835250aec42035d780d091b03d65c83adf073c3b64f46ce88ff3e1bcd5",
+      "bytes": 101810
+    },
+    "tmp/pdfs/source-review/page-1919.png": {
+      "sha256": "a7d8e740742b73c46e420a4f13c786515134dd357852e5f8f464573365ee77b2",
+      "bytes": 139390
+    },
+    "tmp/pdfs/source-review/page-2200.png": {
+      "sha256": "aa972a5b0fc497badc3884492a9533b301005136c85cf7c7e8ff4165713b5dae",
+      "bytes": 149453
+    },
+    "tmp/pdfs/source-review/page-2391.png": {
+      "sha256": "b52fa5d691b2d448ac8ffc243f0c95689fcfc3218dd7cb2013778d8ed3a703ab",
+      "bytes": 150318
+    },
+    "tmp/pdfs/source-review/page-2422.png": {
+      "sha256": "5ef2aad873fc75002d27530f9dd92639733bd4f4d24a8fdcff814f33caf4be25",
+      "bytes": 159320
+    },
+    "tmp/prototype-inline-preview.html": {
+      "sha256": "156ee6dee9f3011a46d16d9599c7ec96c076bacd9204420b0655109a80b9aa7d",
+      "bytes": 168542
+    }
+  },
+  "file_count": 88,
+  "limitations": "No Git commit available;external PDF and live Figma are not copied."
+}

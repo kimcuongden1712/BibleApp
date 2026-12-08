@@ -1,0 +1,14 @@
+.gradle/
+**/build/
+.tooling/
+local.properties
+*.jks
+*.keystore
+keystore.properties
+.idea/
+*.iml
+captures/
+__pycache__/
+*.pyc
+reports/android/local-environment.json
+artifacts/

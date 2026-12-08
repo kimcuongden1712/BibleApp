@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "generatedAt": "2026-10-25T01:36:54.748Z",
+  "prototypeSha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+  "checks": 4,
+  "checkNames": [
+    "failed bookmark save keeps memory and disk unchanged and announces failure",
+    "retry commits the exact pending bookmark after storage becomes available",
+    "failed bookmark removal preserves the item until retry succeeds",
+    "failed data deletion does not announce success or lose existing bookmarks"
+  ],
+  "runtimeErrors": [],
+  "isolation": "Fresh headless browser context with temporary Storage.prototype fault injection; user browser and production source unchanged.",
+  "limitations": [
+    "These tests model browser storage write failure, not native device database durability.",
+    "Source content remains prototype-only and unreviewed."
+  ]
+}

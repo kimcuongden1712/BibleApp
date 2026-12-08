@@ -1,0 +1,47 @@
+{
+  "archive": "android-0.2.0-full.zip",
+  "archive_sha256": "554b91e34dff2eb6539720b96b2550aab86fde57b0874c011e1609137ef9b37c",
+  "version": "0.2.0-full",
+  "files": {
+    "reports/android/build.txt": {
+      "sha256": "ae6af01b8fb9a06b5fccd297f92190be2b811c6b3d8bdc0d01bb53672f47ee1d"
+    },
+    "reports/android/core/TEST-vn.ngoiloibible.core.BibleContentTest.xml": {
+      "sha256": "b5e53aaa82798feea69f99c24fde8d496bb06688b2b2b608fd45c512f3cc24fb"
+    },
+    "reports/android/core/TEST-vn.ngoiloibible.core.BibleSearchTest.xml": {
+      "sha256": "3b892f1a2c7e2bf2c205329f36fb71c7499f590a67a3a22c193645dacbadfd8c"
+    },
+    "reports/android/fixture-tests.txt": {
+      "sha256": "e669b99f73226a3dc56e7d04599eaa645f865264fd825310d7f7af81b57e3f81"
+    },
+    "reports/android/instrumentation.json": {
+      "sha256": "35fba0cb40dbd604bba6c84a62505ce9842b018bc0e9ce0025e69362e4401397"
+    },
+    "reports/android/instrumentation.txt": {
+      "sha256": "ab82698bc50ccff2cc2b0075450516e5b04068464e2fed6203c1228a520fd213"
+    },
+    "reports/android/lint.xml": {
+      "sha256": "82ab1be789066d0a97afe9475a2031522c9f8625e83f7faf09bafb41873f01f2"
+    },
+    "reports/android/native-summary.json": {
+      "sha256": "5d287173b862f87ba652cc09db3657f4341cb3a87d5e677e7b719ec0c5b786ee"
+    },
+    "reports/android/release-guard.txt": {
+      "sha256": "2a9abc4e4f19f50928bfe09d1e921b2e247e7438da8782fb5490bb0373d21cea"
+    },
+    "reports/android/screens/last-chapter.png": {
+      "sha256": "76840e1dda4e815c27abf59dbfe284e1f14736be9fa601fe5092145f3b7a316b"
+    },
+    "reports/android/screens/reader.png": {
+      "sha256": "d9c1ac7bfbcf058505e3269a717f969ba1d44dc19912c2071d4ac5b7f0950343"
+    },
+    "reports/android/screens/settings-top.png": {
+      "sha256": "8377a633fdda2abe78d30da86c6ff84752a77d02dcd5f790d8abf6181c561d5a"
+    },
+    "reports/android/screens/settings.png": {
+      "sha256": "f598f424ee8ebecf3ed046d9e3fd7a5903691db65dba553c95e67490e30ac056"
+    }
+  },
+  "status": "Historical75PASS run before UX revisions/content corrections"
+}

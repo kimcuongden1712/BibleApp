@@ -1,0 +1,12 @@
+{
+  "method": "GET",
+  "email_sent": false,
+  "checked_at_utc": "2026-10-26T07:03:56.146189+00:00",
+  "endpoint": "https://script.google.com/macros/s/AKfycbwO8fX1pBpAtTQFql4c5tHq-moYlM9VNPTer4BE_5CK2K8VNvtKUjinMteoU-EqhwOMWw/exec",
+  "status": "unavailable",
+  "http_status": 200,
+  "response_host": "script.google.com",
+  "response_kind": "non_json",
+  "diagnosis": "missing_doGet_in_deployed_version",
+  "error_type": "JSONDecodeError"
+}

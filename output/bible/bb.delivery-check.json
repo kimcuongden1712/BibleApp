@@ -1,0 +1,38 @@
+{
+  "source_lines_reconstructed_exactly": 66440,
+  "all_lines_preserved": true,
+  "structured_output_hashes_match": true,
+  "markdown_link_checks_pass": true,
+  "source_password_not_in_project_docs_or_scripts": true,
+  "summary": {
+    "books_observed": 66,
+    "chapter_headings_observed": 1189,
+    "verse_number_candidates": 31069,
+    "verified_verses": 0,
+    "chapters_with_candidate_sequence_issue": 40,
+    "hangul_pages": [
+      2391,
+      2397,
+      2398,
+      2401,
+      2405,
+      2409,
+      2411,
+      2416,
+      2418,
+      2420,
+      2422
+    ],
+    "all_nonblank_source_lines_accounted_for": true,
+    "line_accounting": {
+      "source_nonblank_lines": 63318,
+      "standalone_book_title_lines": 66,
+      "source_blank_lines": 3122,
+      "chapter_heading_lines": 1189,
+      "body_nonblank_lines": 62063,
+      "unassigned_nonblank_lines": 0
+    }
+  },
+  "parser_version_verified": "0.1.1",
+  "structure_script_sha256": "f77b6795df34a53de0009c7a3e1cde253fd9ebd932a922c430c47d57cde2b757"
+}

@@ -1,0 +1,103 @@
+{
+  "fileKey": "HEP1h675BGTd6rVhVtn4H4",
+  "fileUrl": "https://www.figma.com/design/HEP1h675BGTd6rVhVtn4H4",
+  "readerUrl": "https://www.figma.com/design/HEP1h675BGTd6rVhVtn4H4?node-id=3-8",
+  "sessionId": "275fff3a-db77-45b8-bff8-53aebef6bf1b",
+  "updated": "2026-10-25",
+  "status": "native_mockup_created_visual_qa_incomplete",
+  "pageId": "0:1",
+  "sectionId": "2:229",
+  "screenCount": 22,
+  "reactionCount": 477,
+  "screens": {
+    "reader": "3:8",
+    "books": "3:179",
+    "chapters": "3:325",
+    "verses": "3:506",
+    "search": "3:690",
+    "saved": "3:774",
+    "appearance": "3:863",
+    "dark": "3:944",
+    "emptySearch": "3:1115",
+    "emptySaved": "3:1189",
+    "settings": "3:1250",
+    "info": "3:1349",
+    "invalid": "3:1424",
+    "delete": "3:1501",
+    "error": "3:1608",
+    "verseAction": "3:1673",
+    "savedReader": "3:1772",
+    "nextChapter": "3:1948",
+    "psalm": "3:2101",
+    "john": "3:2197",
+    "large": "8:753",
+    "small": "8:912"
+  },
+  "knownIssues": [
+    {
+      "id": "number-cell-instance-sizing",
+      "severity": "P1",
+      "description": "Inactive chapter/verse NumberCell instances hug text instead of keeping52x48. Native screenshot confirms unresolved sizing.",
+      "affectedFrames": [
+        "3:325",
+        "3:506"
+      ],
+      "evidence": "screens/figma-native-picker-known-issue.png",
+      "repairScript": "../scripts/figma/04-number-cell-repair.js",
+      "repairApplied": false,
+      "blocker": "Confirmed Figma MCP tool call limit on Starter plan; no native revision applied.",
+      "lastRepairAttempt": "2026-10-25: focused use_figma call rejected before execution by Starter tool-call limit."
+    }
+  ],
+  "verified": [
+    "Native text/vector layers created.",
+    "Body/preview text reflow repaired; reader, appearance and dark screenshots inspected.",
+    "Prototype reactions committed according to execution ledger."
+  ],
+  "limitations": [
+    "Reaction count is structural evidence, not verification of every individual navigation route.",
+    "Source corpus has not been fully proofread.",
+    "HTML prototype has separate functional checks; do not infer native app implementation from it."
+  ],
+  "latestRevisionAttempt": {
+    "date": "2026-10-25",
+    "requested_by": "User requested revisions from docs/08 UI/UX review.",
+    "fileKey": "HEP1h675BGTd6rVhVtn4H4",
+    "sessionId": "275fff3a-db77-45b8-bff8-53aebef6bf1b",
+    "plan_confirmed": "starter",
+    "action": "One focused NumberCell instance repair attempt through use_figma.",
+    "result": "blocked_before_execution",
+    "provider_message": "You've reached the Figma MCP tool call limit on the Starter plan.",
+    "canvas_mutations_applied": false,
+    "repairScript": "scripts/figma/04-number-cell-repair.js",
+    "no_retry_or_paid_upgrade_performed": true,
+    "pending_native_scope": [
+      "UX-02 fixed chapter/verse instance sizing",
+      "UX-03 readable UI labels and 48px controls",
+      "UX-04 compact reader chrome",
+      "UX-05 bookmark discovery hint",
+      "UX-06 edit-query route keeps query state",
+      "UX-07 state-dependent empty-search copy",
+      "UX-09 factual source metadata"
+    ],
+    "preserved": {
+      "screenCount": 22,
+      "reactionCount": 477
+    },
+    "uiFallback": {
+      "date": "2026-10-25",
+      "method": "Figma editor UI through CUA in a separate hidden tab",
+      "result": "guest_editor_no_edit_session",
+      "observedText": "Sign up to comment, edit, inspect and more.",
+      "observedControls": [
+        "Sign up",
+        "Continue with Google"
+      ],
+      "evidence": "screens/figma-ui-guest-blocker.png",
+      "nativeMutationsApplied": false,
+      "authenticationAttempted": false,
+      "temporaryTabClosed": true
+    },
+    "remainingBlocker": "MCP Starter tool-call limit; browser fallback is a guest editor with no authenticated edit session."
+  }
+}

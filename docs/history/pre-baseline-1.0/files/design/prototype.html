@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>Ngôi lời: Bible Kinh Thánh — Prototype</title><style>
+body{margin:0;padding:12px 16px;background:light-dark(#f7f8f4,#0f1a15)}
+body.nl-standalone #nl-mockup{height:calc(100dvh - 24px);display:flex;flex-direction:column}
+body.nl-standalone #nl-mockup .nl-review{flex-shrink:0;padding:2px 0 10px;gap:6px;min-height:44px}
+body.nl-standalone #nl-mockup .nl-stage{flex:1;min-height:0;padding:12px 16px;align-items:center}
+body.nl-standalone #nl-mockup .nl-device{height:100%;max-height:844px;min-height:0}
+body.nl-standalone #nl-mockup .nl-review-foot{flex-shrink:0;padding:8px 2px 0;font-size:11px;line-height:1.3;gap:6px}
+@media(max-width:430px){body{padding:8px}body.nl-standalone #nl-mockup{height:calc(100dvh - 16px)}body.nl-standalone #nl-mockup .nl-stage{padding:4px 0}body.nl-standalone #nl-mockup .nl-review{font-size:10px;padding-bottom:6px}body.nl-standalone #nl-mockup .nl-review label{font-size:12px}body.nl-standalone #nl-mockup .nl-review select{font-size:13px;padding-top:6px;padding-bottom:6px}body.nl-standalone #nl-mockup .nl-review-foot{font-size:10px;padding-top:5px}}
+</style><script src="assets/lucide.min.js"></script></head><body class="nl-standalone">
+<div id="nl-mockup" data-revision="0.3.0">
+  <div class="nl-review">
+    <span>NGÔI LỜI <span class="nl-review-dot">/</span> MOBILE PROTOTYPE</span>
+    <label>Màn hình <select id="nl-preview" aria-label="Màn hình xem trước">
+      <option value="reader">Đọc Kinh Thánh</option><option value="picker">Chọn đoạn</option>
+      <option value="search">Tìm kiếm</option><option value="saved">Đã lưu</option>
+      <option value="appearance">Hiển thị</option><option value="dark">Đọc tối</option>
+      <option value="empty">Không có kết quả</option><option value="settings">Cài đặt</option><option value="feedback">Góp ý</option>
+    </select></label>
+  </div>
+  <div class="nl-stage viz-dotted-background">
+    <div class="nl-device" id="nl-device" data-theme="system" aria-label="Ngôi lời: Bible Kinh Thánh, bản mẫu điện thoại">
+      <div class="nl-status"><span>9:41</span><span class="nl-status-icons"><i data-lucide="signal" aria-hidden="true"></i><i data-lucide="wifi" aria-hidden="true"></i><i data-lucide="battery-full" aria-hidden="true"></i></span></div>
+      <header class="nl-header"><div><span class="nl-wordmark">Ngôi lời<span class="nl-wordmark-period">.</span></span><span class="nl-edition">Kinh Thánh tiếng Việt</span></div><span class="nl-offline"><i data-lucide="circle-check" aria-hidden="true"></i> Có sẵn trên máy</span></header>
+      <div id="nl-body" class="nl-body"></div>
+      <div id="nl-chapter-nav" class="nl-chapter-nav"></div>
+      <nav class="nl-bottom-nav" aria-label="Điều hướng chính">
+        <button type="button" data-tab="reader"><i data-lucide="book-open" aria-hidden="true"></i><span>Đọc</span></button>
+        <button type="button" data-tab="search"><i data-lucide="search" aria-hidden="true"></i><span>Tìm kiếm</span></button>
+        <button type="button" data-tab="saved"><i data-lucide="bookmark" aria-hidden="true"></i><span>Đã lưu</span></button>
+        <button type="button" data-tab="settings"><i data-lucide="sliders-horizontal" aria-hidden="true"></i><span>Cài đặt</span></button>
+      </nav>
+      <div class="nl-home-indicator" aria-hidden="true"></div>
+      <div id="nl-overlay" class="nl-overlay" hidden></div>
+      <div id="nl-toast" class="nl-toast" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+  <div class="nl-review-foot"><span>Đọc · Tìm · Lưu · Cá nhân hóa</span><span>Dữ liệu minh họa · 4 chương</span></div>
+</div>
+<style>
+#nl-mockup{color-scheme:light dark;font-family:"Segoe UI",Arial,sans-serif;color:light-dark(#233a32,#e8ede7);width:100%;max-width:736px;margin:0 auto}
+#nl-mockup *{box-sizing:border-box}#nl-mockup button,#nl-mockup input,#nl-mockup select{font:inherit}#nl-mockup button{cursor:var(--cursor-interaction,pointer)}
+#nl-mockup .nl-review{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0 20px;font-size:11px;font-weight:600;letter-spacing:1.4px}#nl-mockup .nl-review-dot{padding:0 8px;opacity:.35}#nl-mockup .nl-review label{display:flex;gap:10px;align-items:center;font-size:12px;letter-spacing:0;font-weight:400}#nl-mockup .nl-review select{max-width:210px;padding:8px 28px 8px 10px;border:1px solid light-dark(#c8cec4,#52645a);background:light-dark(#fffef9,#1c3027);color:inherit;border-radius:8px;font-size:13px}
+#nl-mockup .nl-stage{display:flex;justify-content:center;align-items:flex-start;padding:24px 16px;background-color:light-dark(#edf0e9,#15221c);border-radius:12px}
+#nl-mockup .nl-device{--nl-paper:light-dark(#f7f4ed,#14241e);--nl-surface:light-dark(#fffef9,#1c3027);--nl-ink:light-dark(#233a32,#e8ede7);--nl-muted:light-dark(#5c6b62,#afbeb3);--nl-green:light-dark(#1f4b3e,#b6d0bc);--nl-on-green:light-dark(#fffef9,#173126);--nl-soft:light-dark(#e2ebdf,#304c3c);--nl-line:light-dark(#dcddd3,#385045);--nl-error:light-dark(#9e342b,#ffb4a9);--nl-font:20px;--nl-leading:1.78;position:relative;width:390px;max-width:100%;height:844px;border:1px solid var(--nl-line);border-radius:30px;background:var(--nl-paper);color:var(--nl-ink);overflow:hidden;box-shadow:0 18px 50px light-dark(#1d382519,#00000030)}
+#nl-mockup .nl-device[data-theme=light]{color-scheme:light}#nl-mockup .nl-device[data-theme=dark]{color-scheme:dark}
+#nl-mockup .nl-device button{color:inherit;background:none;border:0;padding:0}#nl-mockup .nl-device button:focus-visible,#nl-mockup .nl-device input:focus-visible,#nl-mockup .nl-device select:focus-visible{outline:2px solid var(--nl-green);outline-offset:2px}
+#nl-mockup .nl-device svg{width:20px;height:20px;stroke-width:1.6;flex-shrink:0;vertical-align:middle}#nl-mockup [hidden]{display:none!important}
+#nl-mockup .nl-status{height:34px;display:flex;justify-content:space-between;align-items:center;padding:9px 25px 0;font-size:13px;font-weight:600}#nl-mockup .nl-status-icons{display:flex;align-items:center;gap:5px}#nl-mockup .nl-status-icons svg{width:15px;height:15px}
+#nl-mockup .nl-header{height:82px;padding:15px 24px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px}#nl-mockup .nl-wordmark{font:29px/1.05 "Times New Roman",serif;letter-spacing:-1.2px;display:block;color:var(--nl-green)}#nl-mockup .nl-wordmark-period{color:var(--nl-muted)}#nl-mockup .nl-edition{display:block;font-size:9px;letter-spacing:1.7px;margin-top:8px;color:var(--nl-muted)}#nl-mockup .nl-offline{font-size:11px;white-space:nowrap;display:flex;align-items:center;gap:5px;color:var(--nl-green);padding-top:10px}#nl-mockup .nl-offline svg{width:13px;height:13px}
+#nl-mockup .nl-body{position:absolute;inset:116px 0 91px;overflow:hidden;display:flex;flex-direction:column}#nl-mockup .nl-body.nl-reading-body{bottom:151px}
+#nl-mockup .nl-reader-tools{padding:9px 19px 12px 24px;border-bottom:1px solid var(--nl-line);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-shrink:0}#nl-mockup .nl-location{font-size:15px;min-height:44px;display:flex;align-items:center;gap:9px;font-weight:600;text-align:left}#nl-mockup .nl-location svg{width:16px;height:16px;color:var(--nl-muted)}#nl-mockup .nl-aa{font-family:"Times New Roman",serif;font-size:22px;min-width:44px;min-height:44px;border-radius:12px!important;background:var(--nl-surface)!important}
+#nl-mockup .nl-scroll{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--nl-line) transparent;flex:1;min-height:0}#nl-mockup .nl-reader{padding:26px 24px 40px}#nl-mockup .nl-overline{font-size:10px;letter-spacing:2px;font-weight:600;color:var(--nl-muted);text-transform:uppercase;margin:0 0 12px}#nl-mockup .nl-chapter-title{font:38px/1.15 "Times New Roman",serif;letter-spacing:-1.2px;margin:0 0 10px;color:var(--nl-ink);font-weight:400}#nl-mockup .nl-section-title{font-size:13px;font-weight:500;line-height:1.6;color:var(--nl-muted);margin:0 0 22px}#nl-mockup .nl-section-break{font-size:14px;font-weight:600;line-height:1.5;color:var(--nl-green);margin:25px 0 12px}
+#nl-mockup .nl-verse{display:block;position:relative;width:100%;font:var(--nl-font)/var(--nl-leading) "Times New Roman",serif!important;letter-spacing:.03px;text-align:left;margin:0 0 17px;padding:0 0 0 0!important;border-radius:6px!important;transition:background .12s ease}#nl-mockup .nl-verse:focus-visible{outline-offset:4px!important}#nl-mockup .nl-verse.nl-highlighted{background:var(--nl-soft)!important;box-shadow:0 0 0 8px var(--nl-soft)}#nl-mockup .nl-verse-number{font:11px/1 "Segoe UI",Arial,sans-serif;color:var(--nl-muted);vertical-align:super;margin-right:7px;letter-spacing:0}#nl-mockup .nl-verse-saved{position:absolute;left:-16px;top:9px;width:3px;height:18px;border-radius:2px;background:var(--nl-green)}
+#nl-mockup .nl-chapter-nav{position:absolute;left:0;right:0;bottom:91px;height:60px;border-top:1px solid var(--nl-line);display:flex;align-items:center;justify-content:space-between;padding:7px 14px;background:var(--nl-paper)}#nl-mockup .nl-chapter-nav button{display:flex;gap:6px;align-items:center;font-size:12px;min-height:44px;padding:0 8px}#nl-mockup .nl-chapter-nav button:disabled{opacity:.32;cursor:default}#nl-mockup .nl-chapter-nav .nl-chapter-small{color:var(--nl-muted);font-size:11px}
+#nl-mockup .nl-bottom-nav{position:absolute;left:0;right:0;bottom:21px;height:70px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--nl-line);background:var(--nl-surface);padding:8px 9px 4px}#nl-mockup .nl-bottom-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:10px;color:var(--nl-muted);border-radius:14px}#nl-mockup .nl-bottom-nav button svg{width:21px;height:21px}#nl-mockup .nl-bottom-nav button[aria-current=page]{color:var(--nl-green);font-weight:600;background:var(--nl-soft)}#nl-mockup .nl-home-indicator{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:92px;height:4px;border-radius:4px;background:var(--nl-ink);opacity:.8}
+#nl-mockup .nl-page-head{padding:20px 24px 18px;flex-shrink:0}#nl-mockup .nl-page-title{font:34px/1.2 "Times New Roman",serif;letter-spacing:-1px;font-weight:400;margin:0 0 8px}#nl-mockup .nl-page-sub{font-size:13px;color:var(--nl-muted);line-height:1.6;margin:0}#nl-mockup .nl-search-box{margin-top:23px;display:flex;align-items:center;gap:8px;min-height:52px;border:1px solid var(--nl-line);background:var(--nl-surface);border-radius:13px;padding:0 12px}#nl-mockup .nl-search-box>svg{color:var(--nl-muted);width:19px}#nl-mockup .nl-search-box input{width:100%;min-width:0;min-height:48px;border:0;outline:none;background:none;color:var(--nl-ink);font-size:14px}#nl-mockup .nl-search-box input::placeholder{color:var(--nl-muted);opacity:.85}#nl-mockup .nl-icon-button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;flex-shrink:0;border-radius:12px!important}#nl-mockup .nl-search-option{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-size:12px;color:var(--nl-muted);gap:10px}#nl-mockup .nl-check{display:flex;align-items:center;gap:7px;min-height:44px}#nl-mockup .nl-check input{accent-color:var(--nl-green);width:16px;height:16px}#nl-mockup .nl-result-summary{font-size:11px;color:var(--nl-muted);padding:13px 24px;background:var(--nl-paper);border-top:1px solid var(--nl-line);border-bottom:1px solid var(--nl-line)}
+#nl-mockup .nl-results{padding:0 24px 24px}#nl-mockup .nl-result{width:100%;display:block;text-align:left;padding:20px 0!important;border-bottom:1px solid var(--nl-line)!important}#nl-mockup .nl-result-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}#nl-mockup .nl-ref{font-size:13px;color:var(--nl-green);font-weight:600}#nl-mockup .nl-result-text{font:17px/1.75 "Times New Roman",serif;margin:0;color:var(--nl-ink)}#nl-mockup mark{background:var(--nl-soft);color:var(--nl-green);border-radius:2px;padding:1px 2px}
+#nl-mockup .nl-empty{min-height:360px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:35px 28px;gap:14px}#nl-mockup .nl-empty-icon{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;background:var(--nl-soft);color:var(--nl-green);margin-bottom:8px}#nl-mockup .nl-empty-icon svg{width:28px;height:28px}#nl-mockup .nl-empty h3{font:25px/1.35 "Times New Roman",serif;margin:0;font-weight:400}#nl-mockup .nl-empty p{font-size:14px;line-height:1.7;color:var(--nl-muted);margin:0;max-width:270px}#nl-mockup .nl-primary{min-height:48px;background:var(--nl-green)!important;color:var(--nl-on-green)!important;border-radius:12px!important;padding:0 20px!important;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}#nl-mockup .nl-secondary{min-height:44px;border:1px solid var(--nl-line)!important;border-radius:12px!important;padding:0 16px!important;font-size:14px}
+#nl-mockup .nl-saved-item{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--nl-line);padding:5px 0}#nl-mockup .nl-saved-item .nl-result{border-bottom:0!important;min-width:0;flex:1}#nl-mockup .nl-saved-item .nl-result-text{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}#nl-mockup .nl-saved-date{font-size:10px;color:var(--nl-muted);margin-top:10px;display:block}
+#nl-mockup .nl-settings-content{padding:0 24px 30px}#nl-mockup .nl-settings-label{margin:26px 0 10px;font-size:10px;letter-spacing:1.5px;color:var(--nl-muted);font-weight:600}#nl-mockup .nl-setting-row{width:100%;display:flex;align-items:center;gap:12px;text-align:left;min-height:70px;border-bottom:1px solid var(--nl-line)!important;padding:11px 0!important}#nl-mockup .nl-setting-row>svg{color:var(--nl-green);width:20px;height:20px}#nl-mockup .nl-setting-text{flex:1;min-width:0}#nl-mockup .nl-setting-title{display:block;font-size:14px;line-height:1.6}#nl-mockup .nl-setting-detail{display:block;font-size:11px;line-height:1.5;color:var(--nl-muted);margin-top:2px}#nl-mockup .nl-setting-row .nl-chevron{width:16px;color:var(--nl-muted)}#nl-mockup .nl-version{font-size:11px;text-align:center;margin-top:32px;color:var(--nl-muted);line-height:1.8}
+#nl-mockup .nl-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;background:#09201670;z-index:10;isolation:isolate}#nl-mockup .nl-sheet{width:100%;max-height:84%;background:var(--nl-paper);border-radius:26px 26px 0 0;display:flex;flex-direction:column;overflow:hidden;padding:0 24px 24px;box-shadow:0 -8px 40px #00000010}#nl-mockup .nl-sheet-handle{width:34px;height:4px;border-radius:4px;background:var(--nl-line);margin:11px auto 6px;flex-shrink:0}#nl-mockup .nl-sheet-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:12px;flex-shrink:0}#nl-mockup .nl-sheet-heading h2{font:27px/1.25 "Times New Roman",serif;margin:0;font-weight:400}#nl-mockup .nl-sheet-heading .nl-sheet-back{display:flex;align-items:center;gap:7px;min-height:44px;font-size:12px;color:var(--nl-muted)}#nl-mockup .nl-sheet-sub{font-size:12px;color:var(--nl-muted);margin:0 0 18px;line-height:1.6}#nl-mockup .nl-picker-steps{display:flex;gap:18px;padding:5px 0 18px;font-size:12px;color:var(--nl-muted)}#nl-mockup .nl-picker-step.active{color:var(--nl-green);font-weight:600}#nl-mockup .nl-picker-step em{font-style:normal;font-size:10px;border:1px solid var(--nl-line);border-radius:50%;width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;margin-right:5px}#nl-mockup .nl-picker-step.active em{background:var(--nl-green);color:var(--nl-on-green);border-color:var(--nl-green)}#nl-mockup .nl-sheet .nl-search-box{margin-top:0;margin-bottom:14px;flex-shrink:0}#nl-mockup .nl-book-row{display:flex;align-items:center;justify-content:space-between;min-height:53px;width:100%;font-size:14px;border-bottom:1px solid var(--nl-line)!important;text-align:left}#nl-mockup .nl-book-row small{color:var(--nl-muted);font-size:11px;margin-left:10px}#nl-mockup .nl-book-row svg{width:15px;color:var(--nl-muted)}#nl-mockup .nl-book-row.selected{color:var(--nl-green);font-weight:600}#nl-mockup .nl-number-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:0 0 16px}#nl-mockup .nl-number-button{min-width:0;min-height:48px;border:1px solid var(--nl-line)!important;border-radius:10px!important;background:var(--nl-surface)!important;font-size:16px}#nl-mockup .nl-number-button.selected{background:var(--nl-green)!important;color:var(--nl-on-green)!important;border-color:var(--nl-green)!important}
+#nl-mockup .nl-font-preview{padding:20px;border-radius:14px;background:var(--nl-surface);border:1px solid var(--nl-line);margin:0 0 22px}#nl-mockup .nl-font-preview p{font:var(--nl-font)/1.7 "Times New Roman",serif;margin:0 0 12px}#nl-mockup .nl-font-preview span{font-size:10px;color:var(--nl-muted)}#nl-mockup .nl-control-label{display:flex;align-items:center;justify-content:space-between;font-size:13px;margin:18px 0 12px}#nl-mockup .nl-font-control{display:flex;gap:10px;align-items:center}#nl-mockup .nl-font-control input{accent-color:var(--nl-green);min-width:0;flex:1;min-height:44px}#nl-mockup .nl-theme-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 25px}#nl-mockup .nl-theme-option{border:1px solid var(--nl-line)!important;border-radius:12px!important;min-height:80px;display:flex;flex-direction:column;gap:9px;align-items:center;justify-content:center;font-size:12px;background:var(--nl-surface)!important}#nl-mockup .nl-theme-option[aria-pressed=true]{border:2px solid var(--nl-green)!important;background:var(--nl-soft)!important;color:var(--nl-green)}#nl-mockup .nl-sheet .nl-primary{width:100%;flex-shrink:0}#nl-mockup .nl-selected-verse{font:19px/1.75 "Times New Roman",serif;margin:6px 0 20px}#nl-mockup .nl-action-meta{font-size:11px;color:var(--nl-muted);margin:0 0 20px}#nl-mockup .nl-toast{position:absolute;bottom:105px;left:20px;right:20px;border:1px solid var(--nl-line);border-radius:13px;background:var(--nl-green);color:var(--nl-on-green);padding:14px 17px;font-size:13px;line-height:1.5;z-index:20;box-shadow:0 6px 25px #00000020}
+#nl-mockup .nl-information{font-size:14px;line-height:1.75}#nl-mockup .nl-information p{margin:0 0 16px}#nl-mockup .nl-information dl{margin:20px 0}#nl-mockup .nl-information dt{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--nl-muted);margin-top:17px}#nl-mockup .nl-information dd{margin:5px 0 0;font-size:14px}#nl-mockup .nl-danger{color:var(--nl-error)!important}#nl-mockup .nl-confirm-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}#nl-mockup .nl-error-state{padding:12px 0 18px;font-size:13px;color:var(--nl-error);line-height:1.6}#nl-mockup .nl-suggested{padding:12px 24px;display:flex;gap:8px;flex-wrap:wrap}#nl-mockup .nl-suggested button{border:1px solid var(--nl-line);background:var(--nl-surface);border-radius:20px;padding:9px 12px;min-height:44px;font-size:12px;color:var(--nl-green)}
+#nl-mockup .nl-review-foot{font-size:10px;line-height:1.5;color:light-dark(#5c6b62,#aabbaf);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px 3px 0}
+@media(max-width:430px){#nl-mockup .nl-stage{padding:12px 0;background:none;border-radius:0}#nl-mockup .nl-device{border-radius:22px}#nl-mockup .nl-review{font-size:10px;letter-spacing:.8px;padding-bottom:4px}#nl-mockup .nl-review label{width:100%;justify-content:space-between}#nl-mockup .nl-review select{flex:1;max-width:220px}#nl-mockup .nl-header{padding-left:20px;padding-right:20px}#nl-mockup .nl-reader{padding-left:20px;padding-right:20px}#nl-mockup .nl-sheet{padding-left:20px;padding-right:20px}#nl-mockup .nl-wordmark{font-size:27px}#nl-mockup .nl-offline{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#nl-mockup *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Revision 0.2: readable controls, compact reading, accessible actions. */
+#nl-mockup .nl-status{height:28px;padding-top:5px}
+#nl-mockup .nl-header{height:60px;padding:7px 20px 9px;gap:8px}
+#nl-mockup .nl-wordmark{font-size:24px;letter-spacing:-.6px}
+#nl-mockup .nl-edition{font-size:12px;letter-spacing:0;margin-top:3px}
+#nl-mockup .nl-offline{font-size:12px;gap:4px;padding-top:0}
+#nl-mockup .nl-offline svg{width:14px;height:14px}
+#nl-mockup .nl-body{top:88px}
+#nl-mockup .nl-reader-tools{padding:3px 12px 3px 20px;gap:4px;min-height:56px}
+#nl-mockup .nl-location{font-size:15px;min-height:48px;min-width:0;flex:1;gap:4px}
+#nl-mockup .nl-location svg{width:14px;height:14px}
+#nl-mockup .nl-aa{min-width:48px;min-height:48px;font-size:22px;background:none!important}
+#nl-mockup .nl-verse-toolbar{display:flex;align-items:center;gap:4px;flex-shrink:0}
+#nl-mockup [data-action=verse-actions]{min-height:48px;min-width:68px;font-size:13px;display:flex;gap:5px;align-items:center;justify-content:center;white-space:nowrap;color:var(--nl-green)}
+#nl-mockup .nl-save-entry{width:auto}
+#nl-mockup [data-action=verse-actions] svg{width:18px;height:18px}
+#nl-mockup .nl-reader{padding:18px 20px 32px}
+#nl-mockup .nl-overline{font-size:12px;letter-spacing:1.1px;margin-bottom:6px}
+#nl-mockup .nl-chapter-title{font-size:28px;line-height:1.25;letter-spacing:-.4px;margin-bottom:14px}
+#nl-mockup .nl-section-title{font-size:15px;line-height:1.5;margin-bottom:15px}
+#nl-mockup .nl-reading-hint{font:13px/1.5 "Segoe UI",Arial,sans-serif;color:var(--nl-muted);padding:10px 12px;border-radius:10px;background:var(--nl-soft);margin:0 0 20px;display:flex;gap:8px;align-items:flex-start}
+#nl-mockup .nl-reading-hint svg{width:16px;height:16px;margin-top:2px}
+#nl-mockup .nl-reading-hint>span{flex:1;min-width:0}
+#nl-mockup .nl-reading-hint .nl-icon-button{margin:-8px -10px -8px -2px}
+#nl-mockup .nl-inline-section{display:block;font-size:16px;line-height:1.5}
+#nl-mockup .nl-verse{font:var(--nl-font)/var(--nl-leading) "Times New Roman",serif!important;letter-spacing:0;user-select:text;cursor:text}
+#nl-mockup .nl-verse-number{font-size:12px;margin-right:8px;user-select:none}
+#nl-mockup .nl-verse-saved{left:-12px}
+#nl-mockup .nl-chapter-nav{padding-left:10px;padding-right:10px}
+#nl-mockup .nl-chapter-nav button{min-height:48px;font-size:13px;gap:3px}
+#nl-mockup .nl-chapter-nav .nl-chapter-small{font-size:12px}
+#nl-mockup .nl-bottom-nav{height:70px;padding:6px 6px 4px;gap:3px}
+#nl-mockup .nl-bottom-nav button{font-size:12px;min-height:48px;gap:4px}
+#nl-mockup .nl-icon-button{min-width:48px;min-height:48px;width:48px;height:48px}
+#nl-mockup .nl-page-head{padding:17px 20px 15px}
+#nl-mockup .nl-page-title{font-size:30px}
+#nl-mockup .nl-page-sub{font-size:14px;line-height:1.5}
+#nl-mockup .nl-search-box{margin-top:17px;padding:0 4px 0 12px;gap:5px}
+#nl-mockup .nl-search-box input{font-size:16px;min-height:50px;outline-offset:0}
+#nl-mockup .nl-search-box input::-webkit-search-cancel-button,
+#nl-mockup .nl-search-box input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+#nl-mockup .nl-search-option{font-size:13px;margin-top:7px}
+#nl-mockup .nl-check{min-height:48px}
+#nl-mockup .nl-check input{width:18px;height:18px}
+#nl-mockup .nl-result-summary{font-size:12px;line-height:1.5;padding:11px 20px}
+#nl-mockup .nl-results{padding-left:20px;padding-right:20px}
+#nl-mockup .nl-ref{font-size:14px}
+#nl-mockup .nl-result-text{font-size:18px;line-height:1.65}
+#nl-mockup mark,#nl-mockup .nl-highlight{color:var(--nl-green);background:var(--nl-soft);padding:0 2px;border-radius:2px;font-weight:600}
+#nl-mockup .nl-result{padding-top:16px!important;padding-bottom:16px!important}
+#nl-mockup .nl-saved-date{font-size:12px}
+#nl-mockup .nl-empty{min-height:0;padding:26px 20px;gap:12px}
+#nl-mockup .nl-empty h3{font-size:25px}
+#nl-mockup .nl-empty p{font-size:14px;line-height:1.6}
+#nl-mockup .nl-empty-icon{width:56px;height:56px;margin-bottom:3px}
+#nl-mockup .nl-primary,#nl-mockup .nl-secondary{min-height:48px;font-size:15px}
+#nl-mockup .nl-settings-content{padding:0 20px 24px}
+#nl-mockup .nl-settings-label{font-size:12px;letter-spacing:1px;margin-top:20px}
+#nl-mockup .nl-setting-row{min-height:74px;gap:10px}
+#nl-mockup .nl-setting-title{font-size:16px;line-height:1.4}
+#nl-mockup .nl-setting-detail{font-size:13px;line-height:1.4;margin-top:4px}
+#nl-mockup .nl-version{font-size:12px;margin-top:24px}
+#nl-mockup .nl-sheet{max-height:88%;padding:0 20px 20px}
+#nl-mockup .nl-sheet-heading{padding-bottom:9px}
+#nl-mockup .nl-sheet-heading h2{font-size:27px}
+#nl-mockup .nl-sheet-heading .nl-sheet-back{min-height:48px;font-size:14px}
+#nl-mockup .nl-sheet-sub{font-size:14px;line-height:1.5;margin-bottom:15px}
+#nl-mockup .nl-picker-steps{font-size:13px;gap:14px;padding-bottom:14px}
+#nl-mockup .nl-picker-step em{font-size:12px;width:23px;height:23px}
+#nl-mockup .nl-book-row{font-size:16px;min-height:56px;gap:8px}
+#nl-mockup .nl-book-row small{font-size:12px;white-space:nowrap;margin-left:4px}
+#nl-mockup .nl-number-grid{gap:8px}
+#nl-mockup .nl-number-button{min-height:48px}
+#nl-mockup .nl-font-preview{padding:16px;margin-bottom:14px}
+#nl-mockup .nl-font-preview span{font-size:12px}
+#nl-mockup .nl-control-label{font-size:15px;margin:12px 0 7px}
+#nl-mockup .nl-font-control input{min-height:48px}
+#nl-mockup .nl-theme-options{margin-bottom:18px}
+#nl-mockup .nl-theme-option{font-size:14px;min-height:78px}
+#nl-mockup .nl-action-meta{font-size:13px}
+#nl-mockup .nl-source-status{font-size:13px;line-height:1.6;background:var(--nl-soft);color:var(--nl-green);padding:12px;border-radius:10px;margin-bottom:16px}
+#nl-mockup .nl-information{font-size:15px;line-height:1.6}
+#nl-mockup .nl-information dt{font-size:12px;letter-spacing:.8px}
+#nl-mockup .nl-information dd{font-size:15px}
+#nl-mockup .nl-storage-alert{position:absolute;bottom:100px;left:14px;right:14px;z-index:30;border:1px solid var(--nl-error);border-radius:14px;padding:14px;background:var(--nl-surface);color:var(--nl-ink);font-size:14px;line-height:1.5;box-shadow:0 8px 28px #00000020}
+#nl-mockup .nl-storage-alert p{margin:0 0 10px}
+#nl-mockup .nl-storage-alert-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#nl-mockup .nl-storage-alert-actions button{min-height:48px;padding:0 14px!important;font-size:14px;border-radius:10px!important;border:1px solid var(--nl-line)!important}
+#nl-mockup .nl-storage-alert-actions [data-action=retry-save]{background:var(--nl-green)!important;color:var(--nl-on-green)!important;border-color:var(--nl-green)!important}
+#nl-mockup .nl-sheet .nl-storage-alert{position:static;margin:10px 0 14px;box-shadow:none;flex-shrink:0}
+#nl-mockup .nl-toast{font-size:14px;bottom:100px}
+#nl-mockup .nl-suggested{padding-left:20px;padding-right:20px}
+#nl-mockup .nl-suggested button{font-size:14px;min-height:48px}
+#nl-mockup .nl-sheet-back{font-size:14px!important;min-height:48px!important}
+/* Revision 0.3: feedback and a verse in the settings footer. */
+#nl-mockup .nl-settings-verse{margin:28px 0 4px;padding-top:24px;text-align:center;color:var(--nl-green)}
+#nl-mockup .nl-settings-verse::before{content:"";display:block;width:32px;height:2px;background:var(--nl-line);margin:0 auto 18px}
+#nl-mockup .nl-settings-verse blockquote{margin:0 0 10px}
+#nl-mockup .nl-settings-verse blockquote p{font:18px/1.7 "Times New Roman",serif;margin:0;overflow-wrap:anywhere}
+#nl-mockup .nl-settings-verse cite{font-size:13px;line-height:1.5;font-style:normal;color:var(--nl-muted)}
+#nl-mockup .nl-feedback-form{display:flex;flex-direction:column;min-height:0;flex:1;gap:16px}
+#nl-mockup .nl-feedback-fields{padding:0 3px 4px}
+#nl-mockup .nl-field-label{display:block;font-size:14px;line-height:1.5;margin:16px 0 7px;font-weight:600}
+#nl-mockup .nl-field-label span{font-weight:400;color:var(--nl-muted)}
+#nl-mockup .nl-feedback-form input,#nl-mockup .nl-feedback-form textarea,#nl-mockup .nl-feedback-form select{display:block;width:100%;min-width:0;min-height:48px;border:1px solid var(--nl-line);border-radius:12px;padding:11px 12px;background:var(--nl-surface);color:var(--nl-ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}
+#nl-mockup .nl-feedback-form textarea{min-height:120px;resize:vertical;max-height:240px}
+#nl-mockup .nl-feedback-form input::placeholder,#nl-mockup .nl-feedback-form textarea::placeholder{color:var(--nl-muted);opacity:1}
+#nl-mockup .nl-feedback-form textarea:focus-visible{outline:2px solid var(--nl-green);outline-offset:2px}
+#nl-mockup .nl-feedback-caption{display:flex;justify-content:space-between;gap:8px;font-size:12px;line-height:1.5;color:var(--nl-muted);margin-top:7px}
+#nl-mockup .nl-field-hint{font-size:13px;line-height:1.5;color:var(--nl-muted);margin:7px 0 0}
+#nl-mockup .nl-feedback-demo{font-size:13px;line-height:1.5;color:var(--nl-green);background:var(--nl-soft);border-radius:10px;padding:12px;margin:16px 0 0}
+#nl-mockup .nl-feedback-preview .nl-feedback-demo{margin:0 0 14px}
+#nl-mockup .nl-feedback-preview dl{margin:0;font-size:15px;line-height:1.6}
+#nl-mockup .nl-feedback-preview dt{font-size:13px;color:var(--nl-muted);margin:16px 0 5px}
+#nl-mockup .nl-feedback-preview dd{margin:0;overflow-wrap:anywhere}
+#nl-mockup .nl-feedback-copy{white-space:pre-wrap}
+@media(max-width:350px){#nl-mockup .nl-reader-tools{padding-left:16px;padding-right:8px}#nl-mockup .nl-location{font-size:14px}#nl-mockup .nl-location svg{width:12px}#nl-mockup [data-action=verse-actions]{min-width:62px;font-size:12px;gap:3px}#nl-mockup .nl-offline{font-size:12px}#nl-mockup .nl-reader{padding-left:16px;padding-right:16px}#nl-mockup .nl-sheet{padding-left:16px;padding-right:16px}#nl-mockup .nl-picker-steps{gap:9px}#nl-mockup .nl-number-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<script>
+window.NGOI_LOI_DATA = {"books":[{"id":"source-book-001","name":"Sáng Thế Ký","chapters":50},{"id":"source-book-002","name":"Xuất Ai Cập Ký","chapters":40},{"id":"source-book-003","name":"Lê-Vi Ký","chapters":27},{"id":"source-book-004","name":"Dân Số Ký","chapters":36},{"id":"source-book-005","name":"Phục Truyền Luật Lệ Ký","chapters":34},{"id":"source-book-006","name":"Giô-Suê","chapters":24},{"id":"source-book-007","name":"Các Quan Xét","chapters":21},{"id":"source-book-008","name":"Ru-Tơ","chapters":4},{"id":"source-book-009","name":"I Sa-Mu-Ên","chapters":31},{"id":"source-book-010","name":"II Sa-Mu-Ên","chapters":24},{"id":"source-book-011","name":"I Các Vua","chapters":22},{"id":"source-book-012","name":"II Các Vua","chapters":25},{"id":"source-book-013","name":"I Sử Ký","chapters":29},{"id":"source-book-014","name":"II Sử Ký","chapters":36},{"id":"source-book-015","name":"E-Xơ-Ra","chapters":10},{"id":"source-book-016","name":"Nê-Hê-Mi","chapters":13},{"id":"source-book-017","name":"Ê-Xơ-Tê","chapters":10},{"id":"source-book-018","name":"Gióp","chapters":42},{"id":"source-book-019","name":"Thi Thiên","chapters":150},{"id":"source-book-020","name":"Châm Ngôn","chapters":31},{"id":"source-book-021","name":"Truyền Đạo","chapters":12},{"id":"source-book-022","name":"Nhã Ca","chapters":8},{"id":"source-book-023","name":"Ê-Sai","chapters":66},{"id":"source-book-024","name":"Giê-Rê-Mi","chapters":52},{"id":"source-book-025","name":"Ca Thương","chapters":5},{"id":"source-book-026","name":"Ê-Xê-Chi-Ên","chapters":48},{"id":"source-book-027","name":"Đa-Ni-Ên","chapters":12},{"id":"source-book-028","name":"Ô-Sê","chapters":14},{"id":"source-book-029","name":"Giô-Ên","chapters":3},{"id":"source-book-030","name":"A-Mốt","chapters":9},{"id":"source-book-031","name":"Áp-Đia","chapters":1},{"id":"source-book-032","name":"Giô-Na","chapters":4},{"id":"source-book-033","name":"Mi-Chê","chapters":7},{"id":"source-book-034","name":"Na-Hum","chapters":3},{"id":"source-book-035","name":"Ha-Ba-Cúc","chapters":3},{"id":"source-book-036","name":"Sô-Phô-Ni","chapters":3},{"id":"source-book-037","name":"A-Ghê","chapters":2},{"id":"source-book-038","name":"Xa-Cha-Ri","chapters":14},{"id":"source-book-039","name":"Ma-La-Chi","chapters":4},{"id":"source-book-040","name":"Ma-Thi-Ơ","chapters":28},{"id":"source-book-041","name":"Mác","chapters":16},{"id":"source-book-042","name":"Lu-Ca","chapters":24},{"id":"source-book-043","name":"Giăng","chapters":21},{"id":"source-book-044","name":"Công Vụ Các Sứ Đồ","chapters":28},{"id":"source-book-045","name":"Rô-Ma","chapters":16},{"id":"source-book-046","name":"I Cô-Rinh-Tô","chapters":16},{"id":"source-book-047","name":"II Cô-Rinh-Tô","chapters":13},{"id":"source-book-048","name":"Ga-La-Ti","chapters":6},{"id":"source-book-049","name":"Ê-Phê-Sô","chapters":6},{"id":"source-book-050","name":"Phi-Líp","chapters":4},{"id":"source-book-051","name":"Cô-Lô-Se","chapters":4},{"id":"source-book-052","name":"I Tê-Sa-Lô-Ni-Ca","chapters":5},{"id":"source-book-053","name":"II Tê-Sa-Lô-Ni-Ca","chapters":3},{"id":"source-book-054","name":"I Ti-Mô-Thê","chapters":6},{"id":"source-book-055","name":"II Ti-Mô-Thê","chapters":4},{"id":"source-book-056","name":"Tít","chapters":3},{"id":"source-book-057","name":"Phi-Lê-Môn","chapters":1},{"id":"source-book-058","name":"Hê-Bơ-Rơ","chapters":13},{"id":"source-book-059","name":"Gia-Cơ","chapters":5},{"id":"source-book-060","name":"I Phi-E-Rơ","chapters":5},{"id":"source-book-061","name":"II Phi-E-Rơ","chapters":3},{"id":"source-book-062","name":"I Giăng","chapters":5},{"id":"source-book-063","name":"II Giăng","chapters":1},{"id":"source-book-064","name":"III Giăng","chapters":1},{"id":"source-book-065","name":"Giu-Đe","chapters":1},{"id":"source-book-066","name":"Khải Huyền","chapters":22}],"chapters":[{"bookId":"source-book-001","bookName":"Sáng Thế Ký","chapter":1,"title":"Sự sáng tạo vũ trụ","verses":[{"number":1,"sourcePages":[1],"text":"Ban đầu, Đức Chúa Trời sáng tạo trời và đất."},{"number":2,"sourcePages":[1],"text":"Đất hỗn độn và trống trải, bóng tối bao trùm mặt vực, và Thần của Đức Chúa Trời vận hành trên mặt nước."},{"number":3,"sourcePages":[1],"text":"Đức Chúa Trời phán: “Phải có ánh sáng,” thì có ánh sáng."},{"number":4,"sourcePages":[1],"text":"Đức Chúa Trời thấy ánh sáng là tốt đẹp. Đức Chúa Trời phân rẽ ánh sáng khỏi bóng tối."},{"number":5,"sourcePages":[1],"text":"Đức Chúa Trời gọi ánh sáng là “ngày,” và bóng tối là “đêm.” Vậy, có buổi tối và buổi sáng. Đó là ngày thứ nhất."},{"number":6,"sourcePages":[1],"text":"Đức Chúa Trời lại phán: “Phải có một cái vòm giữa khối nước để phân cách nước với nước.”"},{"number":7,"sourcePages":[1],"text":"Đức Chúa Trời làm nên vòm trời và phân cách nước ở dưới vòm với nước ở trên vòm, thì có như vậy."},{"number":8,"sourcePages":[1],"text":"Đức Chúa Trời gọi cái vòm là “trời.” Vậy, có buổi tối và buổi sáng. Đó là ngày thứ hai."},{"number":9,"sourcePages":[1],"text":"Đức Chúa Trời phán: “Nước dưới trời phải tụ lại một nơi và phải có chỗ khô cạn xuất hiện,” thì có như vậy."},{"number":10,"sourcePages":[1],"text":"Đức Chúa Trời gọi chỗ khô cạn là “đất,” còn khối nước tụ lại là “biển.” Đức Chúa Trời thấy điều đó là tốt đẹp."},{"number":11,"sourcePages":[1],"text":"Đức Chúa Trời phán: “Đất phải sinh thảo mộc: cỏ kết hạt giống, cây trên đất tùy theo loại mà ra trái và kết hạt,” thì có như vậy."},{"number":12,"sourcePages":[1],"text":"Đất sinh cây cỏ: cỏ kết hạt tùy theo loại, cây ra trái và trong trái có hạt, tùy theo loại. Đức Chúa Trời thấy điều đó là tốt đẹp."},{"number":13,"sourcePages":[1],"text":"Vậy, có buổi tối và buổi sáng. Đó là ngày thứ ba."},{"number":14,"sourcePages":[1],"text":"Đức Chúa Trời phán: “Phải có các vì sáng trên vòm trời để phân biệt ngày với đêm, để làm dấu hiệu xác định các mùa,ngày và năm;"},{"number":15,"sourcePages":[1],"text":"và để làm các vì sáng trên vòm trời soi sáng quả đất,” thì có như vậy."},{"number":16,"sourcePages":[1],"text":"Đức Chúa Trời tạo nên hai vì sáng lớn: vì sáng lớn hơn để cai quản ban ngày, vì sáng nhỏ hơn để cai quản ban đêm. Ngài cũng tạo nên các ngôi sao."},{"number":17,"sourcePages":[1],"text":"Đức Chúa Trời đặt các vì sáng đó trên vòm trời để soi sáng quả đất,"},{"number":18,"sourcePages":[1],"text":"cai quản ban ngày và ban đêm, và phân  rẽ ánh sáng khỏi bóng tối. Đức Chúa Trời thấy điều đó là tốt đẹp."},{"number":19,"sourcePages":[1],"text":"Vậy, có buổi tối và buổi sáng. Đó là ngày thứ tư."},{"number":20,"sourcePages":[2],"text":"Đức Chúa Trời phán: “Nước phải đầy dẫy các loài thủy sinh vật, và phải có các loài chim bay lượn trên mặt đất dưới vòm trời.”"},{"number":21,"sourcePages":[2],"text":"Đức Chúa Trời sáng tạo các loài cá khổng lồ, mọi loài động vật thủy sinh, tùy theo loại mà sinh sôi nẩy nở trong nước, và mọi loài chim có cánh tùy theo loại. Đức Chúa Trời thấy điều đó là tốt đẹp."},{"number":22,"sourcePages":[2],"text":"Đức Chúa Trời ban phước cho các loài đó và phán: “Hãy sinh sôi nẩy nở thật nhiều, làm cho đầy dẫy dưới biển; còn các loài chim hãy gia tăng thật nhiều trên đất.”"},{"number":23,"sourcePages":[2],"text":"Vậy, có buổi tối và buổi sáng. Đó là ngày thứ năm."},{"number":24,"sourcePages":[2],"text":"Đức Chúa Trời phán: “Đất phải sinh các động vật tùy theo loại: gia súc, các loài bò sát và thú rừng tùy theo loại,” thì có như vậy."},{"number":25,"sourcePages":[2],"text":"Đức Chúa Trời tạo nên các loài thú rừng tùy theo loại, gia súc tùy theo loại, và mọi loài bò sát trên đất tùy theo loại. Đức Chúa Trời thấy điều đó là tốt đẹp."},{"number":26,"sourcePages":[2],"text":"Đức Chúa Trời phán: “Chúng Ta hãy tạo n ên loài người theo hình ảnh Chúng Ta và giống như Chúng Ta, để quản trị loài cá biển, loài chim trời, loài gia súc, và khắp cả đất, cùng mọi loài bò sát trên mặt đất.”"},{"number":27,"sourcePages":[2],"text":"Đức Chúa Trời sáng tạo loài người theo hình ảnh Ngài. Ngài sáng tạo loài người theo hình ảnh Đức Chúa Trời. Ngài sáng tạo người nam và người nữ."},{"number":28,"sourcePages":[2],"text":"Đức Chúa Trời ban phước cho loài người và phán: “Hãy sinh sản, gia tăng gấp bội và làm cho đầy dẫy đất; hãy làm cho đất phục tùng, hãy quản trị loài cá dưới biển, loài chim trên trời và mọi loài bò sát trên mặt đất.”"},{"number":29,"sourcePages":[2],"text":"Đức Chúa Trời lại phán: “Nầy, Ta sẽ ban cho các con mọi thứ cỏ kết hạt mọc khắp mặt đất, cùng mọi loài cây ra trái có hạt. Đó sẽ là thức ăn cho các con."},{"number":30,"sourcePages":[2],"text":"Còn các loài thú rừng, loài chim trên trời, loài vật bò sát trên mặt đất, và bất cứ loài nào có sự sống thì Ta ban mọi thứ cỏ xanh dùng làm thức ăn,” thì có như vậy."},{"number":31,"sourcePages":[2],"text":"Đức Chúa Trời thấy mọi việc Ngài đã tạo dựng thật rất tốt đẹp. Vậy, có buổi tối và buổi sáng. Đó là ngày thứ sáu."}],"sections":[{"beforeVerse":26,"title":"Sự sáng tạo loài người","sourcePage":2,"sourceLine":11}],"sourcePages":[1,2],"status":"prototype_only_unreviewed"},{"bookId":"source-book-001","bookName":"Sáng Thế Ký","chapter":2,"title":"Thiết lập và thánh hóa ngày thứ bảy","verses":[{"number":1,"sourcePages":[3],"text":"Như vậy, trời đất và muôn vật đã được sáng tạo xong."},{"number":2,"sourcePages":[3],"text":"Ngày thứ bảy, Đức Chúa Trời hoàn tất các công việc Ngài đã làm. Vì thế, vào ngày thứ bảy Ngài nghỉ. Ngài đã làm xong mọi công việc."},{"number":3,"sourcePages":[3],"text":"Ngài ban phước cho ngày thứ bảy và thánh hóa ngày đó, vì vào ngày đó Ngài nghỉ sau khi đã làm xong mọi công việc sáng tạo."},{"number":4,"sourcePages":[3],"text":"Đó là gốc tích sáng tạo trời và đất. Khi Giê-hô-va Đức Chúa Trời làm nên trời và đất,"},{"number":5,"sourcePages":[3],"text":"thì trên đất chưa có bụi cây nào mọc ngoài đồng và cũng chưa có ngọn cỏ nào mọc trong ruộng, vì Giê-hô-va Đức Chúa Trời chưa cho mưa xuống đất, và cũng chưa có người cày xới đất đai."},{"number":6,"sourcePages":[3],"text":"Nhưng có hơi nước từ dưới đất bốc lên, tưới khắp mặt đất."},{"number":7,"sourcePages":[3],"text":"Bấy giờ, Giê-hô-va Đức Chúa Trời lấy bụi đất nắn nên hình người,  hà sinh khí vào lỗ mũi, thì người trở nên một sinh linh."},{"number":8,"sourcePages":[3],"text":"Sau đó, Giê-hô-va Đức Chúa Trời lập một khu vườn tại Ê -đen, ở hướng đông, và đặt người mà Ngài vừa dựng nên ở đó."},{"number":9,"sourcePages":[3],"text":"Giê-hô-va Đức Chúa Trời khiến đất mọc lên các thứ cây đẹp mắt và ăn ngon. Giữa vườn có cây sự sống và cây biết điều thiện, điều ác."},{"number":10,"sourcePages":[3],"text":"Một dòng sông từ Ê-đen chảy ra để tưới vườn, và từ đó chia thành bốn nhánh."},{"number":11,"sourcePages":[3],"text":"Nhánh thứ nhất là Bi-sôn, nhánh nầy chảy quanh vùng đất Ha-vi-la, là nơi có vàng."},{"number":12,"sourcePages":[3],"text":"Vàng ở vùng nầy rất tốt; ở đó còn có nhũ hương và bích ngọc."},{"number":13,"sourcePages":[3],"text":"Nhánh sông thứ nhì tên là Ghi-hôn, chảy quanh vùng đất Cút."},{"number":14,"sourcePages":[3],"text":"Nhánh sông thứ ba tên là Ti -gơ-rít, chảy về phía đông lãnh thổ A -si-ri. Còn nhánh sông thứ tư là sông Ơ-phơ-rát."},{"number":15,"sourcePages":[3],"text":"Giê-hô-va Đức Chúa Trời đem con người vào trong vườn Ê -đen để canh tác và gìn giữ vườn."},{"number":16,"sourcePages":[3],"text":"Giê-hô-va Đức Chúa Trời truyền phán với con người rằng: “Con được tự do ăn hoa quả các thứ cây trong vườn,"},{"number":17,"sourcePages":[3],"text":"nhưng về trái của cây biết điều thiện và điều ác thì con không được ăn, vì ngày nào con ăn trái cây đó, chắc chắn con sẽ chết.”"},{"number":18,"sourcePages":[4],"text":"Giê-hô-va Đức Chúa Trời phán: “Con người ở một mình thì không tốt. Ta sẽ tạo nên một người giúp đỡ thích hợp với nó.”"},{"number":19,"sourcePages":[4],"text":"Giê-hô-va Đức Chúa Trời lấy đất nắn nên mọi loài thú đồng và chim trời, rồi đưa đến trước mặt con người để xem con người đặt tên chúng là gì, và bất cứ tên nào con người đặt cho mỗi sinh vật đều thành tên riêng của nó."},{"number":20,"sourcePages":[4],"text":"A-đam đặt tên cho mọi loài gia súc và chim trời cùng mọi loài thú rừng; nhưng phần A -đam thì chẳng tìm được một ai giúp đỡ thích hợp với mình."},{"number":21,"sourcePages":[4],"text":"Giê-hô-va Đức Chúa Trời khiến cho A -đam ngủ mê, và lấy đi một xương sườn, rồi lấp thịt thế vào."},{"number":22,"sourcePages":[4],"text":"Giê-hô-va Đức Chúa Trời dùng chiếc xương sườn đã lấy từ A-đam dựng nên một người nữ và đưa đến cho A-đam."},{"number":23,"sourcePages":[4],"text":"A-đam nói: “Bây giờ mới có người nầy, Là xương bởi xương tôi, thịt bởi thịt tôi. Nàng sẽ được gọi là người nữ, Vì từ người nam mà có.”"},{"number":24,"sourcePages":[4],"text":"Bởi vậy, người nam sẽ lìa cha mẹ mà gắn bó với vợ mình, và cả hai trở nên một thịt."},{"number":25,"sourcePages":[4],"text":"A-đam và vợ, cả hai đều trần truồng nhưng không thấy ngượng ngùng."}],"sections":[{"title":"Vườn Ê-đen","sourcePage":3,"sourceLine":8,"withinVerse":4,"placement":"after_first_sentence"},{"beforeVerse":18,"title":"Thiết lập hôn nhân","sourcePage":4,"sourceLine":1}],"sourcePages":[3,4],"status":"prototype_only_unreviewed"},{"bookId":"source-book-019","bookName":"Thi Thiên","chapter":23,"title":"Đấng chăn thiên thượng","verses":[{"number":1,"sourcePages":[995],"text":"Đức Giê-hô-va là Đấng chăn giữ tôi, Tôi sẽ chẳng thiếu thốn gì."},{"number":2,"sourcePages":[995],"text":"Ngài khiến tôi an nghỉ nơi đồng cỏ xanh tươi, Dẫn tôi đến mé nước bình tịnh."},{"number":3,"sourcePages":[995],"text":"Ngài làm tươi mới linh hồn tôi, Dẫn tôi vào các lối công chính Vì cớ danh Ngài."},{"number":4,"sourcePages":[995],"text":"Dù khi con đi trong trũng bóng chết Con sẽ chẳng sợ tai họa nào, Vì Chúa ở cùng con; Cây trượng và cây gậy của Chúa An ủi con."},{"number":5,"sourcePages":[995],"text":"Chúa+ dọn bàn cho con Trước mặt kẻ thù nghịch con; Chúa xức dầu cho đầu con, Chén con đầy tràn."},{"number":6,"sourcePages":[995,996],"text":"Thật vậy, trọn đời tôi, Phước hạnh và sự thương xót sẽ theo tôi; Tôi sẽ ở trong nhà Đức Giê-hô-va Cho đến lâu dài."}],"sections":[],"sourcePages":[995,996],"status":"prototype_only_unreviewed"},{"bookId":"source-book-043","bookName":"Giăng","chapter":1,"title":"Ngôi Lời trở nên con người","verses":[{"number":1,"sourcePages":[2089],"text":"Ban đầu có Ngôi Lời, Ngôi Lời ở với Đức Chúa Trời, và Ngôi Lời là Đức Chúa Trời."},{"number":2,"sourcePages":[2089],"text":"Từ ban đầu, Ngài ở với Đức Chúa Trời."},{"number":3,"sourcePages":[2089],"text":"Muôn vật đều do Ngài tạo dựng, không một loài thọ tạo nào được tạo dựng mà không bởi Ngài."},{"number":4,"sourcePages":[2089],"text":"Trong Ngài có sự sống, sự sống là ánh sáng cho loài người."},{"number":5,"sourcePages":[2089],"text":"Ánh sáng soi trong bóng tối, nhưng bóng tối không tiếp nhận ánh sáng."},{"number":6,"sourcePages":[2089],"text":"Có một người Đức Chúa Trời sai đến tên là Giăng."},{"number":7,"sourcePages":[2089],"text":"Ông đến với tư cách một nhân chứng để làm chứng về ánh sáng hầu cho nhờ ông mọi người đều tin."},{"number":8,"sourcePages":[2089],"text":"Chính ông không phải là ánh sáng, nhưng ông đến để làm chứng về ánh sáng."},{"number":9,"sourcePages":[2089],"text":"Đây là ánh sáng thật đã đến thế gian để soi sáng mọi người."},{"number":10,"sourcePages":[2089],"text":"Ngôi Lời ở trong thế gian và thế gian đã được tạo dựng bởi Ngài, nhưng thế gian không nhận biết Ngài."},{"number":11,"sourcePages":[2089],"text":"Ngài đến trong đất nước Ngài mà dân Ngài không tiếp nhận Ngài."},{"number":12,"sourcePages":[2089],"text":"Nhưng bất cứ ai tiếp nhận Ngài, tức là tin danh Ngài, thì Ngài ban cho họ quyền trở nên con của Đức Chúa Trời,"},{"number":13,"sourcePages":[2089],"text":"là những người được sinh ra không phải bởi khí huyết, hoặc bởi ước muốn xác thịt, hoặc bởi ý người, nhưng bởi Đức Chúa Trời."},{"number":14,"sourcePages":[2089],"text":"Ngôi Lời đã trở nên xác thể, sống giữa chúng ta, đầy ân điển và chân lý. Chúng ta đã chiêm ngưỡng vinh quang Ngài, thật là vinh quang của Con Một đến từ nơi Cha."},{"number":15,"sourcePages":[2089],"text":"Giăng làm chứng về Ngài và công bố rằng: “Đây là Đấng mà tôi đã nói: ‘Đấng đến sau tôi vượt trội hơn tôi vì Ngài vốn có trước tôi.’ ”"},{"number":16,"sourcePages":[2089],"text":"Và từ nguồn sung mãn của Ngài, tất cả chúng ta đều nhận được ân điển càng thêm ân điển."},{"number":17,"sourcePages":[2089],"text":"Vì luật pháp đã được ban bố bởi Môi-se, còn ân điển và chân lý thì đến từ Đức Chúa Jêsus Christ."},{"number":18,"sourcePages":[2089],"text":"Chưa ai từng thấy Đức Chúa Trời, chỉ Con Một ở trong lòng Cha là Đấng đã bày tỏ Cha cho chúng ta biết."},{"number":19,"sourcePages":[2090],"text":"Đây là lời chứng của Giăng: Khi những người Do Thái phái các thầy tế lễ và người Lê-vi từ thành Giê-ru-sa-lem đến hỏi ông rằng: “Ông là ai?”"},{"number":20,"sourcePages":[2090],"text":"thì ông thẳng thắn tuyên bố, không úp mở gì cả. Ông nói: “Tôi không phải là Đấng Christ.”"},{"number":21,"sourcePages":[2090],"text":"Họ lại hỏi: “Vậy thì ông là ai? Có phải là Ê-li không?” Ông đáp: “Không phải.” “Thế ông có phải là nhà tiên tri không?” Ông trả lời: “Không phải.”"},{"number":22,"sourcePages":[2090],"text":"Họ nói: “Thế thì ông là ai để chúng tôi trả lời cho những người đã sai phái chúng tôi? Ông tự xưng mình là ai?”"},{"number":23,"sourcePages":[2090],"text":"Ông trả lời: “Tôi là tiếng của người kêu lên trong hoang mạc: ‘Hãy làm cho thẳng con đường của Chúa’, như lời nhà tiên tri Ê-sai đã nói.”"},{"number":24,"sourcePages":[2090],"text":"Những người được phái đến thuộc nhóm Pha-ri-si,"},{"number":25,"sourcePages":[2090],"text":"hỏi ông rằng: “Nếu ông không phải là Đấng Christ, không phải là Ê-li, cũng không phải là nhà tiên tri, vậy thì tại sao ông lại làm báp-têm?”"},{"number":26,"sourcePages":[2090],"text":"Giăng đáp: “Tôi làm báp-têm bằng nước, nhưng có một Đấng đang ở giữa các ông mà các ông không nhận biết;"},{"number":27,"sourcePages":[2090],"text":"Đấng ấy đến sau tôi, mà tôi không xứng đáng mở quai dép Ngài.”"},{"number":28,"sourcePages":[2090],"text":"Những việc nầy xảy ra tại Bê-tha-ni bên kia sông Giô-đanh, nơi Giăng làm báp-têm."},{"number":29,"sourcePages":[2090],"text":"Hôm sau, Giăng thấy Đức Chúa Jêsus đến với mình, thì nói rằng: “Kìa Chiên Con của Đức Chúa Trời, là Đấng cất tội lỗi của thế gian đi!"},{"number":30,"sourcePages":[2090],"text":"Đây là Đấng mà tôi đã nói: ‘Đấng đến sau tôi vượt trội hơn tôi, vì Ngài vốn trước tôi.’"},{"number":31,"sourcePages":[2090],"text":"Chính tôi vốn không biết Ngài, nhưng tôi đến làm báp-têm bằng nước để Ngài được bày tỏ cho dân Y-sơ-ra-ên.”"},{"number":32,"sourcePages":[2090],"text":"Giăng cũng làm chứng rằng: “Tôi đã thấy Thánh Linh từ trời giáng xuống như chim bồ câu đậu trên Ngài."},{"number":33,"sourcePages":[2090],"text":"Chính tôi vốn không biết Ngài, nhưng Đấng đã sai tôi làm báp-têm bằng nước có phán với tôi: ‘Đấng mà ngươi sẽ thấy Thánh Linh giáng xuống, ngự lên trên, ấy là Đấng làm báp-têm bằng Đức Thánh Linh.’"},{"number":34,"sourcePages":[2090],"text":"Tôi đã thấy và làm chứng rằng, đây chính là Con Đức Chúa Trời.”"},{"number":35,"sourcePages":[2090],"text":"Hôm sau, Giăng lại đứng tại đó với hai trong số các môn đồ của mình."},{"number":36,"sourcePages":[2090],"text":"Khi nhìn thấy Đức Chúa Jêsus đi ngang qua, ông nói: “Kìa, Chiên Con của Đức Chúa Trời!”"},{"number":37,"sourcePages":[2090,2091],"text":"Hai môn đồ nghe ông nói, liền đi theo Đức Chúa Jêsus."},{"number":38,"sourcePages":[2091],"text":"Đức Chúa Jêsus quay lại, thấy họ đi theo thì hỏi: “Các ngươi tìm ai?” Họ thưa: “Ra-bi (nghĩa là Thầy), Thầy đang trọ ở đâu?”"},{"number":39,"sourcePages":[2091],"text":"Ngài phán: “Hãy đến xem.” Họ đến xem chỗ Ngài trọ, và ở lại với Ngài trong ngày đó. Lúc ấy vào khoảng bốn giờ chiều."},{"number":40,"sourcePages":[2091],"text":"Một trong hai người đã nghe Giăng nói và đi theo Đức Chúa Jêsus, đó là Anh-rê, em của Si-môn Phi-e-rơ."},{"number":41,"sourcePages":[2091],"text":"Trước tiên, ông tìm anh mình là Si-môn Phi-e-rơ và nói: “Chúng tôi đã gặp Đấng Mê-si-a” (nghĩa là Đấng Christ)."},{"number":42,"sourcePages":[2091],"text":"Ông đưa anh mình đến với Đức Chúa Jêsus. Đức Chúa Jêsus nhìn Si-môn và phán: “Ngươi là Si-môn, con của Giăng, ngươi sẽ được gọi là Sê- pha”, nghĩa là Phi-e-rơ."},{"number":43,"sourcePages":[2091],"text":"Hôm sau, Đức Chúa Jêsus muốn đi qua miền Ga-li-lê. Ngài tìm Phi-líp và phán rằng: “Hãy theo Ta.”"},{"number":44,"sourcePages":[2091],"text":"Phi-líp là người Bết-sai-đa, cùng thành phố với Anh-rê và Phi-e-rơ."},{"number":45,"sourcePages":[2091],"text":"Phi-líp tìm Na-tha-na-ên và nói: “Chúng tôi đã gặp Đấng mà Môi-se đã chép trong luật pháp, và các nhà tiên tri cũng có ghi lại; ấy là Đức Chúa Jêsus, con của Giô-sép, ở thành Na-xa-rét.”"},{"number":46,"sourcePages":[2091],"text":"Na-tha-na-ên nói: “Có điều gì tốt ra từ Na-xa-rét được sao?” Phi-líp nói: “Hãy đến xem!”"},{"number":47,"sourcePages":[2091],"text":"Đức Chúa Jêsus thấy Na-tha-na-ên đến với Ngài thì nói về ông rằng: “Đây là một người Y-sơ-ra-ên thật, trong người không có điều dối trá.”"},{"number":48,"sourcePages":[2091],"text":"Na-tha-na-ên thưa: “Làm thế nào Thầy biết tôi?” Đức Chúa Jêsus đáp: “Trước khi Phi-líp gọi ngươi, Ta đã thấy ngươi ở dưới cây vả.”"},{"number":49,"sourcePages":[2091],"text":"Na-tha-na-ên thưa: “Thưa Thầy, Thầy là Con Đức Chúa Trời! Thầy là vua Y-sơ-ra-ên!”"},{"number":50,"sourcePages":[2091],"text":"Đức Chúa Jêsus đáp: “Có phải vì Ta nói Ta thấy ngươi ở dưới cây vả nên ngươi mới tin? Ngươi sẽ thấy những việc vĩ đại hơn nữa.”"},{"number":51,"sourcePages":[2091],"text":"Rồi Ngài phán: “Thật, Ta bảo thật với các ngươi: Các ngươi sẽ thấy trời mở ra và thiên sứ của Đức Chúa Trời lên xuống trên Con Người.”"}],"sections":[{"beforeVerse":19,"title":"Sứ điệp của Giăng","sourcePage":2090,"sourceLine":1},{"beforeVerse":35,"title":"Các môn đồ đầu tiên của Đức Chúa Jêsus","sourcePage":2090,"sourceLine":25}],"sourcePages":[2089,2090,2091],"status":"prototype_only_unreviewed"}],"source":{"status":"prototype_only_unreviewed","file":"BB.pdf","sha256":"81c0c45531336d0693302433d520282a806c5cabffbfb2321619b3e04b5d52be","pageCount":2422,"note":"Nội dung mẫu từ PDF đã cung cấp, chỉ dùng kiểm chứng giao diện. Chưa hiệu đính để phát hành.","layoutRules":["Join extracted layout lines with spaces; trim line-edge whitespace.","Keep original wording, intra-word spacing, punctuation, plus signs and hyphens.","Separate explicitly reviewed section-heading lines; verse boundaries remain prototype fixtures, not certified content."],"sampleChapterCount":4,"sampleVerseCount":113}};
+
+</script>
+<script>
+(() => {
+  'use strict';
+  const root = document.getElementById('nl-mockup'), data = window.NGOI_LOI_DATA;
+  if (!root || !data) return;
+  const STORAGE_KEY = 'ngoi-loi-prototype-v1';
+  const device = root.querySelector('#nl-device'), body = root.querySelector('#nl-body'), overlay = root.querySelector('#nl-overlay'), nav = root.querySelector('#nl-chapter-nav');
+  const icon = name => `<i data-lucide="${name}" aria-hidden="true"></i>`;
+  const esc = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (value, fold = true) => { const s = String(value).toLocaleLowerCase('vi').normalize('NFC'); return fold ? s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/g, 'd') : s; };
+  const words = (value, fold = true) => norm(value, fold).match(/[\p{L}\p{N}]+/gu) || [];
+  const bookToken = value => norm(value).replace(/[^\p{L}\p{N}]/gu, '');
+  const all = data.chapters.flatMap(c => c.verses.map(v => ({ ...v, bookId: c.bookId, bookName: c.bookName, chapter: c.chapter })));
+  const settingsVerse = all[Math.floor(Math.random() * all.length)];
+  const feedbackDraft = { type: 'idea', message: '', email: '' };
+  const feedbackTypes = { idea: 'Góp ý cải tiến', bug: 'Báo lỗi', content: 'Nội dung Kinh Thánh' };
+  const key = verse => `${verse.bookId}:${verse.chapter}:${verse.number}`;
+  const savedDefault = [all.find(v => v.bookId === 'source-book-019' && v.number === 1), all.find(v => v.bookId === 'source-book-043' && v.number === 1)].filter(Boolean).map(key);
+  let restored = {}, initialReadError = false;
+  try { restored = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}') || {}; } catch { initialReadError = true; }
+  const state = { tab: 'reader', bookId: 'source-book-001', chapter: 1, verse: 1, readerOffset: null, focusedVerse: null, searchScroll: 0, font: 20, theme: 'system', query: '', fold: true, saved: [...savedDefault], hintDismissed: false, ...restored };
+  if (!Array.isArray(state.saved)) state.saved = [...savedDefault];
+  state.saved = [...new Set(state.saved.filter(k => typeof k === 'string' && all.some(v => key(v) === k)))];
+  state.font = Math.max(16, Math.min(40, Number(state.font) || 20));
+  if (!['light', 'dark', 'system'].includes(state.theme)) state.theme = 'system';
+  if (!data.chapters.some(c => c.bookId === state.bookId && c.chapter === state.chapter)) Object.assign(state, { bookId: 'source-book-001', chapter: 1, verse: 1, readerOffset: null });
+  state.query = typeof state.query === 'string' ? state.query : ''; state.tab = 'reader';
+  let picker = { step: 0, bookId: state.bookId, chapter: state.chapter, filter: '' }, toastTimer, returnFocus = null, pendingWrite = null, quietErrorDismissed = false;
+  const storageAlert = document.createElement('div');
+  storageAlert.id = 'nl-storage-alert'; storageAlert.className = 'nl-storage-alert'; storageAlert.setAttribute('role', 'alert'); storageAlert.hidden = true; device.appendChild(storageAlert);
+  const current = () => data.chapters.find(c => c.bookId === state.bookId && c.chapter === state.chapter) || data.chapters[0];
+  const refreshIcons = () => { if (globalThis.lucide) lucide.createIcons({ attrs: { 'stroke-width': 1.6 } }); };
+  const applyTheme = () => { device.dataset.theme = state.theme; device.style.setProperty('--nl-font', `${state.font}px`); };
+  function applyHostState(saved) {
+    if (!saved) return; const m = saved.modelContent || {}, p = saved.privateContent || {};
+    if (['light', 'dark', 'system'].includes(m.theme)) state.theme = m.theme;
+    if (Number(m.font) >= 16 && Number(m.font) <= 40) state.font = Number(m.font);
+    if (data.chapters.some(c => c.bookId === p.bookId && c.chapter === p.chapter)) Object.assign(state, { bookId: p.bookId, chapter: p.chapter, verse: Number(p.verse) || 1 });
+  }
+  applyHostState(window.openai?.widgetState);
+  function notifyHost() { if (window.openai?.setWidgetState) window.openai.setWidgetState({ modelContent: { screen: state.tab, theme: state.theme, font: state.font }, privateContent: { bookId: state.bookId, chapter: state.chapter, verse: state.verse } }).catch(() => {}); }
+  function snapshot(c) { return { tab: c.tab, bookId: c.bookId, chapter: c.chapter, verse: c.verse, readerOffset: c.readerOffset, focusedVerse: c.focusedVerse, searchScroll: c.searchScroll, font: c.font, theme: c.theme, query: '', fold: c.fold, saved: [...c.saved], hintDismissed: Boolean(c.hintDismissed) }; }
+  function mountStorageAlert() {
+    const activeSheet = !overlay.hidden && overlay.querySelector('.nl-sheet');
+    if (activeSheet) { const footer = [...activeSheet.children].findLast(el => el.matches('.nl-primary,.nl-confirm-actions')); if (footer) activeSheet.insertBefore(storageAlert, footer); else activeSheet.appendChild(storageAlert); }
+    else if (storageAlert.parentElement !== device) device.appendChild(storageAlert);
+  }
+  function showStorageError(message) {
+    clearTimeout(toastTimer); root.querySelector('#nl-toast').hidden = true;
+    storageAlert.innerHTML = `<p>${esc(message)}</p><div class="nl-storage-alert-actions"><button type="button" class="nl-secondary" data-action="retry-save">Thử lại</button><button type="button" class="nl-secondary" data-action="dismiss-save-error">Đóng thông báo</button></div>`;
+    storageAlert.hidden = false; mountStorageAlert();
+  }
+  function clearStorageError() { storageAlert.hidden = true; storageAlert.innerHTML = ''; }
+  function writeSnapshot(candidate) { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(snapshot(candidate))); return { ok: true }; } catch (error) { return { ok: false, error }; } }
+  function persist({ quiet = true } = {}) {
+    if (pendingWrite?.kind === 'transaction') return false;
+    if (!writeSnapshot(state).ok) { pendingWrite = { kind: 'passive' }; if (!quiet || !quietErrorDismissed) showStorageError('Chưa lưu được vị trí đọc hoặc cài đặt. Bạn vẫn có thể đọc trong phiên này; hãy thử lưu lại.'); return false; }
+    pendingWrite = null; quietErrorDismissed = false; clearStorageError(); notifyHost(); return true;
+  }
+  function commitPatch(patch, options = {}) {
+    if (!writeSnapshot({ ...state, ...patch }).ok) { pendingWrite = { kind: 'transaction', patch, options }; quietErrorDismissed = false; showStorageError(options.failure || 'Chưa lưu được thay đổi. Dữ liệu đã lưu trước đó vẫn được giữ lại.'); return false; }
+    Object.assign(state, patch); pendingWrite = null; quietErrorDismissed = false; clearStorageError(); notifyHost(); options.onSuccess?.(); if (options.success) toast(options.success); return true;
+  }
+  function retrySave() { const pending = pendingWrite; if (!pending) return; if (pending.kind === 'transaction') commitPatch(pending.patch, pending.options); else if (persist({ quiet: false })) toast('Đã lưu lại vị trí đọc và cài đặt'); }
+  function toast(message) { const el = root.querySelector('#nl-toast'); el.textContent = message; el.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => { el.hidden = true; }, 3100); }
+  function setBackgroundInert(value) { for (const el of [body, nav, root.querySelector('.nl-header'), root.querySelector('.nl-bottom-nav')]) if (el) el.inert = value; }
+  function closeSheet({ restoreFocus = true } = {}) {
+    if (storageAlert.parentElement !== device) device.appendChild(storageAlert);
+    overlay.hidden = true; overlay.innerHTML = ''; setBackgroundInert(false);
+    if (restoreFocus && returnFocus?.isConnected) returnFocus.focus({ preventScroll: true });
+    returnFocus = null; if (!storageAlert.hidden) mountStorageAlert();
+  }
+  function sheet(title, content, type = 'generic', extra = '') {
+    if (overlay.hidden) returnFocus = document.activeElement;
+    if (storageAlert.parentElement !== device) device.appendChild(storageAlert);
+    overlay.hidden = false;
+    overlay.innerHTML = `<section class="nl-sheet" role="dialog" aria-modal="true" aria-labelledby="nl-sheet-title" data-sheet-type="${esc(type)}"><div class="nl-sheet-handle"></div><div class="nl-sheet-heading"><h2 id="nl-sheet-title">${esc(title)}</h2><button type="button" class="nl-icon-button" data-action="close" aria-label="Đóng">${icon('x')}</button></div>${extra}${content}</section>`;
+    mountStorageAlert(); refreshIcons(); overlay.querySelector('button')?.focus({ preventScroll: true }); setBackgroundInert(true);
+  }
+  function rememberReading() {
+    const sc = body.querySelector('#nl-reader-scroll'); if (!sc) return; const top = sc.getBoundingClientRect().top;
+    const anchor = [...sc.querySelectorAll('[data-verse-id]')].find(v => v.getBoundingClientRect().bottom > top + 8);
+    if (anchor) { state.verse = Number(anchor.dataset.verseId); state.readerOffset = anchor.getBoundingClientRect().top - top; }
+  }
+  function rememberScreen() { rememberReading(); const sc = body.querySelector('#nl-search-results'); if (sc) state.searchScroll = sc.scrollTop; }
+  function openVerse(number) {
+    const c = current(), v = c.verses.find(v => v.number === number); if (!v) return;
+    rememberReading(); state.focusedVerse = number; const has = state.saved.includes(key({ ...v, ...c }));
+    sheet(`${c.bookName} ${c.chapter}:${number}`, `<div class="nl-scroll"><p class="nl-selected-verse">${esc(v.text)}</p></div><button type="button" class="nl-primary" data-action="toggle-save" data-number="${number}">${icon(has ? 'bookmark-minus' : 'bookmark-plus')}${has ? 'Bỏ dấu trang' : 'Lưu dấu trang'}</button>`, 'verse');
+  }
+  function showVerseActions() {
+    const c = current(); rememberReading();
+    sheet('Chọn câu để lưu', `<p class="nl-sheet-sub">${esc(c.bookName)} ${c.chapter}. Chọn số câu để xem nội dung và lưu dấu trang.</p><div class="nl-scroll"><div class="nl-number-grid">${c.verses.map(v => `<button type="button" class="nl-number-button" data-action="pick-save-verse" data-number="${v.number}" aria-label="Chọn câu ${v.number}">${v.number}</button>`).join('')}</div></div>`, 'verse-actions');
+  }
+  function verseContent(c, v) {
+    const section = (c.sections || []).find(s => s.withinVerse === v.number && s.placement === 'after_first_sentence'), stop = v.text.indexOf('.') + 1;
+    if (!section || !stop) return `<span class="nl-verse-text">${esc(v.text)}</span>`;
+    return `<span class="nl-verse-text">${esc(v.text.slice(0, stop))}</span><span class="nl-section-break nl-inline-section">${esc(section.title)}</span><span class="nl-verse-text">${esc(v.text.slice(stop))}</span>`;
+  }
+  function renderReader() {
+    const c = current(); body.classList.add('nl-reading-body');
+    body.innerHTML = `<div class="nl-reader-tools"><button type="button" class="nl-location" data-action="picker" aria-label="Chọn sách, chương và câu">${esc(c.bookName)} ${c.chapter}${icon('chevron-down')}</button><div class="nl-verse-toolbar"><button type="button" class="nl-icon-button nl-save-entry" data-action="verse-actions" aria-label="Lưu câu">${icon('bookmark-plus')}<span>Lưu câu</span></button><button type="button" class="nl-aa" data-action="appearance" aria-label="Tùy chỉnh hiển thị">Aa</button></div></div><div class="nl-scroll" id="nl-reader-scroll"><article class="nl-reader"><h1 class="nl-chapter-title">${esc(c.title)}</h1>${!state.hintDismissed ? `<p class="nl-reading-hint">${icon('bookmark')}<span>Chạm vào câu để lưu dấu trang, hoặc chọn “Lưu câu”.</span><button type="button" class="nl-icon-button" data-action="dismiss-reading-hint" aria-label="Ẩn hướng dẫn lưu câu">${icon('x')}</button></p>` : ''}${c.verses.map(v => `${(c.sections || []).filter(s => s.beforeVerse === v.number).map(s => `<h2 class="nl-section-break">${esc(s.title)}</h2>`).join('')}<p class="nl-verse${state.focusedVerse === v.number && state.focusedVerse !== 1 ? ' nl-highlighted' : ''}" data-action="verse" data-number="${v.number}" data-verse-id="${v.number}"><span class="nl-verse-number">${v.number}</span>${verseContent(c, v)}${state.saved.includes(key({ ...v, ...c })) ? '<span class="nl-verse-saved" aria-label="Đã lưu"></span>' : ''}</p>`).join('')}</article></div>`;
+    nav.hidden = false;
+    const b = data.books.find(b => b.id === state.bookId), first = b === data.books[0] && state.chapter === 1, last = b === data.books.at(-1) && state.chapter === b.chapters;
+    nav.innerHTML = `<button type="button" data-action="previous" ${first ? 'disabled' : ''}>${icon('arrow-left')} Chương trước</button><span class="nl-chapter-small">Chương ${c.chapter}</span><button type="button" data-action="next" ${last ? 'disabled' : ''}>Chương sau ${icon('arrow-right')}</button>`;
+    requestAnimationFrame(() => {
+      const sc = body.querySelector('#nl-reader-scroll'), anchor = body.querySelector(`[data-verse-id="${state.verse}"]`);
+      if (sc && anchor) { if (Number.isFinite(state.readerOffset)) sc.scrollTop += anchor.getBoundingClientRect().top - sc.getBoundingClientRect().top - state.readerOffset; else if (state.verse > 1) anchor.scrollIntoView({ block: 'center', behavior: 'instant' }); }
+      sc?.addEventListener('scroll', () => { rememberReading(); clearTimeout(sc._saveTimer); sc._saveTimer = setTimeout(() => persist({ quiet: true }), 400); }, { passive: true });
+    });
+  }
+  const sampleAliases = { 'source-book-001': ['stk', 'sangthe', 'genesis', 'gen'], 'source-book-019': ['tt', 'thi', 'thithien', 'ps', 'psalm', 'psalms'], 'source-book-043': ['gi', 'giang', 'john', 'jn'] };
+  function lookupBooks(value) {
+    const token = bookToken(value), exact = data.books.filter(b => bookToken(b.name) === token); if (exact.length) return exact;
+    const aliases = data.books.filter(b => (sampleAliases[b.id] || []).some(alias => bookToken(alias) === token)); if (aliases.length) return aliases;
+    if (token.length === 1) return data.books.filter(b => bookToken(b.name).startsWith(token));
+    return [];
+  }
+  function highlightedText(text) {
+    if (state.tab !== 'search' || state.query.includes(':')) return esc(text);
+    const matched = new Set(words(state.query, state.fold));
+    return String(text).split(/([\p{L}\p{N}]+)/gu).map(part => matched.has(norm(part, state.fold)) && /[\p{L}\p{N}]/u.test(part) ? `<mark class="nl-highlight">${esc(part)}</mark>` : esc(part)).join('');
+  }
+  function resultMarkup(v) { return `<button type="button" class="nl-result" data-action="open-result" data-key="${key(v)}"><span class="nl-result-top"><span class="nl-ref">${esc(v.bookName)} ${v.chapter}:${v.number}</span>${icon('chevron-right')}</span><p class="nl-result-text">${highlightedText(v.text)}</p></button>`; }
+  function getSearch() {
+    const q = state.query.trim(); if (!q) return { kind: 'start', results: [] };
+    const ref = q.match(/^(.+?)\s*(\d+)\s*:\s*(\d+)\s*$/);
+    if (ref) {
+      const books = lookupBooks(ref[1]), n = Number(ref[2]), v = Number(ref[3]);
+      if (!books.length) return { kind: 'invalid', message: 'Chưa nhận ra tên sách. Hãy dùng tên đầy đủ hoặc tên viết tắt như STK, TT, Gi.', results: [] };
+      if (n < 1 || v < 1) return { kind: 'invalid', message: 'Địa chỉ không hợp lệ. Số chương và số câu phải bắt đầu từ 1.', results: [] };
+      if (books.length > 1) return { kind: 'ambiguous', books, chapterNumber: n, verseNumber: v, results: [] };
+      if (n > books[0].chapters) return { kind: 'invalid', message: 'Địa chỉ không hợp lệ. Hãy kiểm tra chương và câu.', results: [] };
+      const c = data.chapters.find(c => c.bookId === books[0].id && c.chapter === n); if (!c) return { kind: 'sample', results: [] };
+      const verse = c.verses.find(x => x.number === v);
+      if (!verse) return { kind: 'invalid', message: `${books[0].name} ${n} không có câu ${v}. Hãy kiểm tra địa chỉ.`, results: [] };
+      return { kind: 'results', results: [{ ...verse, bookId: c.bookId, bookName: c.bookName, chapter: c.chapter }] };
+    }
+    if (q.includes(':')) return { kind: 'invalid', message: 'Hãy nhập theo dạng Tên sách chương:câu, ví dụ STK 1:1.', results: [] };
+    const tokens = words(q, state.fold); if (!tokens.length) return { kind: 'empty', results: [] };
+    const results = all.filter(v => { const values = new Set(words(v.text, state.fold)); return tokens.every(t => values.has(t)); });
+    return { kind: results.length ? 'results' : 'empty', results };
+  }
+  function renderSearch() {
+    body.classList.remove('nl-reading-body'); nav.hidden = true;
+    body.innerHTML = `<div class="nl-page-head"><h1 class="nl-page-title">Tìm kiếm</h1><p class="nl-page-sub">Tìm bằng địa chỉ hoặc những từ bạn nhớ.</p><div class="nl-search-box">${icon('search')}<input id="nl-query" type="search" value="${esc(state.query)}" placeholder="Ví dụ: STK 1:1 hoặc ban đầu" aria-label="Tìm địa chỉ hoặc từ khóa" autocomplete="off"><button type="button" class="nl-icon-button" data-action="clear-search" aria-label="Xóa tìm kiếm" ${state.query ? '' : 'hidden'}>${icon('x')}</button></div><div class="nl-search-option"><label class="nl-check"><input type="checkbox" id="nl-fold" ${state.fold ? 'checked' : ''}>Tìm không dấu</label><span>Tiếng Việt</span></div></div><div id="nl-search-results" class="nl-scroll" aria-live="polite"></div>`;
+    renderSearchResults(true); body.querySelector('#nl-search-results').addEventListener('scroll', e => { state.searchScroll = e.target.scrollTop; }, { passive: true });
+  }
+  function renderSearchResults(restore = false) {
+    const s = getSearch(), el = body.querySelector('#nl-search-results'); if (!el) return;
+    const clear = body.querySelector('[data-action="clear-search"]'); if (clear) clear.hidden = !state.query;
+    if (s.kind === 'start') el.innerHTML = `<div class="nl-result-summary">GỢI Ý TÌM KIẾM</div><div class="nl-suggested"><button type="button" data-action="suggest" data-query="ban dau">ban dau</button><button type="button" data-action="suggest" data-query="TT 23:1">TT 23:1</button><button type="button" data-action="suggest" data-query="Giăng 1:1">Giăng 1:1</button></div><div class="nl-empty"><span class="nl-empty-icon">${icon('search')}</span><h3>Một câu bạn đang tìm</h3><p>Nhập địa chỉ như “STK 1:1” hoặc vài từ bạn nhớ.</p></div>`;
+    else if (s.kind === 'results') el.innerHTML = `<div class="nl-result-summary">${s.results.length} kết quả · Tiếng Việt · Bản nội dung đang thẩm định</div><div class="nl-results">${s.results.map(resultMarkup).join('')}</div>`;
+    else if (s.kind === 'ambiguous') el.innerHTML = `<div class="nl-results"><p class="nl-page-sub">Tên viết tắt này có thể chỉ nhiều sách. Bạn muốn mở sách nào?</p>${s.books.map(b => `<button type="button" class="nl-book-row" data-action="resolve-reference" data-book="${b.id}" data-chapter="${s.chapterNumber}" data-number="${s.verseNumber}"><span>${esc(b.name)}</span>${icon('chevron-right')}</button>`).join('')}</div>`;
+    else {
+      const title = s.kind === 'invalid' ? 'Kiểm tra địa chỉ' : s.kind === 'sample' ? 'Đoạn ngoài bản mẫu' : 'Chưa tìm thấy câu phù hợp';
+      const message = s.message || (s.kind === 'sample' ? 'Bản mẫu minh họa Sáng Thế Ký 1–2, Thi Thiên 23 và Giăng 1.' : state.fold ? 'Thử đổi từ khóa, dùng ít từ hơn hoặc kiểm tra lại chính tả.' : 'Thử một từ ngắn hơn hoặc bật Tìm không dấu.');
+      el.innerHTML = `<div class="nl-empty"><span class="nl-empty-icon">${icon(s.kind === 'invalid' ? 'map-pin-off' : 'search-x')}</span><h3>${title}</h3><p ${s.kind === 'invalid' ? 'role="alert"' : ''}>${esc(message)}</p><button type="button" class="nl-secondary" data-action="edit-search">Sửa tìm kiếm</button></div>`;
+    }
+    refreshIcons(); el.scrollTop = restore ? (state.searchScroll || 0) : 0; if (!restore) state.searchScroll = 0;
+  }
+  function renderSaved() {
+    body.classList.remove('nl-reading-body'); nav.hidden = true;
+    const verses = state.saved.map(k => all.find(v => key(v) === k)).filter(Boolean);
+    body.innerHTML = `<div class="nl-page-head"><h1 class="nl-page-title">Đã lưu</h1><p class="nl-page-sub">Mở lại những câu bạn muốn ghi nhớ.</p></div>${verses.length ? `<div class="nl-result-summary">${verses.length} dấu trang · Lưu trên thiết bị</div><div class="nl-scroll nl-results">${verses.map(v => `<div class="nl-saved-item">${resultMarkup(v)}<button type="button" class="nl-icon-button" data-action="remove-save" data-key="${key(v)}" aria-label="Bỏ dấu trang ${esc(v.bookName)} ${v.chapter}:${v.number}">${icon('bookmark-minus')}</button></div>`).join('')}</div>` : `<div class="nl-scroll"><div class="nl-empty"><span class="nl-empty-icon">${icon('bookmark')}</span><h3>Giữ lại một lời ý nghĩa</h3><p>Chạm vào một câu khi đọc, hoặc chọn “Lưu câu”, rồi lưu dấu trang để tìm lại ở đây.</p><button type="button" class="nl-primary" data-action="start-reading">Bắt đầu đọc ${icon('arrow-right')}</button></div></div>`}`;
+  }
+  function settingRow(action, glyph, title, detail) { return `<button type="button" class="nl-setting-row" data-action="${action}">${icon(glyph)}<span class="nl-setting-text"><span class="nl-setting-title">${esc(title)}</span><span class="nl-setting-detail">${esc(detail)}</span></span><span class="nl-chevron">${icon('chevron-right')}</span></button>`; }
+  function renderSettings() {
+    body.classList.remove('nl-reading-body'); nav.hidden = true;
+    body.innerHTML = `<div class="nl-page-head"><h1 class="nl-page-title">Cài đặt</h1><p class="nl-page-sub">Không gian đọc theo cách của bạn.</p></div><div class="nl-scroll nl-settings-content"><p class="nl-settings-label">TRẢI NGHIỆM ĐỌC</p>${settingRow('appearance', 'type', 'Hiển thị', `${state.font} px · ${state.theme === 'system' ? 'Theo hệ thống' : state.theme === 'dark' ? 'Giao diện tối' : 'Giao diện sáng'}`)}<p class="nl-settings-label">DỮ LIỆU & THÔNG TIN</p>${settingRow('privacy', 'shield-check', 'Dữ liệu cá nhân', 'Dấu trang được lưu trên thiết bị')}${settingRow('feedback', 'message-square', 'Góp ý', 'Cùng cải tiến Ngôi lời mỗi ngày')}${settingRow('about', 'info', 'Về Ngôi lời', 'Bible Kinh Thánh')}${settingRow('delete', 'trash-2', 'Xóa dữ liệu cá nhân', 'Xóa dấu trang và vị trí đọc')}<footer class="nl-settings-verse" aria-label="Một câu Kinh Thánh"><blockquote><p>${esc(settingsVerse.text)}</p></blockquote><cite>${esc(settingsVerse.bookName)} ${settingsVerse.chapter}:${settingsVerse.number}</cite></footer></div>`;
+  }
+  function showFeedback() {
+    sheet('Góp ý', `<form id="nl-feedback-form" class="nl-feedback-form"><div class="nl-scroll nl-feedback-fields"><p class="nl-sheet-sub">Góp ý của bạn giúp Ngôi lời dễ dùng hơn mỗi ngày.</p><label class="nl-field-label" for="nl-feedback-type">Bạn muốn chia sẻ điều gì?</label><select id="nl-feedback-type" name="type">${Object.entries(feedbackTypes).map(([value, label]) => `<option value="${value}" ${feedbackDraft.type === value ? 'selected' : ''}>${label}</option>`).join('')}</select><label class="nl-field-label" for="nl-feedback-message">Nội dung góp ý</label><textarea id="nl-feedback-message" name="message" rows="4" required minlength="10" maxlength="2000" placeholder="Bạn mong muốn cải thiện điều gì?" aria-describedby="nl-feedback-hint nl-feedback-count">${esc(feedbackDraft.message)}</textarea><div class="nl-feedback-caption"><span id="nl-feedback-hint">Từ 10 đến 2.000 ký tự</span><span id="nl-feedback-count">${feedbackDraft.message.length}/2.000</span></div><label class="nl-field-label" for="nl-feedback-email">Email <span>(không bắt buộc)</span></label><input id="nl-feedback-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="254" placeholder="email@vidu.com" value="${esc(feedbackDraft.email)}" aria-describedby="nl-feedback-email-hint"><p class="nl-field-hint" id="nl-feedback-email-hint">Để lại email nếu bạn muốn nhận phản hồi.</p><p class="nl-feedback-demo">Bản mẫu: nội dung chỉ được xem trước, chưa gửi ra ngoài.</p></div><button type="submit" class="nl-primary" data-action="feedback-submit">Gửi góp ý ${icon('send')}</button></form>`, 'feedback');
+  }
+  function previewFeedback(form) {
+    const message = form.querySelector('#nl-feedback-message');
+    message.setCustomValidity(message.value.trim().length < 10 ? 'Hãy viết ít nhất 10 ký tự để chúng tôi hiểu góp ý của bạn.' : '');
+    if (!form.reportValidity()) return;
+    Object.assign(feedbackDraft, { type: form.querySelector('#nl-feedback-type').value, message: message.value, email: form.querySelector('#nl-feedback-email').value });
+    sheet('Xem trước góp ý', `<div class="nl-scroll nl-feedback-preview"><p class="nl-feedback-demo" role="status">Bản mẫu: góp ý chưa được gửi.</p><p class="nl-sheet-sub">Nội dung vẫn được giữ trong phiên này để bạn chỉnh sửa.</p><dl><dt>Loại góp ý</dt><dd>${esc(feedbackTypes[feedbackDraft.type])}</dd><dt>Nội dung</dt><dd class="nl-feedback-copy">${esc(feedbackDraft.message.trim())}</dd>${feedbackDraft.email.trim() ? `<dt>Email nhận phản hồi</dt><dd>${esc(feedbackDraft.email.trim())}</dd>` : ''}</dl></div><div class="nl-confirm-actions"><button type="button" class="nl-secondary" data-action="feedback-edit">Chỉnh sửa</button><button type="button" class="nl-primary" data-action="close">Đóng</button></div>`, 'feedback-preview');
+  }
+  function render() {
+    applyTheme();
+    if (state.tab === 'reader') renderReader(); else if (state.tab === 'search') renderSearch(); else if (state.tab === 'saved') renderSaved(); else renderSettings();
+    root.querySelectorAll('[data-tab]').forEach(b => { if (b.dataset.tab === state.tab) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current'); });
+    refreshIcons(); if (!storageAlert.hidden) mountStorageAlert();
+  }
+  function goTo(v) { rememberScreen(); Object.assign(state, { readerOffset: null, focusedVerse: v.number || 1, bookId: v.bookId, chapter: v.chapter, verse: v.number || 1, tab: 'reader' }); closeSheet({ restoreFocus: false }); render(); persist(); }
+  function goChapter(direction) {
+    const b = data.books.find(b => b.id === state.bookId); let id = b.id, n = state.chapter + direction;
+    if (n < 1) { const previous = data.books[data.books.indexOf(b) - 1]; if (!previous) return; id = previous.id; n = previous.chapters; }
+    else if (n > b.chapters) { const next = data.books[data.books.indexOf(b) + 1]; if (!next) return; id = next.id; n = 1; }
+    if (!data.chapters.some(c => c.bookId === id && c.chapter === n)) { toast('Bản mẫu có Sáng Thế Ký 1–2, Thi Thiên 23 và Giăng 1. Dùng bộ chọn để xem các chương này.'); return; }
+    goTo({ bookId: id, chapter: n, number: 1 });
+  }
+  function bookRows() {
+    const filter = picker.filter.trim(), aliases = filter ? lookupBooks(filter).map(b => b.id) : [];
+    const books = data.books.filter(b => !filter || norm(b.name).includes(norm(filter)) || aliases.includes(b.id));
+    if (!books.length) return '<p class="nl-page-sub">Chưa tìm thấy sách. Thử tên đầy đủ hoặc viết tắt như STK, TT, Gi.</p>';
+    return books.map(b => `<button type="button" class="nl-book-row ${picker.bookId === b.id ? 'selected' : ''}" data-action="pick-book" data-book="${b.id}"><span>${esc(b.name)}</span><span><small>${b.chapters} chương</small> ${icon(picker.bookId === b.id ? 'check' : 'chevron-right')}</span></button>`).join('');
+  }
+  function renderPicker() {
+    const b = data.books.find(b => b.id === picker.bookId), c = data.chapters.find(c => c.bookId === picker.bookId && c.chapter === picker.chapter);
+    const steps = `<div class="nl-picker-steps">${['Sách', 'Chương', 'Câu'].map((s, i) => `<span class="nl-picker-step ${i === picker.step ? 'active' : ''}"><em>${i + 1}</em>${s}</span>`).join('')}</div>`;
+    let content;
+    if (picker.step === 0) content = `<div class="nl-search-box">${icon('search')}<input id="nl-book-filter" placeholder="Tìm tên sách" aria-label="Tìm tên sách" value="${esc(picker.filter)}"></div><div class="nl-scroll" id="nl-book-list">${bookRows()}</div>`;
+    else if (picker.step === 1) content = `<p class="nl-sheet-sub">${esc(b.name)} · ${b.chapters} chương</p><div class="nl-scroll"><div class="nl-number-grid">${Array.from({ length: b.chapters }, (_, i) => `<button type="button" class="nl-number-button ${picker.chapter === i + 1 ? 'selected' : ''}" data-action="pick-chapter" data-number="${i + 1}" aria-label="Chương ${i + 1}">${i + 1}</button>`).join('')}</div></div>`;
+    else content = `<p class="nl-sheet-sub">${esc(b.name)} ${picker.chapter} · ${c.verses.length} câu</p><div class="nl-scroll"><div class="nl-number-grid">${c.verses.map(v => `<button type="button" class="nl-number-button ${state.bookId === b.id && state.chapter === picker.chapter && state.verse === v.number ? 'selected' : ''}" data-action="pick-verse" data-number="${v.number}" aria-label="Câu ${v.number}">${v.number}</button>`).join('')}</div></div>`;
+    const back = picker.step > 0 ? `<button type="button" class="nl-sheet-back" data-action="picker-back">${icon('arrow-left')} ${picker.step === 1 ? 'Chọn sách khác' : 'Chọn chương khác'}</button>` : '';
+    sheet(picker.step === 0 ? 'Chọn đoạn' : picker.step === 1 ? 'Chọn chương' : 'Chọn câu', content, 'picker', back + steps);
+  }
+  function showAppearance() {
+    rememberReading();
+    sheet('Hiển thị', `<div class="nl-scroll"><p class="nl-sheet-sub">Dễ đọc hơn, theo cách của bạn.</p><div class="nl-font-preview"><p>Ban đầu, Đức Chúa Trời sáng tạo trời và đất.</p><span>SÁNG THẾ KÝ 1:1</span></div><div class="nl-control-label"><span>Cỡ chữ</span><span id="nl-font-value">${state.font} px</span></div><div class="nl-font-control"><button type="button" class="nl-icon-button" data-action="font-minus" aria-label="Giảm cỡ chữ">A−</button><input id="nl-font" type="range" min="16" max="40" step="1" value="${state.font}" aria-label="Cỡ chữ"><button type="button" class="nl-icon-button" data-action="font-plus" aria-label="Tăng cỡ chữ">A+</button></div><div class="nl-control-label"><span>Giao diện</span></div><div class="nl-theme-options">${[['light', 'sun', 'Sáng'], ['dark', 'moon', 'Tối'], ['system', 'monitor', 'Theo máy']].map(([id, glyph, label]) => `<button type="button" class="nl-theme-option" data-action="theme" data-theme="${id}" aria-pressed="${state.theme === id}">${icon(glyph)}${label}</button>`).join('')}</div></div><button type="button" class="nl-primary" data-action="done-appearance">Xong ${icon('check')}</button>`, 'appearance');
+  }
+  function setFont(value) {
+    rememberReading(); const font = Math.max(16, Math.min(40, Number(value)));
+    const ok = commitPatch({ font }, { failure: 'Chưa lưu được cỡ chữ. Mức chữ đã lưu trước đó được giữ lại; hãy thử lại.', onSuccess: applyTheme });
+    const range = root.querySelector('#nl-font'), label = root.querySelector('#nl-font-value');
+    if (range) range.value = state.font; if (label) label.textContent = `${state.font} px`; return ok;
+  }
+  function showInfo(which) {
+    if (which === 'privacy') sheet('Dữ liệu của bạn', '<div class="nl-scroll nl-information"><p>Dấu trang, cỡ chữ và vị trí đọc được lưu trên thiết bị này khi lưu thành công.</p><p>Bạn có thể đọc mà không cần tài khoản. Khi gỡ ứng dụng hoặc đổi thiết bị, dữ liệu cục bộ có thể không được khôi phục.</p><p>Không cần cấp quyền danh bạ, vị trí hoặc micro để đọc.</p></div>', 'info');
+    else sheet('Về Ngôi lời', '<div class="nl-scroll nl-information"><p class="nl-about-wordmark">Ngôi lời.</p><p>Bible Kinh Thánh</p><p>Đọc Kinh Thánh tiếng Việt thuận tiện, ngay cả khi không có mạng.</p></div>', 'info');
+  }
+  function saveVerse(number) {
+    const c = current(), v = c.verses.find(v => v.number === number); if (!v) return;
+    const k = key({ ...v, ...c }), has = state.saved.includes(k), saved = has ? state.saved.filter(x => x !== k) : [k, ...state.saved];
+    commitPatch({ saved, hintDismissed: true }, { failure: has ? 'Chưa bỏ được dấu trang. Dấu trang cũ vẫn được giữ; hãy thử lại.' : 'Chưa lưu được dấu trang này. Nội dung câu vẫn ở đây; hãy thử lại.', success: has ? 'Đã bỏ dấu trang' : 'Đã lưu dấu trang trên thiết bị', onSuccess: () => { closeSheet(); render(); } });
+  }
+  function removeSaved(k) { commitPatch({ saved: state.saved.filter(x => x !== k) }, { failure: 'Chưa bỏ được dấu trang. Mục đã lưu trước đó vẫn được giữ; hãy thử lại.', success: 'Đã bỏ dấu trang', onSuccess: render }); }
+  root.addEventListener('click', e => {
+    const tab = e.target.closest('[data-tab]');
+    if (tab) { rememberScreen(); state.tab = tab.dataset.tab; closeSheet({ restoreFocus: false }); render(); persist(); return; }
+    const b = e.target.closest('[data-action]'); if (!b) return; const a = b.dataset.action;
+    if (a === 'close') closeSheet();
+    else if (a === 'retry-save') retrySave();
+    else if (a === 'dismiss-save-error') { pendingWrite = null; quietErrorDismissed = true; clearStorageError(); }
+    else if (a === 'picker') { picker = { step: 0, bookId: state.bookId, chapter: state.chapter, filter: '' }; renderPicker(); }
+    else if (a === 'picker-back') { picker.step--; renderPicker(); }
+    else if (a === 'pick-book') { Object.assign(picker, { bookId: b.dataset.book, chapter: 1, step: 1 }); renderPicker(); }
+    else if (a === 'pick-chapter') {
+      const n = Number(b.dataset.number);
+      if (!data.chapters.some(c => c.bookId === picker.bookId && c.chapter === n)) { toast('Chương này chưa có trong bản mẫu. Bạn có thể xem Sáng Thế Ký 1–2, Thi Thiên 23 và Giăng 1.'); return; }
+      Object.assign(picker, { chapter: n, step: 2 }); renderPicker();
+    } else if (a === 'pick-verse') goTo({ bookId: picker.bookId, chapter: picker.chapter, number: Number(b.dataset.number) });
+    else if (a === 'verse-actions') showVerseActions();
+    else if (a === 'pick-save-verse') openVerse(Number(b.dataset.number));
+    else if (a === 'verse') { if (!window.getSelection()?.toString()) openVerse(Number(b.dataset.number)); }
+    else if (a === 'toggle-save') saveVerse(Number(b.dataset.number));
+    else if (a === 'dismiss-reading-hint') commitPatch({ hintDismissed: true }, { failure: 'Chưa lưu được tùy chọn ẩn hướng dẫn. Bạn có thể thử lại.', onSuccess: render });
+    else if (a === 'appearance') showAppearance();
+    else if (a === 'done-appearance') { closeSheet(); render(); persist(); }
+    else if (a === 'font-minus') setFont(state.font - 1);
+    else if (a === 'font-plus') setFont(state.font + 1);
+    else if (a === 'theme') commitPatch({ theme: b.dataset.theme }, { failure: 'Chưa lưu được giao diện. Lựa chọn đã lưu trước đó vẫn được giữ; hãy thử lại.', onSuccess: () => { applyTheme(); overlay.querySelectorAll('[data-action="theme"]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.theme === state.theme))); } });
+    else if (a === 'previous') goChapter(-1);
+    else if (a === 'next') goChapter(1);
+    else if (a === 'open-result') { const v = all.find(v => key(v) === b.dataset.key); if (v) goTo(v); }
+    else if (a === 'remove-save') removeSaved(b.dataset.key);
+    else if (a === 'edit-search') { const input = body.querySelector('#nl-query'); input?.focus(); input?.select(); }
+    else if (a === 'clear-search') { state.query = ''; state.searchScroll = 0; renderSearch(); body.querySelector('#nl-query')?.focus(); }
+    else if (a === 'suggest') { state.query = b.dataset.query; state.searchScroll = 0; renderSearch(); }
+    else if (a === 'resolve-reference') { const book = data.books.find(x => x.id === b.dataset.book); state.query = `${book.name} ${Number(b.dataset.chapter)}:${Number(b.dataset.number)}`; state.searchScroll = 0; renderSearch(); }
+    else if (a === 'start-reading') { state.tab = 'reader'; render(); }
+    else if (['privacy', 'about'].includes(a)) showInfo(a);
+    else if (a === 'feedback' || a === 'feedback-edit') showFeedback();
+    else if (a === 'delete') sheet('Xóa dữ liệu cá nhân?', '<p class="nl-sheet-sub">Dấu trang và vị trí đọc trên thiết bị này sẽ bị xóa. Nội dung Kinh Thánh được giữ lại.</p><div class="nl-confirm-actions"><button type="button" class="nl-secondary" data-action="close">Giữ lại</button><button type="button" class="nl-secondary nl-danger" data-action="confirm-delete">Xóa dữ liệu</button></div>', 'delete');
+    else if (a === 'confirm-delete') commitPatch({ saved: [], bookId: 'source-book-001', chapter: 1, verse: 1, readerOffset: null, focusedVerse: null }, { failure: 'Chưa xóa được dữ liệu. Dấu trang và vị trí đã lưu trước đó vẫn được giữ; hãy thử lại.', success: 'Đã xóa dấu trang và vị trí đọc', onSuccess: () => { closeSheet(); render(); } });
+  });
+  overlay.addEventListener('click', e => { if (e.target === overlay) closeSheet(); });
+  root.addEventListener('submit', e => { if (e.target.id === 'nl-feedback-form') { e.preventDefault(); previewFeedback(e.target); } });
+  root.addEventListener('input', e => {
+    if (e.target.id === 'nl-query') { state.query = e.target.value; renderSearchResults(); }
+    else if (e.target.id === 'nl-book-filter') { picker.filter = e.target.value; root.querySelector('#nl-book-list').innerHTML = bookRows(); refreshIcons(); }
+    else if (e.target.id === 'nl-font') setFont(e.target.value);
+    else if (e.target.id === 'nl-feedback-message') { feedbackDraft.message = e.target.value; e.target.setCustomValidity(''); const count = root.querySelector('#nl-feedback-count'); if (count) count.textContent = `${e.target.value.length}/2.000`; }
+    else if (e.target.id === 'nl-feedback-email') feedbackDraft.email = e.target.value;
+  });
+  root.addEventListener('change', e => {
+    if (e.target.id === 'nl-fold') { state.fold = e.target.checked; renderSearchResults(); persist(); }
+    else if (e.target.id === 'nl-preview') preview(e.target.value);
+    else if (e.target.id === 'nl-feedback-type') feedbackDraft.type = e.target.value;
+  });
+  root.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !overlay.hidden) { e.preventDefault(); closeSheet(); }
+    if (e.key !== 'Tab' || overlay.hidden) return;
+    const focusable = [...overlay.querySelectorAll('button,input,select,textarea,a[href]')].filter(el => !el.disabled && !el.closest('[hidden]') && el.getClientRects().length && getComputedStyle(el).visibility !== 'hidden');
+    const first = focusable[0], last = focusable.at(-1);
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last?.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first?.focus(); }
+  });
+  function preview(id) {
+    Object.assign(state, { searchScroll: 0, readerOffset: null, focusedVerse: null, theme: id === 'dark' ? 'dark' : 'light' });
+    clearTimeout(toastTimer); root.querySelector('#nl-toast').hidden = true; closeSheet({ restoreFocus: false });
+    state.tab = ['search', 'empty'].includes(id) ? 'search' : id === 'saved' ? 'saved' : ['settings', 'feedback'].includes(id) ? 'settings' : 'reader';
+    if (id === 'search') state.query = 'ban dau'; if (id === 'empty') state.query = 'hoa hướng dương';
+    // Changing the review screen must never replace the reviewer's real bookmarks.
+    render();
+    if (id === 'picker') { picker = { step: 1, bookId: state.bookId, chapter: state.chapter, filter: '' }; renderPicker(); }
+    if (id === 'appearance') showAppearance();
+    if (id === 'feedback') showFeedback();
+  }
+  root.NGOI_LOI_PROTOTYPE = { state, preview, goTo, openVerse, render, showAppearance, renderPicker, closeSheet, data, getSearch, persist, showVerseActions };
+  window.addEventListener('openai:set_globals', e => { const saved = e.detail?.globals?.widgetState; if (saved) { applyHostState(saved); render(); } });
+  render();
+  if (initialReadError) { pendingWrite = { kind: 'passive' }; showStorageError('Chưa đọc được dữ liệu đã lưu trong trình duyệt. Bạn có thể tiếp tục xem bản mẫu và thử lưu lại.'); }
+  if (globalThis.Tweak) {
+    const edit = { font: state.font, leading: 1.78 };
+    const tweak = new Tweak({ container: device, onChange: () => { setFont(edit.font); device.style.setProperty('--nl-leading', edit.leading); } });
+    tweak.addSlider(edit, 'font', { label: 'Cỡ chữ đọc', min: 16, max: 40, step: 1, unit: 'px' });
+    tweak.addSlider(edit, 'leading', { label: 'Khoảng cách dòng', min: 1.5, max: 2, step: .05 });
+  }
+})();
+
+</script>
+
+</body></html>

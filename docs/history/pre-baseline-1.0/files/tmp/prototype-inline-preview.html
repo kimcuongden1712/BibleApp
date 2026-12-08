@@ -1,0 +1,2797 @@
+<!doctype html>
+<html lang="en" data-visualize-standalone>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Ngoi Loi Prototype</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0}body{box-sizing:border-box;padding:1rem;background:inherit}iframe{display:block;width:100%;height:calc(100vh - 2rem);margin:0 auto;border:0}</style>
+
+</head>
+<body>
+<iframe id="codex-visualization" sandbox="allow-scripts" referrerpolicy="no-referrer" title="Ngoi Loi Prototype" data-srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot; data-visualize-standalone&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Ngoi Loi Prototype&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(
+    --background,
+    var(--color-background-primary, light-dark(rgb(255 255 255), rgb(24 24 24)))
+  ) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: var(
+    --color-background-primary,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --card: color-mix(in oklab, var(--foreground) 5%, var(--background));
+  --card-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --popover: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255), rgb(45 45 45))
+  );
+  --popover-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --primary: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --primary-foreground: var(
+    --color-text-inverse,
+    light-dark(rgb(255 255 255), rgb(13 13 13))
+  );
+  --secondary: var(
+    --color-background-secondary,
+    light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%))
+  );
+  --secondary-foreground: var(
+    --color-text-primary,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: var(
+    --color-text-secondary,
+    light-dark(rgb(26 28 31 / 49.4%), rgb(255 255 255 / 49.8%))
+  );
+  --accent: var(
+    --color-background-info,
+    light-dark(rgb(229 242 255), rgb(13 39 63))
+  );
+  --accent-foreground: var(
+    --color-text-info,
+    light-dark(rgb(51 156 255), rgb(131 195 255))
+  );
+  --destructive: var(
+    --color-text-warning,
+    light-dark(rgb(226 85 7), rgb(255 133 73))
+  );
+  --border: var(
+    --color-border-secondary,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+  --input: var(
+    --color-border-primary,
+    light-dark(
+      rgb(26 28 31 / 11.8%),
+      color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+    )
+  );
+  --ring: var(
+    --color-ring-primary,
+    light-dark(rgb(51 156 255), rgb(131 195 255 / 76%))
+  );
+  --font-size-base: var(--font-text-md-size, 16px);
+  --blue: light-dark(rgb(51 156 255), rgb(51 156 255));
+  --orange: light-dark(rgb(226 85 7), rgb(251 106 34));
+  --green: light-dark(rgb(0 162 64), rgb(64 201 119));
+  --red: light-dark(rgb(224 46 42), rgb(255 103 100));
+  --purple: light-dark(rgb(146 79 247), rgb(173 123 249));
+  --yellow: light-dark(rgb(255 195 0), rgb(255 210 64));
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans:
+    -apple-system-body, ui-sans-serif, -apple-system, system-ui, &quot;Segoe UI&quot;,
+    Helvetica, &quot;Apple Color Emoji&quot;, Arial, sans-serif, &quot;Segoe UI Emoji&quot;,
+    &quot;Segoe UI Symbol&quot;;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --icon-size: 16px;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --corner-shape: round;
+  --radius: var(--border-radius-lg, 8px);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 2);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  /* Preserve MCP aliases for older inline renderers without creating :root cycles. */
+  --color-background-primary: var(
+    --background,
+    light-dark(rgb(255 255 255), rgb(24 24 24))
+  );
+  --color-text-primary: var(
+    --foreground,
+    light-dark(rgb(26 28 31), rgb(255 255 255))
+  );
+  --color-border-secondary: var(
+    --border,
+    light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%))
+  );
+
+  margin: 0;
+  padding: var(--visualize-paint-gutter, 0px);
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans) !important;
+  -webkit-font-smoothing: antialiased;
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-weight: var(--font-weight-normal);
+}
+
+.cursor-interaction {
+  cursor: var(--cursor-interaction, pointer);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+  text-underline-offset: 2px;
+  font-weight: inherit;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+li,
+.table {
+  font-family: var(--font-sans);
+}
+
+h1 {
+  font-size: calc(var(--font-size-base) * 1.5);
+  line-height: 1.3333333333;
+}
+
+h2 {
+  font-size: calc(var(--font-size-base) * 1.25);
+  line-height: 1.4;
+}
+h3 {
+  font-size: calc(var(--font-size-base) * 1.125);
+  line-height: 1.5555555556;
+}
+h4 {
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+}
+h5,
+h6 {
+  font-size: var(--font-size-base);
+  line-height: calc(var(--font-size-base) * 1.625);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+b,
+strong,
+th {
+  font-weight: 600;
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: var(--corner-shape);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+pre,
+pre code {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 20px;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  scrollbar-width: thin;
+}
+
+.table {
+  width: 100%;
+  color: var(--foreground);
+  font: inherit;
+  text-align: start;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: calc(var(--font-size-base) * 0.875);
+  line-height: calc(var(--font-size-base) * 1.625);
+  font-family: var(--font-sans);
+}
+
+.table :is(th, td) {
+  padding-block: 10px;
+  padding-inline: 0 24px;
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid var(--border);
+  text-align: start;
+  vertical-align: top;
+  border-bottom-color: color-mix(in srgb, var(--foreground) 5%, transparent);
+}
+.table :is(th, td):not(:last-child) {
+  padding-inline-end: calc(var(--font-size-base) * 1.5);
+}
+
+.table-responsive &gt; .table :is(th, td) {
+  overflow-wrap: break-word;
+}
+
+.table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+
+.table :is(caption, thead th) {
+  font-weight: 600;
+}
+
+.table thead :is(th, td) {
+  border-bottom-color: var(--border-strong, var(--input));
+  padding-block: calc(var(--font-size-base) / 2);
+  line-height: var(--font-size-base);
+}
+
+.table tbody tr:last-child :is(th, td) {
+  border-bottom: 0;
+}
+.table tbody :is(th, td) {
+  padding-block: calc(var(--font-size-base) * 0.625);
+}
+
+.table.table-sm :is(th, td) {
+  padding-block: 8px;
+}
+
+.table.table-sm :is(th, td):not(:last-child) {
+  padding-inline-end: 16px;
+}
+
+.table :is(.text-end, [align=&quot;right&quot;]) {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.table :is(.text-center, [align=&quot;center&quot;]) {
+  text-align: center;
+}
+
+.table .text-nowrap {
+  white-space: nowrap;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: var(--corner-shape);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+.widget {
+  min-width: 0;
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-lg);
+  corner-shape: var(--corner-shape);
+  box-shadow: 0 0 0 0.5px var(--border-strong, var(--border));
+  color: var(--foreground);
+  background: var(--background);
+}
+
+#widget &gt; :not(.card, .widget, .progress) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  border: 1px solid var(--border);
+  corner-shape: var(--corner-shape);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+  font-family: var(--font-sans);
+  padding: 5px 12px;
+  border-color: color-mix(
+    in oklab,
+    light-dark(var(--primary-foreground), var(--foreground)) 5%,
+    transparent
+  );
+  border-radius: var(--radius-2xl);
+  color: light-dark(var(--primary-foreground), var(--foreground));
+  background: light-dark(var(--foreground), var(--popover));
+  box-shadow: 0 8px 18px rgb(15 23 42 / 20%);
+  letter-spacing: -0.15px;
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+hr {
+  width: 100%;
+  height: 1px;
+  margin-block: 6px;
+  border: 0;
+  background: var(--border);
+}
+
+.nav {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 4px;
+}
+
+.progress {
+  display: flex;
+  height: 8px;
+  margin-block: calc((var(--line-height-normal, 1.5em) - 8px) / 2);
+  overflow: hidden;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+}
+
+.progress-bar:only-child {
+  border-radius: var(--radius-full);
+}
+
+.progress-bar {
+  height: 100%;
+  flex-shrink: 0;
+  border: 0;
+  background: var(--viz-series-1);
+}
+
+.viz-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  color: color-mix(in srgb, var(--foreground) 40%, var(--muted-foreground));
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-family: var(--font-sans);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1;
+}
+
+small,
+.text-small {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.nav-link,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+/* Match inline alignment without overriding a containing flex or grid layout. */
+.btn,
+.nav-link,
+.form-control,
+.form-select,
+.form-range,
+.form-check {
+  vertical-align: middle;
+}
+
+.btn,
+.nav-link {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: inherit;
+  font-family: var(--font-sans);
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  border-color: transparent;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.btn {
+  border-color: var(--border);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: var(--cursor-interaction, pointer);
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover {
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-link:not(:disabled):not([aria-disabled=&quot;true&quot;]):hover {
+  background: color-mix(in srgb, var(--foreground) 10%, transparent);
+}
+
+.btn-primary {
+  border-color: var(--border);
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: border-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: border-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--muted-foreground);
+  background: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.nav-pills .nav-link {
+  min-width: 0;
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.nav-justified .nav-link {
+  flex: 1 1 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--foreground);
+  background: var(--muted);
+}
+
+/* Shared preview chrome; product styles stay inside each variant. */
+.viz-dotted-background {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in srgb, var(--foreground) 14%, transparent) 0.8px,
+    transparent 0.8px
+  );
+  background-position: center;
+  background-size: 16px 16px;
+}
+
+.viz-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.viz-carousel:has(&gt; .viz-carousel-controls) {
+  min-height: calc(60px + var(--viz-carousel-picker-height, 0px));
+  padding-bottom: 60px;
+}
+
+.viz-carousel &gt; [data-variant][hidden] {
+  display: none !important;
+}
+
+.viz-carousel &gt; [data-variant] {
+  isolation: isolate;
+}
+
+.viz-carousel-controls {
+  --viz-carousel-hover: light-dark(
+    color-mix(in srgb, var(--foreground) 5.4%, transparent),
+    color-mix(in srgb, var(--foreground) 7.8%, transparent)
+  );
+  position: absolute;
+  z-index: 2;
+  bottom: 8px;
+  left: 50%;
+  display: flex;
+  width: max-content;
+  /* Leave room for the host&#x27;s design-controls launcher at the trailing edge. */
+  max-width: calc(100% - 96px);
+  align-items: center;
+  gap: 0;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans);
+  /* Match the settings dropdown chrome independently of the content font size. */
+  font-size: 13px;
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+  transform: translateX(-50%);
+  user-select: none;
+}
+
+/* Keep authored mockup button styles out of the shared carousel chrome. */
+.viz-carousel-controls button,
+.viz-carousel-picker &gt; summary {
+  display: flex !important;
+  height: auto !important;
+  min-height: 30px;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px;
+  padding: 0 6px !important;
+  -webkit-app-region: no-drag;
+  border: 0 !important;
+  border-radius: 14px !important;
+  color: inherit !important;
+  background: transparent !important;
+  font: inherit !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-picker &gt; summary {
+  position: relative;
+  isolation: isolate;
+}
+
+.viz-carousel-controls &gt; button {
+  --icon-size: 16px;
+  width: 30px !important;
+  padding: 0 !important;
+}
+
+.viz-carousel-picker &gt; summary {
+  padding-inline: 12px !important;
+}
+
+.viz-carousel-controls .viz-carousel-caret {
+  width: 14px;
+  height: 14px;
+  flex: none;
+  margin: 0;
+  color: inherit;
+  transform: rotate(180deg);
+}
+
+.viz-carousel-controls &gt; button &gt; svg,
+.viz-carousel-controls .viz-carousel-caret,
+.viz-carousel-count {
+  opacity: 0.5;
+}
+
+.viz-carousel-controls &gt; button::before,
+.viz-carousel-picker &gt; summary::before {
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  border-radius: 12px;
+  content: &quot;&quot;;
+  pointer-events: none;
+}
+
+.viz-carousel-controls &gt; button:hover::before,
+.viz-carousel-picker &gt; summary:hover::before {
+  background: var(--viz-carousel-hover);
+}
+
+.viz-carousel-controls &gt; button,
+.viz-carousel-controls [data-lucide],
+.viz-carousel-controls .lucide {
+  flex-shrink: 0;
+}
+
+.viz-carousel-picker {
+  min-width: 0;
+}
+
+.viz-carousel-picker &gt; summary {
+  min-width: 0;
+  list-style: none;
+}
+
+.viz-carousel-picker &gt; summary::-webkit-details-marker {
+  display: none;
+}
+
+.viz-carousel-count {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.viz-carousel-name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.viz-carousel-options {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 4px);
+  left: 0;
+  display: flex;
+  max-height: 240px;
+  flex-direction: column;
+  gap: 2px;
+  overflow: auto;
+  padding: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--background);
+  box-shadow: 0 4px 12px light-dark(rgb(0 0 0 / 6%), rgb(0 0 0 / 25%));
+}
+
+.viz-carousel-options &gt; button {
+  border-radius: max(0px, calc(var(--radius-lg) - 5px)) !important;
+  width: 100% !important;
+  min-height: 28px;
+  justify-content: flex-start !important;
+  padding: 4px 8px !important;
+  font-size: var(--font-size-small) !important;
+  text-align: start;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.viz-carousel-options &gt; [aria-current=&quot;true&quot;],
+.viz-carousel-options &gt; button:hover {
+  background: var(--viz-carousel-hover) !important;
+}
+
+.btn:disabled,
+.nav-link:disabled,
+.nav-link[aria-disabled=&quot;true&quot;] {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding-inline: calc(4px + var(--control-spacing, 12px) / 2);
+  border-color: var(--input);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--popover) 96%, transparent);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 1.4285714286;
+}
+.form-control:is(
+  [type=&quot;file&quot;],
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;],
+  [type=&quot;color&quot;]
+) {
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  line-height: 18px;
+}
+.form-control:is(
+  [type=&quot;date&quot;],
+  [type=&quot;datetime-local&quot;],
+  [type=&quot;month&quot;],
+  [type=&quot;week&quot;]
+) {
+  padding-inline: var(--control-spacing, 12px);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+  padding: 0;
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+  min-height: calc(10px + 2 * var(--control-spacing, 12px));
+  padding-inline: var(--control-spacing, 12px);
+  margin-inline-end: var(--control-spacing, 12px);
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: var(--corner-shape);
+}
+
+textarea.form-control {
+  height: auto;
+  resize: vertical;
+  min-height: 96px;
+  padding: 8px 10px;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: none;
+}
+.form-control:disabled {
+  color: var(--muted-foreground);
+  background: color-mix(in srgb, var(--foreground) 5%, transparent);
+  opacity: 1;
+}
+.form-control[aria-invalid=&quot;true&quot;] {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--red) 20%, transparent);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: fit-content;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  margin: 0;
+  /* The secondary icon role is 14px at compact density and 16px at web density. */
+  --icon-size: calc(10px + var(--control-spacing, 12px) / 2);
+  /* Settings dropdowns retain a 12px inset and a 4px text-to-chevron gap. */
+  padding: 0 calc(16px + var(--icon-size)) 0 12px;
+  outline: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  corner-shape: var(--corner-shape);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(
+      45deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    ),
+    linear-gradient(
+      135deg,
+      transparent calc(50% - 0.6px),
+      var(--muted-foreground) calc(50% - 0.6px) calc(50% + 0.6px),
+      transparent calc(50% + 0.6px)
+    );
+  background-position:
+    calc(100% - 12px - var(--icon-size) / 2) 50%,
+    calc(100% - 12px - var(--icon-size) * 0.18) 50%;
+  background-repeat: no-repeat;
+  background-size: calc(var(--icon-size) * 0.32) calc(var(--icon-size) * 0.32);
+  cursor: var(--cursor-interaction, default);
+  font-size: calc(var(--font-size-base) * 14 / 16);
+  font-size: round(nearest, calc(var(--font-size-base) * 14 / 16), 1px);
+  font-weight: var(--font-weight-normal);
+  line-height: 18px;
+}
+
+.form-select option {
+  color: var(--popover-foreground);
+  background-color: var(--popover);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: light-dark(
+    color-mix(in srgb, var(--foreground) 5.5%, transparent),
+    color-mix(in srgb, var(--foreground) 8%, transparent)
+  );
+}
+
+.form-select:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+.form-select:disabled {
+  opacity: 0.4;
+}
+
+.form-check {
+  display: flex;
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  corner-shape: round;
+  box-shadow: var(--shadow-sm);
+  position: relative;
+  width: calc(10px + var(--control-spacing, 12px) / 2);
+  height: calc(10px + var(--control-spacing, 12px) / 2);
+  border-color: var(--border-strong, var(--input));
+  border-radius: calc(var(--radius-sm) / 2);
+  background-color: transparent;
+  color: var(--foreground);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:is(:checked, :indeterminate) {
+  border-color: var(--border-strong, var(--input));
+  background-color: color-mix(in srgb, var(--popover) 96%, transparent);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+  background-color: var(--foreground);
+}
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:indeterminate::before {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 65%;
+  height: 6.65%;
+  margin: auto;
+  border-radius: var(--radius-full);
+  background: var(--foreground);
+  mask: none;
+  content: &quot;&quot;;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  border-radius: var(--radius-full);
+  width: 16px;
+  height: 16px;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--input);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 0;
+  background: radial-gradient(
+    circle,
+    var(--primary-foreground) 0 3px,
+    var(--foreground) 3px
+  );
+  box-shadow: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:focus-visible {
+  border-color: var(--ring);
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+.form-check:not(.form-switch) .form-check-input[type=&quot;radio&quot;]:disabled,
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;radio&quot;]:disabled
+  + .form-check-label {
+  opacity: 0.5;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+  border-color: #fff;
+  background: #fff;
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--blue);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+  outline: none;
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  accent-color: var(--primary);
+  height: calc(12px + 2 * var(--control-spacing, 12px));
+  min-height: calc(12px + 2 * var(--control-spacing, 12px));
+  outline: none;
+  border-radius: var(--radius-full);
+  color: var(--foreground);
+  background: transparent;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  margin-top: -9px;
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Outline the native track and thumb, preserving the larger input hit area. */
+.form-range:focus-visible::-webkit-slider-runnable-track {
+  outline: 2px auto Highlight;
+  outline-color: -webkit-focus-ring-color;
+}
+
+.form-range::-moz-range-track {
+  background: var(--form-range-track, var(--border));
+  height: 2px;
+  border-radius: var(--radius-full);
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  border-color: transparent;
+  background: currentColor;
+  box-shadow: var(--shadow-sm);
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+.form-range:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+  [aria-pressed=&quot;true&quot;],
+  [aria-selected=&quot;true&quot;],
+  .is-selected
+) {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--blue);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline-offset: 2px;
+  outline: none;
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.viz-carousel-controls :is(button, summary):focus-visible {
+  outline: 2px solid var(--ring) !important;
+  outline-offset: 2px !important;
+}
+
+/* Web recipes are the default, including on renderers without inline style queries. */
+@supports (border-radius: if(style(--corner-shape: round): 1px; else: 2px)) {
+  /* Match the host&#x27;s proportional text-sm scale at every text preference. */
+  .tooltip,
+  .viz-badge,
+  .btn,
+  .nav-link,
+  .form-control,
+  .form-select {
+    font-size: if(
+      style(--corner-shape: round): round(
+          nearest,
+          calc(var(--font-size-base) * 14 / 16),
+          1px
+        );
+        else: round(nearest, calc(var(--font-size-base) * 13 / 14), 1px)
+    );
+  }
+
+  .btn,
+  .nav-link,
+  .form-select {
+    border-radius: if(
+      style(--corner-shape: round): var(--radius-full); else: var(--radius-lg)
+    );
+  }
+
+  .form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+    border-radius: if(
+      style(--corner-shape: round): calc(var(--radius-sm) / 2);
+        else: calc(var(--radius-lg) * 0.4)
+    );
+  }
+
+  .tooltip {
+    font-weight: if(
+      style(--corner-shape: round): 600; else: var(--font-weight-normal)
+    );
+  }
+}
+
+@media (pointer: coarse) {
+  .viz-carousel:has(&gt; .viz-carousel-controls) {
+    min-height: calc(76px + var(--viz-carousel-picker-height, 0px));
+    padding-bottom: 76px;
+  }
+
+  .btn,
+  .nav-link,
+  .viz-carousel-controls button,
+  .viz-carousel-picker &gt; summary,
+  .form-control,
+  .form-select {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  /* Keep small-screen WebKit from zooming when a text field receives focus. */
+  .form-control,
+  .form-select {
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+  .form-control:is(
+    [type=&quot;file&quot;],
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;week&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;color&quot;]
+  ) {
+    height: 44px;
+    min-height: 44px;
+    font-size: max(16px, calc(var(--font-size-base) * 14 / 16));
+    font-size: max(
+      16px,
+      round(nearest, calc(var(--font-size-base) * 14 / 16), 1px)
+    );
+  }
+
+  .form-control[type=&quot;file&quot;]::file-selector-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
+  .form-control-color[type=&quot;color&quot;] {
+    width: 44px;
+    height: 44px;
+  }
+
+  .form-control:is(
+    [type=&quot;date&quot;],
+    [type=&quot;datetime-local&quot;],
+    [type=&quot;month&quot;],
+    [type=&quot;time&quot;],
+    [type=&quot;week&quot;]
+  ) {
+    min-width: 0;
+    max-width: 100%;
+    padding-block: 8px;
+  }
+
+  .form-check {
+    min-height: 44px;
+    padding-inline: 15px;
+  }
+
+  .form-check-input {
+    position: relative;
+  }
+
+  .form-check-input::after {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 44px;
+    height: 44px;
+    content: &quot;&quot;;
+    transform: translate(-50%, -50%);
+  }
+
+  .form-check-label {
+    display: inline-flex;
+    min-width: 44px;
+    min-height: 44px;
+    align-items: center;
+  }
+
+  .form-range {
+    height: 44px;
+    touch-action: pan-y;
+  }
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+/* Model-authored chart rules can otherwise stretch icons after these styles load. */
+svg.lucide {
+  display: block;
+  width: var(--icon-size) !important;
+  height: var(--icon-size) !important;
+  flex: none;
+  margin: 0 !important;
+  stroke-width: 1.6;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;script type=&quot;application/json&quot; id=&quot;codex-visualization-widget-state&quot;&gt;__CODEX_VISUALIZATION_WIDGET_STATE__&lt;/script&gt;
+&lt;script&gt;(() =&gt; {
+  const root = document.documentElement;
+  const mediaQuery = globalThis.matchMedia(&quot;(prefers-color-scheme: dark)&quot;);
+  const apply = Reflect.apply;
+  const isArray = Array.isArray;
+  const hasOwn = Object.hasOwn;
+  const parentWindow = globalThis.parent;
+  const stringify = JSON.stringify;
+  const parse = JSON.parse;
+  const encode = TextEncoder.prototype.encode.bind(new TextEncoder());
+  const initialStateElement = document.getElementById(
+    &quot;codex-visualization-widget-state&quot;,
+  );
+  const initialGlobals = parse(initialStateElement?.textContent ?? &quot;{}&quot;);
+  initialStateElement?.remove();
+  /** @type {Record&lt;string, unknown&gt; | null} */
+  let state = initialGlobals.widgetState ?? null;
+  const statePersistence = initialGlobals.statePersistence ?? &quot;none&quot;;
+  let nextStateRequestId = 0;
+  /** @type {Map&lt;number, { resolve: () =&gt; void; reject: (error: Error) =&gt; void; timeout: ReturnType&lt;typeof globalThis.setTimeout&gt;; serializedState: string }&gt;} */
+  const pendingStateWrites = new Map();
+  const persistenceError = () =&gt;
+    Object.assign(
+      new Error(&quot;The host could not persist the widget state update&quot;),
+      {
+        code: -32000,
+        data: { code: &quot;widget_state_persistence_failed&quot;, retryable: false },
+      },
+    );
+  /**
+   * @param {object} prototype
+   * @param {string} property
+   */
+  const getPrototypeGetter = (prototype, property) =&gt; {
+    // oxlint-disable-next-line typescript/unbound-method -- invoked through captured Reflect.apply
+    const getter = Object.getOwnPropertyDescriptor(prototype, property)?.get;
+    if (getter == null) {
+      throw new Error(`Missing ${property} getter`);
+    }
+    return getter;
+  };
+  const getMessageData = getPrototypeGetter(MessageEvent.prototype, &quot;data&quot;);
+  const getMessagePorts = getPrototypeGetter(MessageEvent.prototype, &quot;ports&quot;);
+  const getMessageSource = getPrototypeGetter(MessageEvent.prototype, &quot;source&quot;);
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const addHostMessageListener = MessagePort.prototype.addEventListener;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const postHostMessage = MessagePort.prototype.postMessage;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const startHostPort = MessagePort.prototype.start;
+  // oxlint-disable-next-line typescript/unbound-method -- captured before the untrusted fragment runs
+  const stopMessagePropagation = Event.prototype.stopImmediatePropagation;
+  /** @type {MessagePort | null} */
+  let hostPort = null;
+  const postToHost = (type, payload) =&gt; {
+    if (hostPort != null) {
+      apply(postHostMessage, hostPort, [{ type, ...payload }]);
+    }
+  };
+  const openExternal = ({ href }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;open-external&quot;, { href });
+    }
+  };
+  const sendFollowUpMessage = ({ context, prompt, title }) =&gt; {
+    if (globalThis.navigator.userActivation?.isActive === true) {
+      postToHost(&quot;follow-up&quot;, { context, prompt, title });
+    }
+    return Promise.resolve();
+  };
+  /**
+   * @param {Record&lt;string, unknown&gt; | ((previous: Record&lt;string, unknown&gt; | null) =&gt; Record&lt;string, unknown&gt;)} next
+   * @returns {Promise&lt;void&gt;}
+   */
+  const setWidgetState = async (next) =&gt; {
+    const nextState = typeof next === &quot;function&quot; ? next(state) : next;
+    if (
+      nextState == null ||
+      typeof nextState !== &quot;object&quot; ||
+      isArray(nextState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const inputState = stringify(
+      nextState,
+      (_key, /** @type {unknown} */ value) =&gt; {
+        if (
+          typeof value === &quot;undefined&quot; ||
+          typeof value === &quot;function&quot; ||
+          typeof value === &quot;symbol&quot; ||
+          (typeof value === &quot;number&quot; &amp;&amp; !Number.isFinite(value))
+        ) {
+          throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+        }
+        return value;
+      },
+    );
+    const parsedState = parse(inputState);
+    if (
+      parsedState == null ||
+      typeof parsedState !== &quot;object&quot; ||
+      isArray(parsedState)
+    ) {
+      throw new TypeError(&quot;Widget state must be a JSON object&quot;);
+    }
+    const storedState = {
+      modelContent: null,
+      privateContent: null,
+      ...parsedState,
+    };
+    const serializedState = stringify(storedState);
+    if (encode(serializedState).length &gt; 16 * 1024) {
+      throw new TypeError(
+        &quot;Widget state must be a JSON object of at most 16 KiB&quot;,
+      );
+    }
+    if (
+      hasOwn(storedState, &quot;imageIds&quot;) &amp;&amp;
+      (!isArray(storedState.imageIds) ||
+        storedState.imageIds.some(
+          (/** @type {unknown} */ id) =&gt; typeof id !== &quot;string&quot;,
+        ))
+    ) {
+      throw new TypeError(&quot;Widget state imageIds must be an array of strings&quot;);
+    }
+    if (storedState.imageIds?.length &gt; 0) {
+      throw Object.assign(
+        new TypeError(&quot;Visualization state does not support image attachments&quot;),
+        { code: -32602, data: { code: &quot;images_unsupported&quot; } },
+      );
+    }
+    state = storedState;
+    globalThis.openai.widgetState = state;
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: { widgetState: state } },
+      }),
+    );
+    if (statePersistence === &quot;none&quot;) {
+      throw persistenceError();
+    }
+    const id = ++nextStateRequestId;
+    return new Promise((resolve, reject) =&gt; {
+      const timeout = globalThis.setTimeout(() =&gt; {
+        pendingStateWrites.delete(id);
+        reject(persistenceError());
+      }, 30_000);
+      pendingStateWrites.set(id, { resolve, reject, timeout, serializedState });
+      postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+    });
+  };
+  const syncTheme = () =&gt; {
+    const theme = mediaQuery.matches ? &quot;dark&quot; : &quot;light&quot;;
+    root.dataset.theme = theme;
+    globalThis.openai = {
+      ...globalThis.openai,
+      openExternal,
+      sendFollowUpMessage,
+      setWidgetState,
+      theme,
+      visualizationStyleVariables: {},
+      visualizationTheme: theme,
+      widgetState: state,
+      statePersistence,
+      stateModelContext: &quot;none&quot;,
+    };
+    globalThis.dispatchEvent(
+      new CustomEvent(&quot;openai:set_globals&quot;, {
+        detail: { globals: globalThis.openai },
+      }),
+    );
+  };
+  const sendHeight = () =&gt; {
+    postToHost(&quot;height&quot;, {
+      height: Math.ceil(
+        Math.max(
+          document.body.scrollHeight,
+          document.body.getBoundingClientRect().height,
+        ),
+      ),
+    });
+  };
+
+  globalThis.addEventListener(
+    &quot;message&quot;,
+    (event) =&gt; {
+      const data = apply(getMessageData, event, []);
+      const ports = apply(getMessagePorts, event, []);
+      const source = apply(getMessageSource, event, []);
+      if (
+        hostPort != null ||
+        source !== parentWindow ||
+        typeof data !== &quot;object&quot; ||
+        data?.type !== &quot;codex-visualization-initialize&quot; ||
+        !isArray(ports) ||
+        ports.length !== 1
+      ) {
+        return;
+      }
+      apply(stopMessagePropagation, event, []);
+      const nextHostPort = ports[0];
+      try {
+        apply(addHostMessageListener, nextHostPort, [
+          &quot;message&quot;,
+          (event) =&gt; {
+            const data = apply(getMessageData, event, []);
+            if (typeof data === &quot;object&quot; &amp;&amp; data?.type === &quot;measure&quot;) {
+              sendHeight();
+            } else if (
+              typeof data === &quot;object&quot; &amp;&amp;
+              data?.type === &quot;widget-state-result&quot;
+            ) {
+              /** @type {unknown} */
+              const id = data.id;
+              if (typeof id !== &quot;number&quot;) {
+                return;
+              }
+              const pending = pendingStateWrites.get(id);
+              if (pending != null) {
+                pendingStateWrites.delete(id);
+                globalThis.clearTimeout(pending.timeout);
+                if (data.ok === true) {
+                  pending.resolve();
+                } else {
+                  pending.reject(persistenceError());
+                }
+              }
+            }
+          },
+        ]);
+        apply(startHostPort, nextHostPort, []);
+      } catch {
+        return;
+      }
+      hostPort = nextHostPort;
+      for (const [id, { serializedState }] of pendingStateWrites) {
+        postToHost(&quot;widget-state-write&quot;, { id, state: serializedState });
+      }
+      sendHeight();
+    },
+    { capture: true },
+  );
+  document.currentScript?.remove();
+  mediaQuery.addEventListener(&quot;change&quot;, syncTheme);
+  globalThis.addEventListener(&quot;click&quot;, (event) =&gt; {
+    if (event.defaultPrevented) {
+      return;
+    }
+    let element = null;
+    if (event.target instanceof globalThis.Element) {
+      element = event.target;
+    } else if (event.target instanceof globalThis.Node) {
+      element = event.target.parentElement;
+    }
+    const link = element?.closest(&quot;a[href]&quot;);
+    const href = link?.getAttribute(&quot;href&quot;);
+    if (href == null) {
+      return;
+    }
+    if (href.startsWith(&quot;#&quot;)) {
+      let id;
+      try {
+        id = decodeURIComponent(href.slice(1));
+      } catch {
+        return;
+      }
+      const target = id.length === 0 ? root : document.getElementById(id);
+      if (
+        target == null ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      event.preventDefault();
+      postToHost(&quot;scroll-to&quot;, {
+        top: target.getBoundingClientRect().top + globalThis.scrollY,
+      });
+      return;
+    }
+    event.preventDefault();
+    openExternal({ href });
+  });
+  new ResizeObserver(sendHeight).observe(document.body);
+  syncTheme();
+})();
+&lt;/script&gt;
+&lt;div id=&quot;nl-mockup&quot;&gt;
+  &lt;div class=&quot;nl-review&quot;&gt;
+    &lt;span&gt;NGÔI LỜI &lt;span class=&quot;nl-review-dot&quot;&gt;/&lt;/span&gt; MOBILE PROTOTYPE&lt;/span&gt;
+    &lt;label&gt;Màn hình &lt;select id=&quot;nl-preview&quot; aria-label=&quot;Màn hình xem trước&quot;&gt;
+      &lt;option value=&quot;reader&quot;&gt;Đọc Kinh Thánh&lt;/option&gt;&lt;option value=&quot;picker&quot;&gt;Chọn đoạn&lt;/option&gt;
+      &lt;option value=&quot;search&quot;&gt;Tìm kiếm&lt;/option&gt;&lt;option value=&quot;saved&quot;&gt;Đã lưu&lt;/option&gt;
+      &lt;option value=&quot;appearance&quot;&gt;Hiển thị&lt;/option&gt;&lt;option value=&quot;dark&quot;&gt;Đọc tối&lt;/option&gt;
+      &lt;option value=&quot;empty&quot;&gt;Không có kết quả&lt;/option&gt;&lt;option value=&quot;settings&quot;&gt;Cài đặt&lt;/option&gt;
+    &lt;/select&gt;&lt;/label&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;nl-stage viz-dotted-background&quot;&gt;
+    &lt;div class=&quot;nl-device&quot; id=&quot;nl-device&quot; data-theme=&quot;system&quot; aria-label=&quot;Ngôi lời: Bible Kinh Thánh, bản mẫu điện thoại&quot;&gt;
+      &lt;div class=&quot;nl-status&quot;&gt;&lt;span&gt;9:41&lt;/span&gt;&lt;span class=&quot;nl-status-icons&quot;&gt;&lt;i data-lucide=&quot;signal&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;i data-lucide=&quot;wifi&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;i data-lucide=&quot;battery-full&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;
+      &lt;header class=&quot;nl-header&quot;&gt;&lt;div&gt;&lt;span class=&quot;nl-wordmark&quot;&gt;Ngôi lời&lt;span class=&quot;nl-wordmark-period&quot;&gt;.&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;nl-edition&quot;&gt;KINH THÁNH TIẾNG VIỆT&lt;/span&gt;&lt;/div&gt;&lt;span class=&quot;nl-offline&quot;&gt;&lt;i data-lucide=&quot;circle-check&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt; Ngoại tuyến&lt;/span&gt;&lt;/header&gt;
+      &lt;div id=&quot;nl-body&quot; class=&quot;nl-body&quot;&gt;&lt;/div&gt;
+      &lt;div id=&quot;nl-chapter-nav&quot; class=&quot;nl-chapter-nav&quot;&gt;&lt;/div&gt;
+      &lt;nav class=&quot;nl-bottom-nav&quot; aria-label=&quot;Điều hướng chính&quot;&gt;
+        &lt;button type=&quot;button&quot; data-tab=&quot;reader&quot;&gt;&lt;i data-lucide=&quot;book-open&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Đọc&lt;/span&gt;&lt;/button&gt;
+        &lt;button type=&quot;button&quot; data-tab=&quot;search&quot;&gt;&lt;i data-lucide=&quot;search&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Tìm kiếm&lt;/span&gt;&lt;/button&gt;
+        &lt;button type=&quot;button&quot; data-tab=&quot;saved&quot;&gt;&lt;i data-lucide=&quot;bookmark&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Đã lưu&lt;/span&gt;&lt;/button&gt;
+        &lt;button type=&quot;button&quot; data-tab=&quot;settings&quot;&gt;&lt;i data-lucide=&quot;sliders-horizontal&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span&gt;Cài đặt&lt;/span&gt;&lt;/button&gt;
+      &lt;/nav&gt;
+      &lt;div class=&quot;nl-home-indicator&quot; aria-hidden=&quot;true&quot;&gt;&lt;/div&gt;
+      &lt;div id=&quot;nl-overlay&quot; class=&quot;nl-overlay&quot; hidden&gt;&lt;/div&gt;
+      &lt;div id=&quot;nl-toast&quot; class=&quot;nl-toast&quot; role=&quot;status&quot; aria-live=&quot;polite&quot; hidden&gt;&lt;/div&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class=&quot;nl-review-foot&quot;&gt;&lt;span&gt;Đọc · Tìm · Lưu · Cá nhân hóa&lt;/span&gt;&lt;span&gt;Dữ liệu minh họa · 4 chương&lt;/span&gt;&lt;/div&gt;
+&lt;/div&gt;
+&lt;style&gt;
+#nl-mockup{color-scheme:light dark;font-family:&quot;Segoe UI&quot;,Arial,sans-serif;color:light-dark(#233a32,#e8ede7);width:100%;max-width:736px;margin:0 auto}
+#nl-mockup *{box-sizing:border-box}#nl-mockup button,#nl-mockup input,#nl-mockup select{font:inherit}#nl-mockup button{cursor:var(--cursor-interaction,pointer)}
+#nl-mockup .nl-review{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0 20px;font-size:11px;font-weight:600;letter-spacing:1.4px}#nl-mockup .nl-review-dot{padding:0 8px;opacity:.35}#nl-mockup .nl-review label{display:flex;gap:10px;align-items:center;font-size:12px;letter-spacing:0;font-weight:400}#nl-mockup .nl-review select{max-width:210px;padding:8px 28px 8px 10px;border:1px solid light-dark(#c8cec4,#52645a);background:light-dark(#fffef9,#1c3027);color:inherit;border-radius:8px;font-size:13px}
+#nl-mockup .nl-stage{display:flex;justify-content:center;align-items:flex-start;padding:24px 16px;background-color:light-dark(#edf0e9,#15221c);border-radius:12px}
+#nl-mockup .nl-device{--nl-paper:light-dark(#f7f4ed,#14241e);--nl-surface:light-dark(#fffef9,#1c3027);--nl-ink:light-dark(#233a32,#e8ede7);--nl-muted:light-dark(#5c6b62,#afbeb3);--nl-green:light-dark(#1f4b3e,#b6d0bc);--nl-on-green:light-dark(#fffef9,#173126);--nl-soft:light-dark(#e2ebdf,#304c3c);--nl-line:light-dark(#dcddd3,#385045);--nl-error:light-dark(#9e342b,#ffb4a9);--nl-font:20px;--nl-leading:1.78;position:relative;width:390px;max-width:100%;height:844px;border:1px solid var(--nl-line);border-radius:30px;background:var(--nl-paper);color:var(--nl-ink);overflow:hidden;box-shadow:0 18px 50px light-dark(#1d382519,#00000030)}
+#nl-mockup .nl-device[data-theme=light]{color-scheme:light}#nl-mockup .nl-device[data-theme=dark]{color-scheme:dark}
+#nl-mockup .nl-device button{color:inherit;background:none;border:0;padding:0}#nl-mockup .nl-device button:focus-visible,#nl-mockup .nl-device input:focus-visible,#nl-mockup .nl-device select:focus-visible{outline:2px solid var(--nl-green);outline-offset:2px}
+#nl-mockup .nl-device svg{width:20px;height:20px;stroke-width:1.6;flex-shrink:0;vertical-align:middle}#nl-mockup [hidden]{display:none!important}
+#nl-mockup .nl-status{height:34px;display:flex;justify-content:space-between;align-items:center;padding:9px 25px 0;font-size:13px;font-weight:600}#nl-mockup .nl-status-icons{display:flex;align-items:center;gap:5px}#nl-mockup .nl-status-icons svg{width:15px;height:15px}
+#nl-mockup .nl-header{height:82px;padding:15px 24px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px}#nl-mockup .nl-wordmark{font:29px/1.05 &quot;Times New Roman&quot;,serif;letter-spacing:-1.2px;display:block;color:var(--nl-green)}#nl-mockup .nl-wordmark-period{color:var(--nl-muted)}#nl-mockup .nl-edition{display:block;font-size:9px;letter-spacing:1.7px;margin-top:8px;color:var(--nl-muted)}#nl-mockup .nl-offline{font-size:11px;white-space:nowrap;display:flex;align-items:center;gap:5px;color:var(--nl-green);padding-top:10px}#nl-mockup .nl-offline svg{width:13px;height:13px}
+#nl-mockup .nl-body{position:absolute;inset:116px 0 91px;overflow:hidden;display:flex;flex-direction:column}#nl-mockup .nl-body.nl-reading-body{bottom:151px}
+#nl-mockup .nl-reader-tools{padding:9px 19px 12px 24px;border-bottom:1px solid var(--nl-line);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-shrink:0}#nl-mockup .nl-location{font-size:15px;min-height:44px;display:flex;align-items:center;gap:9px;font-weight:600;text-align:left}#nl-mockup .nl-location svg{width:16px;height:16px;color:var(--nl-muted)}#nl-mockup .nl-aa{font-family:&quot;Times New Roman&quot;,serif;font-size:22px;min-width:44px;min-height:44px;border-radius:12px!important;background:var(--nl-surface)!important}
+#nl-mockup .nl-scroll{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--nl-line) transparent;flex:1;min-height:0}#nl-mockup .nl-reader{padding:26px 24px 40px}#nl-mockup .nl-overline{font-size:10px;letter-spacing:2px;font-weight:600;color:var(--nl-muted);text-transform:uppercase;margin:0 0 12px}#nl-mockup .nl-chapter-title{font:38px/1.15 &quot;Times New Roman&quot;,serif;letter-spacing:-1.2px;margin:0 0 10px;color:var(--nl-ink);font-weight:400}#nl-mockup .nl-section-title{font-size:13px;font-weight:500;line-height:1.6;color:var(--nl-muted);margin:0 0 22px}#nl-mockup .nl-section-break{font-size:14px;font-weight:600;line-height:1.5;color:var(--nl-green);margin:25px 0 12px}
+#nl-mockup .nl-verse{display:block;position:relative;width:100%;font:var(--nl-font)/var(--nl-leading) &quot;Times New Roman&quot;,serif!important;letter-spacing:.03px;text-align:left;margin:0 0 17px;padding:0 0 0 0!important;border-radius:6px!important;transition:background .12s ease}#nl-mockup .nl-verse:focus-visible{outline-offset:4px!important}#nl-mockup .nl-verse.nl-highlighted{background:var(--nl-soft)!important;box-shadow:0 0 0 8px var(--nl-soft)}#nl-mockup .nl-verse-number{font:11px/1 &quot;Segoe UI&quot;,Arial,sans-serif;color:var(--nl-muted);vertical-align:super;margin-right:7px;letter-spacing:0}#nl-mockup .nl-verse-saved{position:absolute;left:-16px;top:9px;width:3px;height:18px;border-radius:2px;background:var(--nl-green)}
+#nl-mockup .nl-chapter-nav{position:absolute;left:0;right:0;bottom:91px;height:60px;border-top:1px solid var(--nl-line);display:flex;align-items:center;justify-content:space-between;padding:7px 14px;background:var(--nl-paper)}#nl-mockup .nl-chapter-nav button{display:flex;gap:6px;align-items:center;font-size:12px;min-height:44px;padding:0 8px}#nl-mockup .nl-chapter-nav button:disabled{opacity:.32;cursor:default}#nl-mockup .nl-chapter-nav .nl-chapter-small{color:var(--nl-muted);font-size:11px}
+#nl-mockup .nl-bottom-nav{position:absolute;left:0;right:0;bottom:21px;height:70px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--nl-line);background:var(--nl-surface);padding:8px 9px 4px}#nl-mockup .nl-bottom-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:10px;color:var(--nl-muted);border-radius:14px}#nl-mockup .nl-bottom-nav button svg{width:21px;height:21px}#nl-mockup .nl-bottom-nav button[aria-current=page]{color:var(--nl-green);font-weight:600;background:var(--nl-soft)}#nl-mockup .nl-home-indicator{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:92px;height:4px;border-radius:4px;background:var(--nl-ink);opacity:.8}
+#nl-mockup .nl-page-head{padding:20px 24px 18px;flex-shrink:0}#nl-mockup .nl-page-title{font:34px/1.2 &quot;Times New Roman&quot;,serif;letter-spacing:-1px;font-weight:400;margin:0 0 8px}#nl-mockup .nl-page-sub{font-size:13px;color:var(--nl-muted);line-height:1.6;margin:0}#nl-mockup .nl-search-box{margin-top:23px;display:flex;align-items:center;gap:8px;min-height:52px;border:1px solid var(--nl-line);background:var(--nl-surface);border-radius:13px;padding:0 12px}#nl-mockup .nl-search-box&gt;svg{color:var(--nl-muted);width:19px}#nl-mockup .nl-search-box input{width:100%;min-width:0;min-height:48px;border:0;outline:none;background:none;color:var(--nl-ink);font-size:14px}#nl-mockup .nl-search-box input::placeholder{color:var(--nl-muted);opacity:.85}#nl-mockup .nl-icon-button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;flex-shrink:0;border-radius:12px!important}#nl-mockup .nl-search-option{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-size:12px;color:var(--nl-muted);gap:10px}#nl-mockup .nl-check{display:flex;align-items:center;gap:7px;min-height:44px}#nl-mockup .nl-check input{accent-color:var(--nl-green);width:16px;height:16px}#nl-mockup .nl-result-summary{font-size:11px;color:var(--nl-muted);padding:13px 24px;background:var(--nl-paper);border-top:1px solid var(--nl-line);border-bottom:1px solid var(--nl-line)}
+#nl-mockup .nl-results{padding:0 24px 24px}#nl-mockup .nl-result{width:100%;display:block;text-align:left;padding:20px 0!important;border-bottom:1px solid var(--nl-line)!important}#nl-mockup .nl-result-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}#nl-mockup .nl-ref{font-size:13px;color:var(--nl-green);font-weight:600}#nl-mockup .nl-result-text{font:17px/1.75 &quot;Times New Roman&quot;,serif;margin:0;color:var(--nl-ink)}#nl-mockup mark{background:var(--nl-soft);color:var(--nl-green);border-radius:2px;padding:1px 2px}
+#nl-mockup .nl-empty{min-height:360px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:35px 28px;gap:14px}#nl-mockup .nl-empty-icon{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;background:var(--nl-soft);color:var(--nl-green);margin-bottom:8px}#nl-mockup .nl-empty-icon svg{width:28px;height:28px}#nl-mockup .nl-empty h3{font:25px/1.35 &quot;Times New Roman&quot;,serif;margin:0;font-weight:400}#nl-mockup .nl-empty p{font-size:14px;line-height:1.7;color:var(--nl-muted);margin:0;max-width:270px}#nl-mockup .nl-primary{min-height:48px;background:var(--nl-green)!important;color:var(--nl-on-green)!important;border-radius:12px!important;padding:0 20px!important;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}#nl-mockup .nl-secondary{min-height:44px;border:1px solid var(--nl-line)!important;border-radius:12px!important;padding:0 16px!important;font-size:14px}
+#nl-mockup .nl-saved-item{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--nl-line);padding:5px 0}#nl-mockup .nl-saved-item .nl-result{border-bottom:0!important;min-width:0;flex:1}#nl-mockup .nl-saved-item .nl-result-text{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}#nl-mockup .nl-saved-date{font-size:10px;color:var(--nl-muted);margin-top:10px;display:block}
+#nl-mockup .nl-settings-content{padding:0 24px 30px}#nl-mockup .nl-settings-label{margin:26px 0 10px;font-size:10px;letter-spacing:1.5px;color:var(--nl-muted);font-weight:600}#nl-mockup .nl-setting-row{width:100%;display:flex;align-items:center;gap:12px;text-align:left;min-height:70px;border-bottom:1px solid var(--nl-line)!important;padding:11px 0!important}#nl-mockup .nl-setting-row&gt;svg{color:var(--nl-green);width:20px;height:20px}#nl-mockup .nl-setting-text{flex:1;min-width:0}#nl-mockup .nl-setting-title{display:block;font-size:14px;line-height:1.6}#nl-mockup .nl-setting-detail{display:block;font-size:11px;line-height:1.5;color:var(--nl-muted);margin-top:2px}#nl-mockup .nl-setting-row .nl-chevron{width:16px;color:var(--nl-muted)}#nl-mockup .nl-version{font-size:11px;text-align:center;margin-top:32px;color:var(--nl-muted);line-height:1.8}
+#nl-mockup .nl-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;background:#09201670;z-index:10;isolation:isolate}#nl-mockup .nl-sheet{width:100%;max-height:84%;background:var(--nl-paper);border-radius:26px 26px 0 0;display:flex;flex-direction:column;overflow:hidden;padding:0 24px 24px;box-shadow:0 -8px 40px #00000010}#nl-mockup .nl-sheet-handle{width:34px;height:4px;border-radius:4px;background:var(--nl-line);margin:11px auto 6px;flex-shrink:0}#nl-mockup .nl-sheet-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:12px;flex-shrink:0}#nl-mockup .nl-sheet-heading h2{font:27px/1.25 &quot;Times New Roman&quot;,serif;margin:0;font-weight:400}#nl-mockup .nl-sheet-heading .nl-sheet-back{display:flex;align-items:center;gap:7px;min-height:44px;font-size:12px;color:var(--nl-muted)}#nl-mockup .nl-sheet-sub{font-size:12px;color:var(--nl-muted);margin:0 0 18px;line-height:1.6}#nl-mockup .nl-picker-steps{display:flex;gap:18px;padding:5px 0 18px;font-size:12px;color:var(--nl-muted)}#nl-mockup .nl-picker-step.active{color:var(--nl-green);font-weight:600}#nl-mockup .nl-picker-step em{font-style:normal;font-size:10px;border:1px solid var(--nl-line);border-radius:50%;width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;margin-right:5px}#nl-mockup .nl-picker-step.active em{background:var(--nl-green);color:var(--nl-on-green);border-color:var(--nl-green)}#nl-mockup .nl-sheet .nl-search-box{margin-top:0;margin-bottom:14px;flex-shrink:0}#nl-mockup .nl-book-row{display:flex;align-items:center;justify-content:space-between;min-height:53px;width:100%;font-size:14px;border-bottom:1px solid var(--nl-line)!important;text-align:left}#nl-mockup .nl-book-row small{color:var(--nl-muted);font-size:11px;margin-left:10px}#nl-mockup .nl-book-row svg{width:15px;color:var(--nl-muted)}#nl-mockup .nl-book-row.selected{color:var(--nl-green);font-weight:600}#nl-mockup .nl-number-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:0 0 16px}#nl-mockup .nl-number-button{min-width:0;min-height:48px;border:1px solid var(--nl-line)!important;border-radius:10px!important;background:var(--nl-surface)!important;font-size:16px}#nl-mockup .nl-number-button.selected{background:var(--nl-green)!important;color:var(--nl-on-green)!important;border-color:var(--nl-green)!important}
+#nl-mockup .nl-font-preview{padding:20px;border-radius:14px;background:var(--nl-surface);border:1px solid var(--nl-line);margin:0 0 22px}#nl-mockup .nl-font-preview p{font:var(--nl-font)/1.7 &quot;Times New Roman&quot;,serif;margin:0 0 12px}#nl-mockup .nl-font-preview span{font-size:10px;color:var(--nl-muted)}#nl-mockup .nl-control-label{display:flex;align-items:center;justify-content:space-between;font-size:13px;margin:18px 0 12px}#nl-mockup .nl-font-control{display:flex;gap:10px;align-items:center}#nl-mockup .nl-font-control input{accent-color:var(--nl-green);min-width:0;flex:1;min-height:44px}#nl-mockup .nl-theme-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 25px}#nl-mockup .nl-theme-option{border:1px solid var(--nl-line)!important;border-radius:12px!important;min-height:80px;display:flex;flex-direction:column;gap:9px;align-items:center;justify-content:center;font-size:12px;background:var(--nl-surface)!important}#nl-mockup .nl-theme-option[aria-pressed=true]{border:2px solid var(--nl-green)!important;background:var(--nl-soft)!important;color:var(--nl-green)}#nl-mockup .nl-sheet .nl-primary{width:100%;flex-shrink:0}#nl-mockup .nl-selected-verse{font:19px/1.75 &quot;Times New Roman&quot;,serif;margin:6px 0 20px}#nl-mockup .nl-action-meta{font-size:11px;color:var(--nl-muted);margin:0 0 20px}#nl-mockup .nl-toast{position:absolute;bottom:105px;left:20px;right:20px;border:1px solid var(--nl-line);border-radius:13px;background:var(--nl-green);color:var(--nl-on-green);padding:14px 17px;font-size:13px;line-height:1.5;z-index:20;box-shadow:0 6px 25px #00000020}
+#nl-mockup .nl-information{font-size:14px;line-height:1.75}#nl-mockup .nl-information p{margin:0 0 16px}#nl-mockup .nl-information dl{margin:20px 0}#nl-mockup .nl-information dt{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--nl-muted);margin-top:17px}#nl-mockup .nl-information dd{margin:5px 0 0;font-size:14px}#nl-mockup .nl-danger{color:var(--nl-error)!important}#nl-mockup .nl-confirm-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}#nl-mockup .nl-error-state{padding:12px 0 18px;font-size:13px;color:var(--nl-error);line-height:1.6}#nl-mockup .nl-suggested{padding:12px 24px;display:flex;gap:8px;flex-wrap:wrap}#nl-mockup .nl-suggested button{border:1px solid var(--nl-line);background:var(--nl-surface);border-radius:20px;padding:9px 12px;min-height:44px;font-size:12px;color:var(--nl-green)}
+#nl-mockup .nl-review-foot{font-size:10px;line-height:1.5;color:light-dark(#5c6b62,#aabbaf);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px 3px 0}
+@media(max-width:430px){#nl-mockup .nl-stage{padding:12px 0;background:none;border-radius:0}#nl-mockup .nl-device{border-radius:22px}#nl-mockup .nl-review{font-size:10px;letter-spacing:.8px;padding-bottom:4px}#nl-mockup .nl-review label{width:100%;justify-content:space-between}#nl-mockup .nl-review select{flex:1;max-width:220px}#nl-mockup .nl-header{padding-left:20px;padding-right:20px}#nl-mockup .nl-reader{padding-left:20px;padding-right:20px}#nl-mockup .nl-sheet{padding-left:20px;padding-right:20px}#nl-mockup .nl-wordmark{font-size:27px}#nl-mockup .nl-offline{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#nl-mockup *{scroll-behavior:auto!important;transition:none!important}}
+&lt;/style&gt;
+&lt;script&gt;
+window.NGOI_LOI_DATA = {&quot;books&quot;:[{&quot;id&quot;:&quot;source-book-001&quot;,&quot;name&quot;:&quot;Sáng Thế Ký&quot;,&quot;chapters&quot;:50},{&quot;id&quot;:&quot;source-book-002&quot;,&quot;name&quot;:&quot;Xuất Ai Cập Ký&quot;,&quot;chapters&quot;:40},{&quot;id&quot;:&quot;source-book-003&quot;,&quot;name&quot;:&quot;Lê-Vi Ký&quot;,&quot;chapters&quot;:27},{&quot;id&quot;:&quot;source-book-004&quot;,&quot;name&quot;:&quot;Dân Số Ký&quot;,&quot;chapters&quot;:36},{&quot;id&quot;:&quot;source-book-005&quot;,&quot;name&quot;:&quot;Phục Truyền Luật Lệ Ký&quot;,&quot;chapters&quot;:34},{&quot;id&quot;:&quot;source-book-006&quot;,&quot;name&quot;:&quot;Giô-Suê&quot;,&quot;chapters&quot;:24},{&quot;id&quot;:&quot;source-book-007&quot;,&quot;name&quot;:&quot;Các Quan Xét&quot;,&quot;chapters&quot;:21},{&quot;id&quot;:&quot;source-book-008&quot;,&quot;name&quot;:&quot;Ru-Tơ&quot;,&quot;chapters&quot;:4},{&quot;id&quot;:&quot;source-book-009&quot;,&quot;name&quot;:&quot;I Sa-Mu-Ên&quot;,&quot;chapters&quot;:31},{&quot;id&quot;:&quot;source-book-010&quot;,&quot;name&quot;:&quot;II Sa-Mu-Ên&quot;,&quot;chapters&quot;:24},{&quot;id&quot;:&quot;source-book-011&quot;,&quot;name&quot;:&quot;I Các Vua&quot;,&quot;chapters&quot;:22},{&quot;id&quot;:&quot;source-book-012&quot;,&quot;name&quot;:&quot;II Các Vua&quot;,&quot;chapters&quot;:25},{&quot;id&quot;:&quot;source-book-013&quot;,&quot;name&quot;:&quot;I Sử Ký&quot;,&quot;chapters&quot;:29},{&quot;id&quot;:&quot;source-book-014&quot;,&quot;name&quot;:&quot;II Sử Ký&quot;,&quot;chapters&quot;:36},{&quot;id&quot;:&quot;source-book-015&quot;,&quot;name&quot;:&quot;E-Xơ-Ra&quot;,&quot;chapters&quot;:10},{&quot;id&quot;:&quot;source-book-016&quot;,&quot;name&quot;:&quot;Nê-Hê-Mi&quot;,&quot;chapters&quot;:13},{&quot;id&quot;:&quot;source-book-017&quot;,&quot;name&quot;:&quot;Ê-Xơ-Tê&quot;,&quot;chapters&quot;:10},{&quot;id&quot;:&quot;source-book-018&quot;,&quot;name&quot;:&quot;Gióp&quot;,&quot;chapters&quot;:42},{&quot;id&quot;:&quot;source-book-019&quot;,&quot;name&quot;:&quot;Thi Thiên&quot;,&quot;chapters&quot;:150},{&quot;id&quot;:&quot;source-book-020&quot;,&quot;name&quot;:&quot;Châm Ngôn&quot;,&quot;chapters&quot;:31},{&quot;id&quot;:&quot;source-book-021&quot;,&quot;name&quot;:&quot;Truyền Đạo&quot;,&quot;chapters&quot;:12},{&quot;id&quot;:&quot;source-book-022&quot;,&quot;name&quot;:&quot;Nhã Ca&quot;,&quot;chapters&quot;:8},{&quot;id&quot;:&quot;source-book-023&quot;,&quot;name&quot;:&quot;Ê-Sai&quot;,&quot;chapters&quot;:66},{&quot;id&quot;:&quot;source-book-024&quot;,&quot;name&quot;:&quot;Giê-Rê-Mi&quot;,&quot;chapters&quot;:52},{&quot;id&quot;:&quot;source-book-025&quot;,&quot;name&quot;:&quot;Ca Thương&quot;,&quot;chapters&quot;:5},{&quot;id&quot;:&quot;source-book-026&quot;,&quot;name&quot;:&quot;Ê-Xê-Chi-Ên&quot;,&quot;chapters&quot;:48},{&quot;id&quot;:&quot;source-book-027&quot;,&quot;name&quot;:&quot;Đa-Ni-Ên&quot;,&quot;chapters&quot;:12},{&quot;id&quot;:&quot;source-book-028&quot;,&quot;name&quot;:&quot;Ô-Sê&quot;,&quot;chapters&quot;:14},{&quot;id&quot;:&quot;source-book-029&quot;,&quot;name&quot;:&quot;Giô-Ên&quot;,&quot;chapters&quot;:3},{&quot;id&quot;:&quot;source-book-030&quot;,&quot;name&quot;:&quot;A-Mốt&quot;,&quot;chapters&quot;:9},{&quot;id&quot;:&quot;source-book-031&quot;,&quot;name&quot;:&quot;Áp-Đia&quot;,&quot;chapters&quot;:1},{&quot;id&quot;:&quot;source-book-032&quot;,&quot;name&quot;:&quot;Giô-Na&quot;,&quot;chapters&quot;:4},{&quot;id&quot;:&quot;source-book-033&quot;,&quot;name&quot;:&quot;Mi-Chê&quot;,&quot;chapters&quot;:7},{&quot;id&quot;:&quot;source-book-034&quot;,&quot;name&quot;:&quot;Na-Hum&quot;,&quot;chapters&quot;:3},{&quot;id&quot;:&quot;source-book-035&quot;,&quot;name&quot;:&quot;Ha-Ba-Cúc&quot;,&quot;chapters&quot;:3},{&quot;id&quot;:&quot;source-book-036&quot;,&quot;name&quot;:&quot;Sô-Phô-Ni&quot;,&quot;chapters&quot;:3},{&quot;id&quot;:&quot;source-book-037&quot;,&quot;name&quot;:&quot;A-Ghê&quot;,&quot;chapters&quot;:2},{&quot;id&quot;:&quot;source-book-038&quot;,&quot;name&quot;:&quot;Xa-Cha-Ri&quot;,&quot;chapters&quot;:14},{&quot;id&quot;:&quot;source-book-039&quot;,&quot;name&quot;:&quot;Ma-La-Chi&quot;,&quot;chapters&quot;:4},{&quot;id&quot;:&quot;source-book-040&quot;,&quot;name&quot;:&quot;Ma-Thi-Ơ&quot;,&quot;chapters&quot;:28},{&quot;id&quot;:&quot;source-book-041&quot;,&quot;name&quot;:&quot;Mác&quot;,&quot;chapters&quot;:16},{&quot;id&quot;:&quot;source-book-042&quot;,&quot;name&quot;:&quot;Lu-Ca&quot;,&quot;chapters&quot;:24},{&quot;id&quot;:&quot;source-book-043&quot;,&quot;name&quot;:&quot;Giăng&quot;,&quot;chapters&quot;:21},{&quot;id&quot;:&quot;source-book-044&quot;,&quot;name&quot;:&quot;Công Vụ Các Sứ Đồ&quot;,&quot;chapters&quot;:28},{&quot;id&quot;:&quot;source-book-045&quot;,&quot;name&quot;:&quot;Rô-Ma&quot;,&quot;chapters&quot;:16},{&quot;id&quot;:&quot;source-book-046&quot;,&quot;name&quot;:&quot;I Cô-Rinh-Tô&quot;,&quot;chapters&quot;:16},{&quot;id&quot;:&quot;source-book-047&quot;,&quot;name&quot;:&quot;II Cô-Rinh-Tô&quot;,&quot;chapters&quot;:13},{&quot;id&quot;:&quot;source-book-048&quot;,&quot;name&quot;:&quot;Ga-La-Ti&quot;,&quot;chapters&quot;:6},{&quot;id&quot;:&quot;source-book-049&quot;,&quot;name&quot;:&quot;Ê-Phê-Sô&quot;,&quot;chapters&quot;:6},{&quot;id&quot;:&quot;source-book-050&quot;,&quot;name&quot;:&quot;Phi-Líp&quot;,&quot;chapters&quot;:4},{&quot;id&quot;:&quot;source-book-051&quot;,&quot;name&quot;:&quot;Cô-Lô-Se&quot;,&quot;chapters&quot;:4},{&quot;id&quot;:&quot;source-book-052&quot;,&quot;name&quot;:&quot;I Tê-Sa-Lô-Ni-Ca&quot;,&quot;chapters&quot;:5},{&quot;id&quot;:&quot;source-book-053&quot;,&quot;name&quot;:&quot;II Tê-Sa-Lô-Ni-Ca&quot;,&quot;chapters&quot;:3},{&quot;id&quot;:&quot;source-book-054&quot;,&quot;name&quot;:&quot;I Ti-Mô-Thê&quot;,&quot;chapters&quot;:6},{&quot;id&quot;:&quot;source-book-055&quot;,&quot;name&quot;:&quot;II Ti-Mô-Thê&quot;,&quot;chapters&quot;:4},{&quot;id&quot;:&quot;source-book-056&quot;,&quot;name&quot;:&quot;Tít&quot;,&quot;chapters&quot;:3},{&quot;id&quot;:&quot;source-book-057&quot;,&quot;name&quot;:&quot;Phi-Lê-Môn&quot;,&quot;chapters&quot;:1},{&quot;id&quot;:&quot;source-book-058&quot;,&quot;name&quot;:&quot;Hê-Bơ-Rơ&quot;,&quot;chapters&quot;:13},{&quot;id&quot;:&quot;source-book-059&quot;,&quot;name&quot;:&quot;Gia-Cơ&quot;,&quot;chapters&quot;:5},{&quot;id&quot;:&quot;source-book-060&quot;,&quot;name&quot;:&quot;I Phi-E-Rơ&quot;,&quot;chapters&quot;:5},{&quot;id&quot;:&quot;source-book-061&quot;,&quot;name&quot;:&quot;II Phi-E-Rơ&quot;,&quot;chapters&quot;:3},{&quot;id&quot;:&quot;source-book-062&quot;,&quot;name&quot;:&quot;I Giăng&quot;,&quot;chapters&quot;:5},{&quot;id&quot;:&quot;source-book-063&quot;,&quot;name&quot;:&quot;II Giăng&quot;,&quot;chapters&quot;:1},{&quot;id&quot;:&quot;source-book-064&quot;,&quot;name&quot;:&quot;III Giăng&quot;,&quot;chapters&quot;:1},{&quot;id&quot;:&quot;source-book-065&quot;,&quot;name&quot;:&quot;Giu-Đe&quot;,&quot;chapters&quot;:1},{&quot;id&quot;:&quot;source-book-066&quot;,&quot;name&quot;:&quot;Khải Huyền&quot;,&quot;chapters&quot;:22}],&quot;chapters&quot;:[{&quot;bookId&quot;:&quot;source-book-001&quot;,&quot;bookName&quot;:&quot;Sáng Thế Ký&quot;,&quot;chapter&quot;:1,&quot;title&quot;:&quot;Sự sáng tạo vũ trụ&quot;,&quot;verses&quot;:[{&quot;number&quot;:1,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Ban đầu, Đức Chúa Trời sáng tạo trời và đất.&quot;},{&quot;number&quot;:2,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đất hỗn độn và trống trải, bóng tối bao trùm mặt vực, và Thần của Đức Chúa Trời vận hành trên mặt nước.&quot;},{&quot;number&quot;:3,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời phán: “Phải có ánh sáng,” thì có ánh sáng.&quot;},{&quot;number&quot;:4,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời thấy ánh sáng là tốt đẹp. Đức Chúa Trời phân rẽ ánh sáng khỏi bóng tối.&quot;},{&quot;number&quot;:5,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời gọi ánh sáng là “ngày,” và bóng tối là “đêm.” Vậy, có buổi tối và buổi sáng. Đó là ngày thứ nhất.&quot;},{&quot;number&quot;:6,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời lại phán: “Phải có một cái vòm giữa khối nước để phân cách nước với nước.”&quot;},{&quot;number&quot;:7,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời làm nên vòm trời và phân cách nước ở dưới vòm với nước ở trên vòm, thì có như vậy.&quot;},{&quot;number&quot;:8,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời gọi cái vòm là “trời.” Vậy, có buổi tối và buổi sáng. Đó là ngày thứ hai.&quot;},{&quot;number&quot;:9,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời phán: “Nước dưới trời phải tụ lại một nơi và phải có chỗ khô cạn xuất hiện,” thì có như vậy.&quot;},{&quot;number&quot;:10,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời gọi chỗ khô cạn là “đất,” còn khối nước tụ lại là “biển.” Đức Chúa Trời thấy điều đó là tốt đẹp.&quot;},{&quot;number&quot;:11,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời phán: “Đất phải sinh thảo mộc: cỏ kết hạt giống, cây trên đất tùy theo loại mà ra trái và kết hạt,” thì có như vậy.&quot;},{&quot;number&quot;:12,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đất sinh cây cỏ: cỏ kết hạt tùy theo loại, cây ra trái và trong trái có hạt, tùy theo loại. Đức Chúa Trời thấy điều đó là tốt đẹp.&quot;},{&quot;number&quot;:13,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Vậy, có buổi tối và buổi sáng. Đó là ngày thứ ba.&quot;},{&quot;number&quot;:14,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời phán: “Phải có các vì sáng trên vòm trời để phân biệt ngày với đêm, để làm dấu hiệu xác định các mùa,ngày và năm;&quot;},{&quot;number&quot;:15,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;và để làm các vì sáng trên vòm trời soi sáng quả đất,” thì có như vậy.&quot;},{&quot;number&quot;:16,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời tạo nên hai vì sáng lớn: vì sáng lớn hơn để cai quản ban ngày, vì sáng nhỏ hơn để cai quản ban đêm. Ngài cũng tạo nên các ngôi sao.&quot;},{&quot;number&quot;:17,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Đức Chúa Trời đặt các vì sáng đó trên vòm trời để soi sáng quả đất,&quot;},{&quot;number&quot;:18,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;cai quản ban ngày và ban đêm, và phân  rẽ ánh sáng khỏi bóng tối. Đức Chúa Trời thấy điều đó là tốt đẹp.&quot;},{&quot;number&quot;:19,&quot;sourcePages&quot;:[1],&quot;text&quot;:&quot;Vậy, có buổi tối và buổi sáng. Đó là ngày thứ tư.&quot;},{&quot;number&quot;:20,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời phán: “Nước phải đầy dẫy các loài thủy sinh vật, và phải có các loài chim bay lượn trên mặt đất dưới vòm trời.”&quot;},{&quot;number&quot;:21,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời sáng tạo các loài cá khổng lồ, mọi loài động vật thủy sinh, tùy theo loại mà sinh sôi nẩy nở trong nước, và mọi loài chim có cánh tùy theo loại. Đức Chúa Trời thấy điều đó là tốt đẹp.&quot;},{&quot;number&quot;:22,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời ban phước cho các loài đó và phán: “Hãy sinh sôi nẩy nở thật nhiều, làm cho đầy dẫy dưới biển; còn các loài chim hãy gia tăng thật nhiều trên đất.”&quot;},{&quot;number&quot;:23,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Vậy, có buổi tối và buổi sáng. Đó là ngày thứ năm.&quot;},{&quot;number&quot;:24,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời phán: “Đất phải sinh các động vật tùy theo loại: gia súc, các loài bò sát và thú rừng tùy theo loại,” thì có như vậy.&quot;},{&quot;number&quot;:25,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời tạo nên các loài thú rừng tùy theo loại, gia súc tùy theo loại, và mọi loài bò sát trên đất tùy theo loại. Đức Chúa Trời thấy điều đó là tốt đẹp.&quot;},{&quot;number&quot;:26,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời phán: “Chúng Ta hãy tạo n ên loài người theo hình ảnh Chúng Ta và giống như Chúng Ta, để quản trị loài cá biển, loài chim trời, loài gia súc, và khắp cả đất, cùng mọi loài bò sát trên mặt đất.”&quot;},{&quot;number&quot;:27,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời sáng tạo loài người theo hình ảnh Ngài. Ngài sáng tạo loài người theo hình ảnh Đức Chúa Trời. Ngài sáng tạo người nam và người nữ.&quot;},{&quot;number&quot;:28,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời ban phước cho loài người và phán: “Hãy sinh sản, gia tăng gấp bội và làm cho đầy dẫy đất; hãy làm cho đất phục tùng, hãy quản trị loài cá dưới biển, loài chim trên trời và mọi loài bò sát trên mặt đất.”&quot;},{&quot;number&quot;:29,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời lại phán: “Nầy, Ta sẽ ban cho các con mọi thứ cỏ kết hạt mọc khắp mặt đất, cùng mọi loài cây ra trái có hạt. Đó sẽ là thức ăn cho các con.&quot;},{&quot;number&quot;:30,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Còn các loài thú rừng, loài chim trên trời, loài vật bò sát trên mặt đất, và bất cứ loài nào có sự sống thì Ta ban mọi thứ cỏ xanh dùng làm thức ăn,” thì có như vậy.&quot;},{&quot;number&quot;:31,&quot;sourcePages&quot;:[2],&quot;text&quot;:&quot;Đức Chúa Trời thấy mọi việc Ngài đã tạo dựng thật rất tốt đẹp. Vậy, có buổi tối và buổi sáng. Đó là ngày thứ sáu.&quot;}],&quot;sections&quot;:[{&quot;beforeVerse&quot;:26,&quot;title&quot;:&quot;Sự sáng tạo loài người&quot;,&quot;sourcePage&quot;:2,&quot;sourceLine&quot;:11}],&quot;sourcePages&quot;:[1,2],&quot;status&quot;:&quot;prototype_only_unreviewed&quot;},{&quot;bookId&quot;:&quot;source-book-001&quot;,&quot;bookName&quot;:&quot;Sáng Thế Ký&quot;,&quot;chapter&quot;:2,&quot;title&quot;:&quot;Thiết lập và thánh hóa ngày thứ bảy&quot;,&quot;verses&quot;:[{&quot;number&quot;:1,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Như vậy, trời đất và muôn vật đã được sáng tạo xong.&quot;},{&quot;number&quot;:2,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Ngày thứ bảy, Đức Chúa Trời hoàn tất các công việc Ngài đã làm. Vì thế, vào ngày thứ bảy Ngài nghỉ. Ngài đã làm xong mọi công việc.&quot;},{&quot;number&quot;:3,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Ngài ban phước cho ngày thứ bảy và thánh hóa ngày đó, vì vào ngày đó Ngài nghỉ sau khi đã làm xong mọi công việc sáng tạo.&quot;},{&quot;number&quot;:4,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Đó là gốc tích sáng tạo trời và đất. Khi Giê-hô-va Đức Chúa Trời làm nên trời và đất,&quot;},{&quot;number&quot;:5,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;thì trên đất chưa có bụi cây nào mọc ngoài đồng và cũng chưa có ngọn cỏ nào mọc trong ruộng, vì Giê-hô-va Đức Chúa Trời chưa cho mưa xuống đất, và cũng chưa có người cày xới đất đai.&quot;},{&quot;number&quot;:6,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Nhưng có hơi nước từ dưới đất bốc lên, tưới khắp mặt đất.&quot;},{&quot;number&quot;:7,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Bấy giờ, Giê-hô-va Đức Chúa Trời lấy bụi đất nắn nên hình người,  hà sinh khí vào lỗ mũi, thì người trở nên một sinh linh.&quot;},{&quot;number&quot;:8,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Sau đó, Giê-hô-va Đức Chúa Trời lập một khu vườn tại Ê -đen, ở hướng đông, và đặt người mà Ngài vừa dựng nên ở đó.&quot;},{&quot;number&quot;:9,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Giê-hô-va Đức Chúa Trời khiến đất mọc lên các thứ cây đẹp mắt và ăn ngon. Giữa vườn có cây sự sống và cây biết điều thiện, điều ác.&quot;},{&quot;number&quot;:10,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Một dòng sông từ Ê-đen chảy ra để tưới vườn, và từ đó chia thành bốn nhánh.&quot;},{&quot;number&quot;:11,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Nhánh thứ nhất là Bi-sôn, nhánh nầy chảy quanh vùng đất Ha-vi-la, là nơi có vàng.&quot;},{&quot;number&quot;:12,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Vàng ở vùng nầy rất tốt; ở đó còn có nhũ hương và bích ngọc.&quot;},{&quot;number&quot;:13,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Nhánh sông thứ nhì tên là Ghi-hôn, chảy quanh vùng đất Cút.&quot;},{&quot;number&quot;:14,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Nhánh sông thứ ba tên là Ti -gơ-rít, chảy về phía đông lãnh thổ A -si-ri. Còn nhánh sông thứ tư là sông Ơ-phơ-rát.&quot;},{&quot;number&quot;:15,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Giê-hô-va Đức Chúa Trời đem con người vào trong vườn Ê -đen để canh tác và gìn giữ vườn.&quot;},{&quot;number&quot;:16,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;Giê-hô-va Đức Chúa Trời truyền phán với con người rằng: “Con được tự do ăn hoa quả các thứ cây trong vườn,&quot;},{&quot;number&quot;:17,&quot;sourcePages&quot;:[3],&quot;text&quot;:&quot;nhưng về trái của cây biết điều thiện và điều ác thì con không được ăn, vì ngày nào con ăn trái cây đó, chắc chắn con sẽ chết.”&quot;},{&quot;number&quot;:18,&quot;sourcePages&quot;:[4],&quot;text&quot;:&quot;Giê-hô-va Đức Chúa Trời phán: “Con người ở một mình thì không tốt. Ta sẽ tạo nên một người giúp đỡ thích hợp với nó.”&quot;},{&quot;number&quot;:19,&quot;sourcePages&quot;:[4],&quot;text&quot;:&quot;Giê-hô-va Đức Chúa Trời lấy đất nắn nên mọi loài thú đồng và chim trời, rồi đưa đến trước mặt con người để xem con người đặt tên chúng là gì, và bất cứ tên nào con người đặt cho mỗi sinh vật đều thành tên riêng của nó.&quot;},{&quot;number&quot;:20,&quot;sourcePages&quot;:[4],&quot;text&quot;:&quot;A-đam đặt tên cho mọi loài gia súc và chim trời cùng mọi loài thú rừng; nhưng phần A -đam thì chẳng tìm được một ai giúp đỡ thích hợp với mình.&quot;},{&quot;number&quot;:21,&quot;sourcePages&quot;:[4],&quot;text&quot;:&quot;Giê-hô-va Đức Chúa Trời khiến cho A -đam ngủ mê, và lấy đi một xương sườn, rồi lấp thịt thế vào.&quot;},{&quot;number&quot;:22,&quot;sourcePages&quot;:[4],&quot;text&quot;:&quot;Giê-hô-va Đức Chúa Trời dùng chiếc xương sườn đã lấy từ A-đam dựng nên một người nữ và đưa đến cho A-đam.&quot;},{&quot;number&quot;:23,&quot;sourcePages&quot;:[4],&quot;text&quot;:&quot;A-đam nói: “Bây giờ mới có người nầy, Là xương bởi xương tôi, thịt bởi thịt tôi. Nàng sẽ được gọi là người nữ, Vì từ người nam mà có.”&quot;},{&quot;number&quot;:24,&quot;sourcePages&quot;:[4],&quot;text&quot;:&quot;Bởi vậy, người nam sẽ lìa cha mẹ mà gắn bó với vợ mình, và cả hai trở nên một thịt.&quot;},{&quot;number&quot;:25,&quot;sourcePages&quot;:[4],&quot;text&quot;:&quot;A-đam và vợ, cả hai đều trần truồng nhưng không thấy ngượng ngùng.&quot;}],&quot;sections&quot;:[{&quot;title&quot;:&quot;Vườn Ê-đen&quot;,&quot;sourcePage&quot;:3,&quot;sourceLine&quot;:8,&quot;withinVerse&quot;:4,&quot;placement&quot;:&quot;after_first_sentence&quot;},{&quot;beforeVerse&quot;:18,&quot;title&quot;:&quot;Thiết lập hôn nhân&quot;,&quot;sourcePage&quot;:4,&quot;sourceLine&quot;:1}],&quot;sourcePages&quot;:[3,4],&quot;status&quot;:&quot;prototype_only_unreviewed&quot;},{&quot;bookId&quot;:&quot;source-book-019&quot;,&quot;bookName&quot;:&quot;Thi Thiên&quot;,&quot;chapter&quot;:23,&quot;title&quot;:&quot;Đấng chăn thiên thượng&quot;,&quot;verses&quot;:[{&quot;number&quot;:1,&quot;sourcePages&quot;:[995],&quot;text&quot;:&quot;Đức Giê-hô-va là Đấng chăn giữ tôi, Tôi sẽ chẳng thiếu thốn gì.&quot;},{&quot;number&quot;:2,&quot;sourcePages&quot;:[995],&quot;text&quot;:&quot;Ngài khiến tôi an nghỉ nơi đồng cỏ xanh tươi, Dẫn tôi đến mé nước bình tịnh.&quot;},{&quot;number&quot;:3,&quot;sourcePages&quot;:[995],&quot;text&quot;:&quot;Ngài làm tươi mới linh hồn tôi, Dẫn tôi vào các lối công chính Vì cớ danh Ngài.&quot;},{&quot;number&quot;:4,&quot;sourcePages&quot;:[995],&quot;text&quot;:&quot;Dù khi con đi trong trũng bóng chết Con sẽ chẳng sợ tai họa nào, Vì Chúa ở cùng con; Cây trượng và cây gậy của Chúa An ủi con.&quot;},{&quot;number&quot;:5,&quot;sourcePages&quot;:[995],&quot;text&quot;:&quot;Chúa+ dọn bàn cho con Trước mặt kẻ thù nghịch con; Chúa xức dầu cho đầu con, Chén con đầy tràn.&quot;},{&quot;number&quot;:6,&quot;sourcePages&quot;:[995,996],&quot;text&quot;:&quot;Thật vậy, trọn đời tôi, Phước hạnh và sự thương xót sẽ theo tôi; Tôi sẽ ở trong nhà Đức Giê-hô-va Cho đến lâu dài.&quot;}],&quot;sections&quot;:[],&quot;sourcePages&quot;:[995,996],&quot;status&quot;:&quot;prototype_only_unreviewed&quot;},{&quot;bookId&quot;:&quot;source-book-043&quot;,&quot;bookName&quot;:&quot;Giăng&quot;,&quot;chapter&quot;:1,&quot;title&quot;:&quot;Ngôi Lời trở nên con người&quot;,&quot;verses&quot;:[{&quot;number&quot;:1,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Ban đầu có Ngôi Lời, Ngôi Lời ở với Đức Chúa Trời, và Ngôi Lời là Đức Chúa Trời.&quot;},{&quot;number&quot;:2,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Từ ban đầu, Ngài ở với Đức Chúa Trời.&quot;},{&quot;number&quot;:3,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Muôn vật đều do Ngài tạo dựng, không một loài thọ tạo nào được tạo dựng mà không bởi Ngài.&quot;},{&quot;number&quot;:4,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Trong Ngài có sự sống, sự sống là ánh sáng cho loài người.&quot;},{&quot;number&quot;:5,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Ánh sáng soi trong bóng tối, nhưng bóng tối không tiếp nhận ánh sáng.&quot;},{&quot;number&quot;:6,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Có một người Đức Chúa Trời sai đến tên là Giăng.&quot;},{&quot;number&quot;:7,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Ông đến với tư cách một nhân chứng để làm chứng về ánh sáng hầu cho nhờ ông mọi người đều tin.&quot;},{&quot;number&quot;:8,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Chính ông không phải là ánh sáng, nhưng ông đến để làm chứng về ánh sáng.&quot;},{&quot;number&quot;:9,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Đây là ánh sáng thật đã đến thế gian để soi sáng mọi người.&quot;},{&quot;number&quot;:10,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Ngôi Lời ở trong thế gian và thế gian đã được tạo dựng bởi Ngài, nhưng thế gian không nhận biết Ngài.&quot;},{&quot;number&quot;:11,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Ngài đến trong đất nước Ngài mà dân Ngài không tiếp nhận Ngài.&quot;},{&quot;number&quot;:12,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Nhưng bất cứ ai tiếp nhận Ngài, tức là tin danh Ngài, thì Ngài ban cho họ quyền trở nên con của Đức Chúa Trời,&quot;},{&quot;number&quot;:13,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;là những người được sinh ra không phải bởi khí huyết, hoặc bởi ước muốn xác thịt, hoặc bởi ý người, nhưng bởi Đức Chúa Trời.&quot;},{&quot;number&quot;:14,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Ngôi Lời đã trở nên xác thể, sống giữa chúng ta, đầy ân điển và chân lý. Chúng ta đã chiêm ngưỡng vinh quang Ngài, thật là vinh quang của Con Một đến từ nơi Cha.&quot;},{&quot;number&quot;:15,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Giăng làm chứng về Ngài và công bố rằng: “Đây là Đấng mà tôi đã nói: ‘Đấng đến sau tôi vượt trội hơn tôi vì Ngài vốn có trước tôi.’ ”&quot;},{&quot;number&quot;:16,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Và từ nguồn sung mãn của Ngài, tất cả chúng ta đều nhận được ân điển càng thêm ân điển.&quot;},{&quot;number&quot;:17,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Vì luật pháp đã được ban bố bởi Môi-se, còn ân điển và chân lý thì đến từ Đức Chúa Jêsus Christ.&quot;},{&quot;number&quot;:18,&quot;sourcePages&quot;:[2089],&quot;text&quot;:&quot;Chưa ai từng thấy Đức Chúa Trời, chỉ Con Một ở trong lòng Cha là Đấng đã bày tỏ Cha cho chúng ta biết.&quot;},{&quot;number&quot;:19,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Đây là lời chứng của Giăng: Khi những người Do Thái phái các thầy tế lễ và người Lê-vi từ thành Giê-ru-sa-lem đến hỏi ông rằng: “Ông là ai?”&quot;},{&quot;number&quot;:20,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;thì ông thẳng thắn tuyên bố, không úp mở gì cả. Ông nói: “Tôi không phải là Đấng Christ.”&quot;},{&quot;number&quot;:21,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Họ lại hỏi: “Vậy thì ông là ai? Có phải là Ê-li không?” Ông đáp: “Không phải.” “Thế ông có phải là nhà tiên tri không?” Ông trả lời: “Không phải.”&quot;},{&quot;number&quot;:22,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Họ nói: “Thế thì ông là ai để chúng tôi trả lời cho những người đã sai phái chúng tôi? Ông tự xưng mình là ai?”&quot;},{&quot;number&quot;:23,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Ông trả lời: “Tôi là tiếng của người kêu lên trong hoang mạc: ‘Hãy làm cho thẳng con đường của Chúa’, như lời nhà tiên tri Ê-sai đã nói.”&quot;},{&quot;number&quot;:24,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Những người được phái đến thuộc nhóm Pha-ri-si,&quot;},{&quot;number&quot;:25,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;hỏi ông rằng: “Nếu ông không phải là Đấng Christ, không phải là Ê-li, cũng không phải là nhà tiên tri, vậy thì tại sao ông lại làm báp-têm?”&quot;},{&quot;number&quot;:26,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Giăng đáp: “Tôi làm báp-têm bằng nước, nhưng có một Đấng đang ở giữa các ông mà các ông không nhận biết;&quot;},{&quot;number&quot;:27,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Đấng ấy đến sau tôi, mà tôi không xứng đáng mở quai dép Ngài.”&quot;},{&quot;number&quot;:28,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Những việc nầy xảy ra tại Bê-tha-ni bên kia sông Giô-đanh, nơi Giăng làm báp-têm.&quot;},{&quot;number&quot;:29,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Hôm sau, Giăng thấy Đức Chúa Jêsus đến với mình, thì nói rằng: “Kìa Chiên Con của Đức Chúa Trời, là Đấng cất tội lỗi của thế gian đi!&quot;},{&quot;number&quot;:30,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Đây là Đấng mà tôi đã nói: ‘Đấng đến sau tôi vượt trội hơn tôi, vì Ngài vốn trước tôi.’&quot;},{&quot;number&quot;:31,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Chính tôi vốn không biết Ngài, nhưng tôi đến làm báp-têm bằng nước để Ngài được bày tỏ cho dân Y-sơ-ra-ên.”&quot;},{&quot;number&quot;:32,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Giăng cũng làm chứng rằng: “Tôi đã thấy Thánh Linh từ trời giáng xuống như chim bồ câu đậu trên Ngài.&quot;},{&quot;number&quot;:33,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Chính tôi vốn không biết Ngài, nhưng Đấng đã sai tôi làm báp-têm bằng nước có phán với tôi: ‘Đấng mà ngươi sẽ thấy Thánh Linh giáng xuống, ngự lên trên, ấy là Đấng làm báp-têm bằng Đức Thánh Linh.’&quot;},{&quot;number&quot;:34,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Tôi đã thấy và làm chứng rằng, đây chính là Con Đức Chúa Trời.”&quot;},{&quot;number&quot;:35,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Hôm sau, Giăng lại đứng tại đó với hai trong số các môn đồ của mình.&quot;},{&quot;number&quot;:36,&quot;sourcePages&quot;:[2090],&quot;text&quot;:&quot;Khi nhìn thấy Đức Chúa Jêsus đi ngang qua, ông nói: “Kìa, Chiên Con của Đức Chúa Trời!”&quot;},{&quot;number&quot;:37,&quot;sourcePages&quot;:[2090,2091],&quot;text&quot;:&quot;Hai môn đồ nghe ông nói, liền đi theo Đức Chúa Jêsus.&quot;},{&quot;number&quot;:38,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Đức Chúa Jêsus quay lại, thấy họ đi theo thì hỏi: “Các ngươi tìm ai?” Họ thưa: “Ra-bi (nghĩa là Thầy), Thầy đang trọ ở đâu?”&quot;},{&quot;number&quot;:39,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Ngài phán: “Hãy đến xem.” Họ đến xem chỗ Ngài trọ, và ở lại với Ngài trong ngày đó. Lúc ấy vào khoảng bốn giờ chiều.&quot;},{&quot;number&quot;:40,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Một trong hai người đã nghe Giăng nói và đi theo Đức Chúa Jêsus, đó là Anh-rê, em của Si-môn Phi-e-rơ.&quot;},{&quot;number&quot;:41,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Trước tiên, ông tìm anh mình là Si-môn Phi-e-rơ và nói: “Chúng tôi đã gặp Đấng Mê-si-a” (nghĩa là Đấng Christ).&quot;},{&quot;number&quot;:42,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Ông đưa anh mình đến với Đức Chúa Jêsus. Đức Chúa Jêsus nhìn Si-môn và phán: “Ngươi là Si-môn, con của Giăng, ngươi sẽ được gọi là Sê- pha”, nghĩa là Phi-e-rơ.&quot;},{&quot;number&quot;:43,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Hôm sau, Đức Chúa Jêsus muốn đi qua miền Ga-li-lê. Ngài tìm Phi-líp và phán rằng: “Hãy theo Ta.”&quot;},{&quot;number&quot;:44,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Phi-líp là người Bết-sai-đa, cùng thành phố với Anh-rê và Phi-e-rơ.&quot;},{&quot;number&quot;:45,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Phi-líp tìm Na-tha-na-ên và nói: “Chúng tôi đã gặp Đấng mà Môi-se đã chép trong luật pháp, và các nhà tiên tri cũng có ghi lại; ấy là Đức Chúa Jêsus, con của Giô-sép, ở thành Na-xa-rét.”&quot;},{&quot;number&quot;:46,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Na-tha-na-ên nói: “Có điều gì tốt ra từ Na-xa-rét được sao?” Phi-líp nói: “Hãy đến xem!”&quot;},{&quot;number&quot;:47,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Đức Chúa Jêsus thấy Na-tha-na-ên đến với Ngài thì nói về ông rằng: “Đây là một người Y-sơ-ra-ên thật, trong người không có điều dối trá.”&quot;},{&quot;number&quot;:48,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Na-tha-na-ên thưa: “Làm thế nào Thầy biết tôi?” Đức Chúa Jêsus đáp: “Trước khi Phi-líp gọi ngươi, Ta đã thấy ngươi ở dưới cây vả.”&quot;},{&quot;number&quot;:49,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Na-tha-na-ên thưa: “Thưa Thầy, Thầy là Con Đức Chúa Trời! Thầy là vua Y-sơ-ra-ên!”&quot;},{&quot;number&quot;:50,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Đức Chúa Jêsus đáp: “Có phải vì Ta nói Ta thấy ngươi ở dưới cây vả nên ngươi mới tin? Ngươi sẽ thấy những việc vĩ đại hơn nữa.”&quot;},{&quot;number&quot;:51,&quot;sourcePages&quot;:[2091],&quot;text&quot;:&quot;Rồi Ngài phán: “Thật, Ta bảo thật với các ngươi: Các ngươi sẽ thấy trời mở ra và thiên sứ của Đức Chúa Trời lên xuống trên Con Người.”&quot;}],&quot;sections&quot;:[{&quot;beforeVerse&quot;:19,&quot;title&quot;:&quot;Sứ điệp của Giăng&quot;,&quot;sourcePage&quot;:2090,&quot;sourceLine&quot;:1},{&quot;beforeVerse&quot;:35,&quot;title&quot;:&quot;Các môn đồ đầu tiên của Đức Chúa Jêsus&quot;,&quot;sourcePage&quot;:2090,&quot;sourceLine&quot;:25}],&quot;sourcePages&quot;:[2089,2090,2091],&quot;status&quot;:&quot;prototype_only_unreviewed&quot;}],&quot;source&quot;:{&quot;status&quot;:&quot;prototype_only_unreviewed&quot;,&quot;file&quot;:&quot;BB.pdf&quot;,&quot;sha256&quot;:&quot;81c0c45531336d0693302433d520282a806c5cabffbfb2321619b3e04b5d52be&quot;,&quot;pageCount&quot;:2422,&quot;note&quot;:&quot;Nội dung mẫu từ PDF đã cung cấp, chỉ dùng kiểm chứng giao diện. Chưa hiệu đính để phát hành.&quot;,&quot;layoutRules&quot;:[&quot;Join extracted layout lines with spaces; trim line-edge whitespace.&quot;,&quot;Keep original wording, intra-word spacing, punctuation, plus signs and hyphens.&quot;,&quot;Separate explicitly reviewed section-heading lines; verse boundaries remain prototype fixtures, not certified content.&quot;],&quot;sampleChapterCount&quot;:4,&quot;sampleVerseCount&quot;:113}};
+
+&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const root = document.getElementById(&#x27;nl-mockup&#x27;);
+  const data = window.NGOI_LOI_DATA;
+  if (!root || !data) return;
+  const device=root.querySelector(&#x27;#nl-device&#x27;), body=root.querySelector(&#x27;#nl-body&#x27;), overlay=root.querySelector(&#x27;#nl-overlay&#x27;), nav=root.querySelector(&#x27;#nl-chapter-nav&#x27;);
+  const icon=(name)=&gt;`&lt;i data-lucide=&quot;${name}&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;`;
+  const esc=(s)=&gt;String(s).replace(/[&amp;&lt;&gt;&quot;&#x27;]/g,c=&gt;({&#x27;&amp;&#x27;:&#x27;&amp;amp;&#x27;,&#x27;&lt;&#x27;:&#x27;&amp;lt;&#x27;,&#x27;&gt;&#x27;:&#x27;&amp;gt;&#x27;,&#x27;&quot;&#x27;:&#x27;&amp;quot;&#x27;,&quot;&#x27;&quot;:&#x27;&amp;#39;&#x27;}[c]));
+  const norm=(s,fold=true)=&gt;{s=s.toLocaleLowerCase(&#x27;vi&#x27;).normalize(&#x27;NFC&#x27;);return fold?s.normalize(&#x27;NFD&#x27;).replace(/[\u0300-\u036f]/g,&#x27;&#x27;).replace(/đ/g,&#x27;d&#x27;):s;};
+  const all=data.chapters.flatMap(c=&gt;c.verses.map(v=&gt;({...v,bookId:c.bookId,bookName:c.bookName,chapter:c.chapter})));
+  const key=(v)=&gt;`${v.bookId}:${v.chapter}:${v.number}`;
+  const savedDefault=[all.find(v=&gt;v.bookId===&#x27;source-book-019&#x27;&amp;&amp;v.number===1),all.find(v=&gt;v.bookId===&#x27;source-book-043&#x27;&amp;&amp;v.number===1)].filter(Boolean).map(key);
+  let restored={};try{restored=JSON.parse(localStorage.getItem(&#x27;ngoi-loi-prototype-v1&#x27;)||&#x27;{}&#x27;);}catch{}
+  const state={tab:&#x27;reader&#x27;,bookId:&#x27;source-book-001&#x27;,chapter:1,verse:1,readerOffset:null,focusedVerse:null,searchScroll:0,font:20,theme:&#x27;system&#x27;,query:&#x27;&#x27;,fold:true,saved:savedDefault,...restored};
+  if(!Array.isArray(state.saved))state.saved=savedDefault;
+  if(!data.chapters.some(c=&gt;c.bookId===state.bookId&amp;&amp;c.chapter===state.chapter)){state.bookId=&#x27;source-book-001&#x27;;state.chapter=1;state.verse=1;}
+  const applyHostState=(saved)=&gt;{if(!saved)return;const m=saved.modelContent||{},p=saved.privateContent||{};if([&#x27;light&#x27;,&#x27;dark&#x27;,&#x27;system&#x27;].includes(m.theme))state.theme=m.theme;if(Number(m.font)&gt;=16&amp;&amp;Number(m.font)&lt;=30)state.font=Number(m.font);if(data.chapters.some(c=&gt;c.bookId===p.bookId&amp;&amp;c.chapter===p.chapter)){state.bookId=p.bookId;state.chapter=p.chapter;state.verse=Number(p.verse)||1;}};applyHostState(window.openai?.widgetState);
+  state.tab=&#x27;reader&#x27;;let sheetType=&#x27;&#x27;,picker={step:0,bookId:state.bookId,chapter:state.chapter,filter:&#x27;&#x27;},toastTimer;
+  const current=()=&gt;data.chapters.find(c=&gt;c.bookId===state.bookId&amp;&amp;c.chapter===state.chapter)||data.chapters[0];
+  const persist=()=&gt;{try{localStorage.setItem(&#x27;ngoi-loi-prototype-v1&#x27;,JSON.stringify({...state,query:&#x27;&#x27;}));}catch{} if(window.openai?.setWidgetState)window.openai.setWidgetState({modelContent:{screen:state.tab,theme:state.theme,font:state.font},privateContent:{bookId:state.bookId,chapter:state.chapter,verse:state.verse}}).catch(()=&gt;{});};
+  const refreshIcons=()=&gt;{if(globalThis.lucide)lucide.createIcons({attrs:{&#x27;stroke-width&#x27;:1.6}});};
+  const applyTheme=()=&gt;{device.dataset.theme=state.theme;device.style.setProperty(&#x27;--nl-font&#x27;,state.font+&#x27;px&#x27;);};
+  function toast(message){const el=root.querySelector(&#x27;#nl-toast&#x27;);el.textContent=message;el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=&gt;el.hidden=true,3100);}
+  function closeSheet(){overlay.hidden=true;overlay.innerHTML=&#x27;&#x27;;sheetType=&#x27;&#x27;;}
+  function sheet(title,content,type=&#x27;generic&#x27;,extra=&#x27;&#x27;){sheetType=type;overlay.hidden=false;overlay.innerHTML=`&lt;section class=&quot;nl-sheet&quot; role=&quot;dialog&quot; aria-modal=&quot;true&quot; aria-labelledby=&quot;nl-sheet-title&quot;&gt;&lt;div class=&quot;nl-sheet-handle&quot;&gt;&lt;/div&gt;&lt;div class=&quot;nl-sheet-heading&quot;&gt;&lt;h2 id=&quot;nl-sheet-title&quot;&gt;${esc(title)}&lt;/h2&gt;&lt;button type=&quot;button&quot; class=&quot;nl-icon-button&quot; data-action=&quot;close&quot; aria-label=&quot;Đóng&quot;&gt;${icon(&#x27;x&#x27;)}&lt;/button&gt;&lt;/div&gt;${extra}${content}&lt;/section&gt;`;refreshIcons();overlay.querySelector(&#x27;button&#x27;)?.focus({preventScroll:true});}
+  function rememberReading(){
+    const sc=body.querySelector(&#x27;#nl-reader-scroll&#x27;);if(!sc)return;
+    const top=sc.getBoundingClientRect().top;
+    const verses=[...sc.querySelectorAll(&#x27;[data-verse-id]&#x27;)];
+    const anchor=verses.find(v=&gt;v.getBoundingClientRect().bottom&gt;top+8);
+    if(anchor){state.verse=Number(anchor.dataset.verseId);state.readerOffset=anchor.getBoundingClientRect().top-top;}
+  }
+  function rememberScreen(){rememberReading();const sc=body.querySelector(&#x27;#nl-search-results&#x27;);if(sc)state.searchScroll=sc.scrollTop;}
+  function openVerse(number){const c=current(),v=c.verses.find(v=&gt;v.number===number);if(!v)return;rememberReading();state.focusedVerse=number;const has=state.saved.includes(key({...v,...c}));sheet(`${c.bookName} ${c.chapter}:${number}`,`&lt;div class=&quot;nl-scroll&quot;&gt;&lt;p class=&quot;nl-selected-verse&quot;&gt;${esc(v.text)}&lt;/p&gt;&lt;p class=&quot;nl-action-meta&quot;&gt;Kinh Thánh tiếng Việt&lt;/p&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;nl-primary&quot; data-action=&quot;toggle-save&quot; data-number=&quot;${number}&quot;&gt;${icon(has?&#x27;bookmark-minus&#x27;:&#x27;bookmark-plus&#x27;)}${has?&#x27;Bỏ dấu trang&#x27;:&#x27;Lưu dấu trang&#x27;}&lt;/button&gt;`,&#x27;verse&#x27;);}
+  function renderReader(){const c=current();body.classList.add(&#x27;nl-reading-body&#x27;);body.innerHTML=`&lt;div class=&quot;nl-reader-tools&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;nl-location&quot; data-action=&quot;picker&quot; aria-label=&quot;Chọn sách, chương và câu&quot;&gt;${esc(c.bookName)} ${c.chapter}${icon(&#x27;chevron-down&#x27;)}&lt;/button&gt;&lt;button type=&quot;button&quot; class=&quot;nl-aa&quot; data-action=&quot;appearance&quot; aria-label=&quot;Tùy chỉnh hiển thị&quot;&gt;Aa&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;nl-scroll&quot; id=&quot;nl-reader-scroll&quot;&gt;&lt;article class=&quot;nl-reader&quot;&gt;&lt;p class=&quot;nl-overline&quot;&gt;Chương ${String(c.chapter).padStart(2,&#x27;0&#x27;)}&lt;/p&gt;&lt;h1 class=&quot;nl-chapter-title&quot;&gt;${esc(c.bookName)}&lt;/h1&gt;&lt;p class=&quot;nl-section-title&quot;&gt;${esc(c.title)}&lt;/p&gt;${c.verses.map(v=&gt;`${(c.sections||[]).filter(s=&gt;s.beforeVerse===v.number).map(s=&gt;`&lt;h2 class=&quot;nl-section-break&quot;&gt;${esc(s.title)}&lt;/h2&gt;`).join(&#x27;&#x27;)}&lt;button type=&quot;button&quot; class=&quot;nl-verse${state.focusedVerse===v.number&amp;&amp;state.focusedVerse!==1?&#x27; nl-highlighted&#x27;:&#x27;&#x27;}&quot; data-action=&quot;verse&quot; data-number=&quot;${v.number}&quot; data-verse-id=&quot;${v.number}&quot; aria-label=&quot;Câu ${v.number}. ${esc(v.text)}&quot;&gt;&lt;span class=&quot;nl-verse-number&quot;&gt;${v.number}&lt;/span&gt;${esc(v.text)}${state.saved.includes(key({...v,...c}))?&#x27;&lt;span class=&quot;nl-verse-saved&quot; aria-label=&quot;Đã lưu&quot;&gt;&lt;/span&gt;&#x27;:&#x27;&#x27;}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/article&gt;&lt;/div&gt;`;
+    nav.hidden=false;nav.innerHTML=`&lt;button type=&quot;button&quot; data-action=&quot;previous&quot; ${state.bookId===data.books[0].id&amp;&amp;state.chapter===1?&#x27;disabled&#x27;:&#x27;&#x27;}&gt;${icon(&#x27;arrow-left&#x27;)} Chương trước&lt;/button&gt;&lt;span class=&quot;nl-chapter-small&quot;&gt;Chương ${c.chapter}&lt;/span&gt;&lt;button type=&quot;button&quot; data-action=&quot;next&quot;&gt;Chương sau ${icon(&#x27;arrow-right&#x27;)}&lt;/button&gt;`;
+    requestAnimationFrame(()=&gt;{const sc=body.querySelector(&#x27;#nl-reader-scroll&#x27;);const anchor=body.querySelector(`[data-verse-id=&quot;${state.verse}&quot;]`);if(sc&amp;&amp;anchor){if(Number.isFinite(state.readerOffset))sc.scrollTop+=anchor.getBoundingClientRect().top-sc.getBoundingClientRect().top-state.readerOffset;else if(state.verse&gt;1)anchor.scrollIntoView({block:&#x27;center&#x27;,behavior:&#x27;instant&#x27;});}sc?.addEventListener(&#x27;scroll&#x27;,()=&gt;{rememberReading();clearTimeout(sc._saveTimer);sc._saveTimer=setTimeout(persist,180);},{passive:true});});
+  }
+  function resultMarkup(v){return `&lt;button type=&quot;button&quot; class=&quot;nl-result&quot; data-action=&quot;open-result&quot; data-key=&quot;${key(v)}&quot;&gt;&lt;span class=&quot;nl-result-top&quot;&gt;&lt;span class=&quot;nl-ref&quot;&gt;${esc(v.bookName)} ${v.chapter}:${v.number}&lt;/span&gt;${icon(&#x27;arrow-up-right&#x27;)}&lt;/span&gt;&lt;p class=&quot;nl-result-text&quot;&gt;${esc(v.text)}&lt;/p&gt;&lt;/button&gt;`;}
+  function getSearch(){const q=state.query.trim();if(!q)return {kind:&#x27;start&#x27;,results:[]};const ref=q.match(/^(.+?)\s+(\d+)\s*:\s*(\d+)\s*$/);if(ref){const b=data.books.filter(b=&gt;norm(b.name).replace(/[-\s]/g,&#x27;&#x27;)===norm(ref[1]).replace(/[-\s]/g,&#x27;&#x27;));if(!b.length)return {kind:&#x27;invalid&#x27;,message:&#x27;Chưa nhận ra tên sách. Hãy kiểm tra tên và nhập lại.&#x27;,results:[]};const n=Number(ref[2]),v=Number(ref[3]);if(n&lt;1||n&gt;b[0].chapters||v&lt;1)return {kind:&#x27;invalid&#x27;,message:&#x27;Địa chỉ không hợp lệ. Hãy kiểm tra chương và câu.&#x27;,results:[]};const c=data.chapters.find(c=&gt;c.bookId===b[0].id&amp;&amp;c.chapter===n);if(!c)return {kind:&#x27;sample&#x27;,results:[]};const verse=c.verses.find(x=&gt;x.number===v);if(!verse)return {kind:&#x27;invalid&#x27;,message:`${b[0].name} ${n} không có câu ${v}. Hãy kiểm tra địa chỉ.`,results:[]};return {kind:&#x27;results&#x27;,results:[{...verse,bookId:c.bookId,bookName:c.bookName,chapter:c.chapter}]};}
+    const tokens=norm(q,state.fold).match(/[\p{L}\p{N}]+/gu)||[];if(!tokens.length)return {kind:&#x27;empty&#x27;,results:[]};const results=all.filter(v=&gt;{const words=new Set(norm(v.text,state.fold).match(/[\p{L}\p{N}]+/gu)||[]);return tokens.every(t=&gt;words.has(t));});return {kind:results.length?&#x27;results&#x27;:&#x27;empty&#x27;,results};}
+  function renderSearch(){body.classList.remove(&#x27;nl-reading-body&#x27;);nav.hidden=true;body.innerHTML=`&lt;div class=&quot;nl-page-head&quot;&gt;&lt;h1 class=&quot;nl-page-title&quot;&gt;Tìm kiếm&lt;/h1&gt;&lt;p class=&quot;nl-page-sub&quot;&gt;Tìm lại một câu, mở ra một ý nghĩa.&lt;/p&gt;&lt;div class=&quot;nl-search-box&quot;&gt;${icon(&#x27;search&#x27;)}&lt;input id=&quot;nl-query&quot; type=&quot;search&quot; value=&quot;${esc(state.query)}&quot; placeholder=&quot;Tên sách, địa chỉ hoặc từ khóa&quot; aria-label=&quot;Tìm địa chỉ hoặc từ khóa&quot; autocomplete=&quot;off&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;nl-icon-button&quot; data-action=&quot;clear-search&quot; aria-label=&quot;Xóa tìm kiếm&quot;&gt;${icon(&#x27;x&#x27;)}&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;nl-search-option&quot;&gt;&lt;label class=&quot;nl-check&quot;&gt;&lt;input type=&quot;checkbox&quot; id=&quot;nl-fold&quot; ${state.fold?&#x27;checked&#x27;:&#x27;&#x27;}&gt;Tìm không dấu&lt;/label&gt;&lt;span&gt;Tiếng Việt&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;&lt;div id=&quot;nl-search-results&quot; class=&quot;nl-scroll&quot; aria-live=&quot;polite&quot;&gt;&lt;/div&gt;`;renderSearchResults(true);body.querySelector(&#x27;#nl-search-results&#x27;).addEventListener(&#x27;scroll&#x27;,e=&gt;state.searchScroll=e.target.scrollTop,{passive:true});}
+  function renderSearchResults(restore=false){const s=getSearch(),el=body.querySelector(&#x27;#nl-search-results&#x27;);if(!el)return;if(s.kind===&#x27;start&#x27;){el.innerHTML=`&lt;div class=&quot;nl-result-summary&quot;&gt;GỢI Ý TÌM KIẾM&lt;/div&gt;&lt;div class=&quot;nl-suggested&quot;&gt;&lt;button type=&quot;button&quot; data-action=&quot;suggest&quot; data-query=&quot;ban dau&quot;&gt;ban dau&lt;/button&gt;&lt;button type=&quot;button&quot; data-action=&quot;suggest&quot; data-query=&quot;Thi Thiên 23:1&quot;&gt;Thi Thiên 23:1&lt;/button&gt;&lt;button type=&quot;button&quot; data-action=&quot;suggest&quot; data-query=&quot;Ngôi Lời&quot;&gt;Ngôi Lời&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;nl-empty&quot;&gt;&lt;span class=&quot;nl-empty-icon&quot;&gt;${icon(&#x27;search&#x27;)}&lt;/span&gt;&lt;h3&gt;Một câu bạn đang tìm&lt;/h3&gt;&lt;p&gt;Nhập địa chỉ như “Giăng 1:1” hoặc vài từ bạn nhớ.&lt;/p&gt;&lt;/div&gt;`;}else if(s.kind===&#x27;results&#x27;){el.innerHTML=`&lt;div class=&quot;nl-result-summary&quot;&gt;${s.results.length} kết quả · Kinh Thánh tiếng Việt&lt;/div&gt;&lt;div class=&quot;nl-results&quot;&gt;${s.results.map(resultMarkup).join(&#x27;&#x27;)}&lt;/div&gt;`;}else{const title=s.kind===&#x27;invalid&#x27;?&#x27;Kiểm tra địa chỉ&#x27;:s.kind===&#x27;sample&#x27;?&#x27;Đoạn ngoài bản mẫu&#x27;:&#x27;Chưa tìm thấy câu phù hợp&#x27;;const msg=s.message||(s.kind===&#x27;sample&#x27;?&#x27;Bản mẫu minh họa Sáng Thế Ký 1–2, Thi Thiên 23 và Giăng 1.&#x27;:&#x27;Thử một từ ngắn hơn hoặc bật tìm không dấu.&#x27;);el.innerHTML=`&lt;div class=&quot;nl-empty&quot;&gt;&lt;span class=&quot;nl-empty-icon&quot;&gt;${icon(s.kind===&#x27;invalid&#x27;?&#x27;map-pin-off&#x27;:&#x27;search-x&#x27;)}&lt;/span&gt;&lt;h3&gt;${title}&lt;/h3&gt;&lt;p ${s.kind===&#x27;invalid&#x27;?&#x27;role=&quot;alert&quot;&#x27;:&#x27;&#x27;}&gt;${esc(msg)}&lt;/p&gt;&lt;button type=&quot;button&quot; class=&quot;nl-secondary&quot; data-action=&quot;clear-search&quot;&gt;Sửa tìm kiếm&lt;/button&gt;&lt;/div&gt;`;}refreshIcons();el.scrollTop=restore?(state.searchScroll||0):0;if(!restore)state.searchScroll=0;}
+  function renderSaved(){body.classList.remove(&#x27;nl-reading-body&#x27;);nav.hidden=true;const verses=state.saved.map(k=&gt;all.find(v=&gt;key(v)===k)).filter(Boolean);body.innerHTML=`&lt;div class=&quot;nl-page-head&quot;&gt;&lt;h1 class=&quot;nl-page-title&quot;&gt;Đã lưu&lt;/h1&gt;&lt;p class=&quot;nl-page-sub&quot;&gt;Những lời bạn muốn trở lại.&lt;/p&gt;&lt;/div&gt;${verses.length?`&lt;div class=&quot;nl-result-summary&quot;&gt;${verses.length} dấu trang · Lưu trên thiết bị&lt;/div&gt;&lt;div class=&quot;nl-scroll nl-results&quot;&gt;${verses.map(v=&gt;`&lt;div class=&quot;nl-saved-item&quot;&gt;${resultMarkup(v)}&lt;button type=&quot;button&quot; class=&quot;nl-icon-button&quot; data-action=&quot;remove-save&quot; data-key=&quot;${key(v)}&quot; aria-label=&quot;Bỏ dấu trang ${esc(v.bookName)} ${v.chapter}:${v.number}&quot;&gt;${icon(&#x27;bookmark-minus&#x27;)}&lt;/button&gt;&lt;/div&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;`:`&lt;div class=&quot;nl-scroll&quot;&gt;&lt;div class=&quot;nl-empty&quot;&gt;&lt;span class=&quot;nl-empty-icon&quot;&gt;${icon(&#x27;bookmark&#x27;)}&lt;/span&gt;&lt;h3&gt;Giữ lại một lời ý nghĩa&lt;/h3&gt;&lt;p&gt;Chạm vào một câu khi đọc, rồi chọn “Lưu dấu trang” để tìm lại ở đây.&lt;/p&gt;&lt;button type=&quot;button&quot; class=&quot;nl-primary&quot; data-action=&quot;start-reading&quot;&gt;Bắt đầu đọc ${icon(&#x27;arrow-right&#x27;)}&lt;/button&gt;&lt;/div&gt;&lt;/div&gt;`}`;}
+  function settingRow(action,ico,title,detail){return `&lt;button type=&quot;button&quot; class=&quot;nl-setting-row&quot; data-action=&quot;${action}&quot;&gt;${icon(ico)}&lt;span class=&quot;nl-setting-text&quot;&gt;&lt;span class=&quot;nl-setting-title&quot;&gt;${esc(title)}&lt;/span&gt;&lt;span class=&quot;nl-setting-detail&quot;&gt;${esc(detail)}&lt;/span&gt;&lt;/span&gt;&lt;span class=&quot;nl-chevron&quot;&gt;${icon(&#x27;chevron-right&#x27;)}&lt;/span&gt;&lt;/button&gt;`;}
+  function renderSettings(){body.classList.remove(&#x27;nl-reading-body&#x27;);nav.hidden=true;body.innerHTML=`&lt;div class=&quot;nl-page-head&quot;&gt;&lt;h1 class=&quot;nl-page-title&quot;&gt;Cài đặt&lt;/h1&gt;&lt;p class=&quot;nl-page-sub&quot;&gt;Không gian đọc theo cách của bạn.&lt;/p&gt;&lt;/div&gt;&lt;div class=&quot;nl-scroll nl-settings-content&quot;&gt;&lt;p class=&quot;nl-settings-label&quot;&gt;TRẢI NGHIỆM ĐỌC&lt;/p&gt;${settingRow(&#x27;appearance&#x27;,&#x27;type&#x27;,&#x27;Hiển thị&#x27;,`${state.font} px · ${state.theme===&#x27;system&#x27;?&#x27;Theo hệ thống&#x27;:state.theme===&#x27;dark&#x27;?&#x27;Giao diện tối&#x27;:&#x27;Giao diện sáng&#x27;}`)}${settingRow(&#x27;source&#x27;,&#x27;book-open-check&#x27;,&#x27;Nguồn Kinh Thánh&#x27;,&#x27;Thông tin nội dung đang đọc&#x27;)}&lt;p class=&quot;nl-settings-label&quot;&gt;DỮ LIỆU &amp; THÔNG TIN&lt;/p&gt;${settingRow(&#x27;privacy&#x27;,&#x27;shield-check&#x27;,&#x27;Dữ liệu cá nhân&#x27;,&#x27;Dấu trang được lưu trên thiết bị&#x27;)}${settingRow(&#x27;about&#x27;,&#x27;info&#x27;,&#x27;Về Ngôi lời&#x27;,&#x27;Bible Kinh Thánh&#x27;)}${settingRow(&#x27;delete&#x27;,&#x27;trash-2&#x27;,&#x27;Xóa dữ liệu cá nhân&#x27;,&#x27;Xóa dấu trang và vị trí đọc&#x27;)}&lt;p class=&quot;nl-version&quot;&gt;Ngôi lời: Bible Kinh Thánh&lt;br&gt;Một khoảng lặng cho Lời mỗi ngày.&lt;/p&gt;&lt;/div&gt;`;}
+  function render(){applyTheme();if(state.tab===&#x27;reader&#x27;)renderReader();else if(state.tab===&#x27;search&#x27;)renderSearch();else if(state.tab===&#x27;saved&#x27;)renderSaved();else renderSettings();root.querySelectorAll(&#x27;[data-tab]&#x27;).forEach(b=&gt;{if(b.dataset.tab===state.tab)b.setAttribute(&#x27;aria-current&#x27;,&#x27;page&#x27;);else b.removeAttribute(&#x27;aria-current&#x27;);});refreshIcons();}
+  function goTo(v){rememberScreen();state.readerOffset=null;state.focusedVerse=v.number||1;state.bookId=v.bookId;state.chapter=v.chapter;state.verse=v.number||1;state.tab=&#x27;reader&#x27;;closeSheet();render();persist();}
+  function goChapter(direction){const b=data.books.find(b=&gt;b.id===state.bookId);let id=b.id,n=state.chapter+direction;if(n&lt;1){const prev=data.books[data.books.indexOf(b)-1];if(!prev)return;id=prev.id;n=prev.chapters;}else if(n&gt;b.chapters){const next=data.books[data.books.indexOf(b)+1];if(!next)return;id=next.id;n=1;}if(!data.chapters.some(c=&gt;c.bookId===id&amp;&amp;c.chapter===n)){toast(&#x27;Bản mẫu minh họa 4 chương. Dùng bộ chọn để xem Sáng Thế Ký 1–2, Thi Thiên 23 hoặc Giăng 1.&#x27;);return;}goTo({bookId:id,chapter:n,number:1});}
+  function renderPicker(){const b=data.books.find(b=&gt;b.id===picker.bookId);const c=data.chapters.find(c=&gt;c.bookId===picker.bookId&amp;&amp;c.chapter===picker.chapter);const steps=`&lt;div class=&quot;nl-picker-steps&quot;&gt;${[&#x27;Sách&#x27;,&#x27;Chương&#x27;,&#x27;Câu&#x27;].map((s,i)=&gt;`&lt;span class=&quot;nl-picker-step ${i===picker.step?&#x27;active&#x27;:&#x27;&#x27;}&quot;&gt;&lt;em&gt;${i+1}&lt;/em&gt;${s}&lt;/span&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;`;let content=&#x27;&#x27;;if(picker.step===0){content=`&lt;div class=&quot;nl-search-box&quot;&gt;${icon(&#x27;search&#x27;)}&lt;input id=&quot;nl-book-filter&quot; placeholder=&quot;Tìm tên sách&quot; aria-label=&quot;Tìm tên sách&quot; value=&quot;${esc(picker.filter)}&quot;&gt;&lt;/div&gt;&lt;div class=&quot;nl-scroll&quot; id=&quot;nl-book-list&quot;&gt;${bookRows()}&lt;/div&gt;`;}else if(picker.step===1){content=`&lt;p class=&quot;nl-sheet-sub&quot;&gt;${esc(b.name)} · ${b.chapters} chương&lt;/p&gt;&lt;div class=&quot;nl-scroll&quot;&gt;&lt;div class=&quot;nl-number-grid&quot;&gt;${Array.from({length:b.chapters},(_,i)=&gt;`&lt;button type=&quot;button&quot; class=&quot;nl-number-button ${picker.chapter===i+1?&#x27;selected&#x27;:&#x27;&#x27;}&quot; data-action=&quot;pick-chapter&quot; data-number=&quot;${i+1}&quot;&gt;${i+1}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/div&gt;`;}else{content=`&lt;p class=&quot;nl-sheet-sub&quot;&gt;${esc(b.name)} ${picker.chapter} · ${c.verses.length} câu&lt;/p&gt;&lt;div class=&quot;nl-scroll&quot;&gt;&lt;div class=&quot;nl-number-grid&quot;&gt;${c.verses.map(v=&gt;`&lt;button type=&quot;button&quot; class=&quot;nl-number-button ${state.bookId===b.id&amp;&amp;state.chapter===picker.chapter&amp;&amp;state.verse===v.number?&#x27;selected&#x27;:&#x27;&#x27;}&quot; data-action=&quot;pick-verse&quot; data-number=&quot;${v.number}&quot;&gt;${v.number}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/div&gt;`;}sheet(picker.step===0?&#x27;Chọn đoạn&#x27;:picker.step===1?&#x27;Chọn chương&#x27;:&#x27;Chọn câu&#x27;,content,&#x27;picker&#x27;,`${picker.step&gt;0?`&lt;button type=&quot;button&quot; class=&quot;nl-sheet-back&quot; data-action=&quot;picker-back&quot; style=&quot;min-height:44px;display:flex;gap:6px;align-items:center;font-size:12px&quot;&gt;${icon(&#x27;arrow-left&#x27;)} ${picker.step===1?&#x27;Chọn sách khác&#x27;:&#x27;Chọn chương khác&#x27;}&lt;/button&gt;`:&#x27;&#x27;}${steps}`);}
+  function bookRows(){return data.books.filter(b=&gt;norm(b.name).includes(norm(picker.filter))).map((b,i)=&gt;`&lt;button type=&quot;button&quot; class=&quot;nl-book-row ${picker.bookId===b.id?&#x27;selected&#x27;:&#x27;&#x27;}&quot; data-action=&quot;pick-book&quot; data-book=&quot;${b.id}&quot;&gt;&lt;span&gt;${esc(b.name)}&lt;/span&gt;&lt;span&gt;&lt;small&gt;${b.chapters} chương&lt;/small&gt; ${icon(picker.bookId===b.id?&#x27;check&#x27;:&#x27;chevron-right&#x27;)}&lt;/span&gt;&lt;/button&gt;`).join(&#x27;&#x27;);}
+  function showAppearance(){rememberReading();sheet(&#x27;Hiển thị&#x27;,`&lt;div class=&quot;nl-scroll&quot;&gt;&lt;p class=&quot;nl-sheet-sub&quot;&gt;Dễ đọc hơn, theo cách của bạn.&lt;/p&gt;&lt;div class=&quot;nl-font-preview&quot;&gt;&lt;p&gt;Ban đầu, Đức Chúa Trời sáng tạo trời và đất.&lt;/p&gt;&lt;span&gt;SÁNG THẾ KÝ 1:1&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;nl-control-label&quot;&gt;&lt;span&gt;Cỡ chữ&lt;/span&gt;&lt;span id=&quot;nl-font-value&quot;&gt;${state.font} px&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;nl-font-control&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;nl-icon-button&quot; data-action=&quot;font-minus&quot; aria-label=&quot;Giảm cỡ chữ&quot;&gt;A−&lt;/button&gt;&lt;input id=&quot;nl-font&quot; type=&quot;range&quot; min=&quot;16&quot; max=&quot;30&quot; step=&quot;1&quot; value=&quot;${state.font}&quot; aria-label=&quot;Cỡ chữ&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;nl-icon-button&quot; data-action=&quot;font-plus&quot; aria-label=&quot;Tăng cỡ chữ&quot;&gt;A+&lt;/button&gt;&lt;/div&gt;&lt;div class=&quot;nl-control-label&quot;&gt;&lt;span&gt;Giao diện&lt;/span&gt;&lt;/div&gt;&lt;div class=&quot;nl-theme-options&quot;&gt;${[[&#x27;light&#x27;,&#x27;sun&#x27;,&#x27;Sáng&#x27;],[&#x27;dark&#x27;,&#x27;moon&#x27;,&#x27;Tối&#x27;],[&#x27;system&#x27;,&#x27;monitor&#x27;,&#x27;Theo máy&#x27;]].map(([id,ico,label])=&gt;`&lt;button type=&quot;button&quot; class=&quot;nl-theme-option&quot; data-action=&quot;theme&quot; data-theme=&quot;${id}&quot; aria-pressed=&quot;${state.theme===id}&quot;&gt;${icon(ico)}${label}&lt;/button&gt;`).join(&#x27;&#x27;)}&lt;/div&gt;&lt;/div&gt;&lt;button type=&quot;button&quot; class=&quot;nl-primary&quot; data-action=&quot;done-appearance&quot;&gt;Xong ${icon(&#x27;check&#x27;)}&lt;/button&gt;`,&#x27;appearance&#x27;);}
+  function setFont(value){rememberReading();state.font=Math.max(16,Math.min(30,Number(value)));applyTheme();const range=root.querySelector(&#x27;#nl-font&#x27;);if(range)range.value=state.font;const label=root.querySelector(&#x27;#nl-font-value&#x27;);if(label)label.textContent=state.font+&#x27; px&#x27;;persist();}
+  function showInfo(which){if(which===&#x27;source&#x27;)sheet(&#x27;Nguồn Kinh Thánh&#x27;,`&lt;div class=&quot;nl-scroll nl-information&quot;&gt;&lt;p&gt;Kinh Thánh tiếng Việt&lt;/p&gt;&lt;dl&gt;&lt;dt&gt;Đọc ngoại tuyến&lt;/dt&gt;&lt;dd&gt;Nội dung được lưu trên thiết bị.&lt;/dd&gt;&lt;dt&gt;Thông tin ấn bản&lt;/dt&gt;&lt;dd&gt;Thông tin bản dịch và nguồn sẽ được hiển thị theo bộ nội dung đã duyệt.&lt;/dd&gt;&lt;/dl&gt;&lt;/div&gt;`,&#x27;info&#x27;);else if(which===&#x27;privacy&#x27;)sheet(&#x27;Dữ liệu của bạn&#x27;,`&lt;div class=&quot;nl-scroll nl-information&quot;&gt;&lt;p&gt;Dấu trang, cỡ chữ và vị trí đọc được lưu trên thiết bị này.&lt;/p&gt;&lt;p&gt;Bạn có thể đọc mà không cần tài khoản. Khi gỡ ứng dụng hoặc đổi thiết bị, dữ liệu cục bộ có thể không được khôi phục.&lt;/p&gt;&lt;p&gt;Ứng dụng không yêu cầu quyền danh bạ, vị trí hoặc micro để đọc.&lt;/p&gt;&lt;/div&gt;`,&#x27;info&#x27;);else sheet(&#x27;Về Ngôi lời&#x27;,`&lt;div class=&quot;nl-scroll nl-information&quot;&gt;&lt;p style=&quot;font:30px/1.3 &quot;Times New Roman&quot;,serif;color:var(--nl-green)&quot;&gt;Ngôi lời.&lt;/p&gt;&lt;p&gt;Bible Kinh Thánh&lt;/p&gt;&lt;p&gt;Đọc Kinh Thánh tiếng Việt thuận tiện, ngay cả khi không có mạng.&lt;/p&gt;&lt;/div&gt;`,&#x27;info&#x27;);}
+  root.addEventListener(&#x27;click&#x27;,e=&gt;{const tab=e.target.closest(&#x27;[data-tab]&#x27;);if(tab){rememberScreen();state.tab=tab.dataset.tab;closeSheet();render();persist();return;}const b=e.target.closest(&#x27;[data-action]&#x27;);if(!b)return;const a=b.dataset.action;
+    if(a===&#x27;close&#x27;){closeSheet();return;}if(a===&#x27;picker&#x27;){picker={step:0,bookId:state.bookId,chapter:state.chapter,filter:&#x27;&#x27;};renderPicker();}
+    else if(a===&#x27;picker-back&#x27;){picker.step--;renderPicker();}else if(a===&#x27;pick-book&#x27;){picker.bookId=b.dataset.book;picker.chapter=1;picker.step=1;renderPicker();}
+    else if(a===&#x27;pick-chapter&#x27;){const n=Number(b.dataset.number);if(!data.chapters.some(c=&gt;c.bookId===picker.bookId&amp;&amp;c.chapter===n)){toast(&#x27;Chương này chưa có trong dữ liệu minh họa. Bản mẫu có Sáng Thế Ký 1–2, Thi Thiên 23 và Giăng 1.&#x27;);return;}picker.chapter=n;picker.step=2;renderPicker();}
+    else if(a===&#x27;pick-verse&#x27;)goTo({bookId:picker.bookId,chapter:picker.chapter,number:Number(b.dataset.number)});
+    else if(a===&#x27;verse&#x27;)openVerse(Number(b.dataset.number));else if(a===&#x27;toggle-save&#x27;){const c=current(),v=c.verses.find(v=&gt;v.number===Number(b.dataset.number)),k=key({...v,...c}),has=state.saved.includes(k);state.saved=has?state.saved.filter(x=&gt;x!==k):[k,...state.saved];closeSheet();render();persist();toast(has?&#x27;Đã bỏ dấu trang&#x27;:&#x27;Đã lưu dấu trang trên thiết bị&#x27;);}
+    else if(a===&#x27;appearance&#x27;)showAppearance();else if(a===&#x27;done-appearance&#x27;){closeSheet();render();persist();}else if(a===&#x27;font-minus&#x27;)setFont(state.font-1);else if(a===&#x27;font-plus&#x27;)setFont(state.font+1);else if(a===&#x27;theme&#x27;){state.theme=b.dataset.theme;applyTheme();overlay.querySelectorAll(&#x27;[data-action=theme]&#x27;).forEach(x=&gt;x.setAttribute(&#x27;aria-pressed&#x27;,String(x.dataset.theme===state.theme)));persist();}
+    else if(a===&#x27;previous&#x27;)goChapter(-1);else if(a===&#x27;next&#x27;)goChapter(1);else if(a===&#x27;open-result&#x27;){const v=all.find(v=&gt;key(v)===b.dataset.key);if(v)goTo(v);}else if(a===&#x27;remove-save&#x27;){state.saved=state.saved.filter(x=&gt;x!==b.dataset.key);renderSaved();refreshIcons();persist();toast(&#x27;Đã bỏ dấu trang&#x27;);}
+    else if(a===&#x27;clear-search&#x27;){state.query=&#x27;&#x27;;renderSearch();body.querySelector(&#x27;#nl-query&#x27;)?.focus();}else if(a===&#x27;suggest&#x27;){state.query=b.dataset.query;renderSearch();}else if(a===&#x27;start-reading&#x27;){state.tab=&#x27;reader&#x27;;render();}
+    else if([&#x27;source&#x27;,&#x27;privacy&#x27;,&#x27;about&#x27;].includes(a))showInfo(a);else if(a===&#x27;delete&#x27;)sheet(&#x27;Xóa dữ liệu cá nhân?&#x27;,`&lt;p class=&quot;nl-sheet-sub&quot;&gt;Dấu trang và vị trí đọc trên thiết bị này sẽ bị xóa. Nội dung Kinh Thánh được giữ lại.&lt;/p&gt;&lt;div class=&quot;nl-confirm-actions&quot;&gt;&lt;button type=&quot;button&quot; class=&quot;nl-secondary&quot; data-action=&quot;close&quot;&gt;Giữ lại&lt;/button&gt;&lt;button type=&quot;button&quot; class=&quot;nl-secondary nl-danger&quot; data-action=&quot;confirm-delete&quot;&gt;Xóa dữ liệu&lt;/button&gt;&lt;/div&gt;`,&#x27;delete&#x27;);
+    else if(a===&#x27;confirm-delete&#x27;){state.saved=[];state.bookId=&#x27;source-book-001&#x27;;state.chapter=1;state.verse=1;state.readerOffset=null;state.focusedVerse=null;closeSheet();render();persist();toast(&#x27;Đã xóa dấu trang và vị trí đọc&#x27;);}
+  });
+  overlay.addEventListener(&#x27;click&#x27;,e=&gt;{if(e.target===overlay)closeSheet();});
+  root.addEventListener(&#x27;input&#x27;,e=&gt;{if(e.target.id===&#x27;nl-query&#x27;){state.query=e.target.value;renderSearchResults();}else if(e.target.id===&#x27;nl-book-filter&#x27;){picker.filter=e.target.value;root.querySelector(&#x27;#nl-book-list&#x27;).innerHTML=bookRows();refreshIcons();}else if(e.target.id===&#x27;nl-font&#x27;)setFont(e.target.value);});
+  root.addEventListener(&#x27;change&#x27;,e=&gt;{if(e.target.id===&#x27;nl-fold&#x27;){state.fold=e.target.checked;renderSearchResults();}else if(e.target.id===&#x27;nl-preview&#x27;)preview(e.target.value);});
+  root.addEventListener(&#x27;keydown&#x27;,e=&gt;{if(e.key===&#x27;Escape&#x27;)closeSheet();if(e.key===&#x27;Tab&#x27;&amp;&amp;!overlay.hidden){const focusable=[...overlay.querySelectorAll(&#x27;button,input,select&#x27;)].filter(x=&gt;!x.disabled);const first=focusable[0],last=focusable.at(-1);if(e.shiftKey&amp;&amp;document.activeElement===first){e.preventDefault();last?.focus();}else if(!e.shiftKey&amp;&amp;document.activeElement===last){e.preventDefault();first?.focus();}}});
+  function preview(id){state.searchScroll=0;state.readerOffset=null;state.focusedVerse=null;clearTimeout(toastTimer);root.querySelector(&#x27;#nl-toast&#x27;).hidden=true;closeSheet();state.theme=id===&#x27;dark&#x27;?&#x27;dark&#x27;:&#x27;light&#x27;;state.tab=[&#x27;search&#x27;,&#x27;empty&#x27;].includes(id)?&#x27;search&#x27;:id===&#x27;saved&#x27;?&#x27;saved&#x27;:id===&#x27;settings&#x27;?&#x27;settings&#x27;:&#x27;reader&#x27;;if(id===&#x27;search&#x27;)state.query=&#x27;ban dau&#x27;;if(id===&#x27;empty&#x27;)state.query=&#x27;hoa hướng dương&#x27;;if(id===&#x27;saved&#x27;)state.saved=[...savedDefault];render();if(id===&#x27;picker&#x27;){picker={step:1,bookId:state.bookId,chapter:state.chapter,filter:&#x27;&#x27;};renderPicker();}if(id===&#x27;appearance&#x27;)showAppearance();}
+  root.NGOI_LOI_PROTOTYPE={state,preview,goTo,openVerse,render,showAppearance,renderPicker,closeSheet,data};
+  window.addEventListener(&#x27;openai:set_globals&#x27;,e=&gt;{const saved=e.detail?.globals?.widgetState;if(saved){applyHostState(saved);render();}});
+  render();
+  if(globalThis.Tweak){const edit={font:state.font,leading:1.78};const tweak=new Tweak({container:device,onChange:()=&gt;{setFont(edit.font);device.style.setProperty(&#x27;--nl-leading&#x27;,edit.leading);}});tweak.addSlider(edit,&#x27;font&#x27;,{label:&#x27;Cỡ chữ đọc&#x27;,min:16,max:30,step:1,unit:&#x27;px&#x27;});tweak.addSlider(edit,&#x27;leading&#x27;,{label:&#x27;Khoảng cách dòng&#x27;,min:1.5,max:2,step:.05});}
+})();
+&lt;/script&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+  let lastPointerWasTouch = false;
+  let pinnedByTouch = false;
+
+  const getTrigger = (event) =&gt; {
+    for (const target of event.composedPath()) {
+      if (target?.nodeType === Node.ELEMENT_NODE) {
+        const trigger = target.closest(&quot;[data-tooltip]&quot;);
+        if (trigger) return trigger;
+      }
+    }
+    return null;
+  };
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    pinnedByTouch = false;
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handlePointer = (event) =&gt; {
+    lastPointerWasTouch =
+      event.type === &quot;pointerdown&quot; &amp;&amp; event.pointerType === &quot;touch&quot;;
+  };
+  const handleTouchClick = (event) =&gt; {
+    const isTouch = event.pointerType === &quot;touch&quot; || lastPointerWasTouch;
+    lastPointerWasTouch = false;
+    if (!isTouch || event.detail === 0) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (
+      trigger == null ||
+      !trigger.isConnected ||
+      getContent(trigger).length === 0 ||
+      (pinnedByTouch &amp;&amp; activeTrigger === trigger)
+    ) {
+      if (pinnedByTouch) {
+        closeTooltip();
+      }
+      return;
+    }
+    openTooltip(trigger);
+    pinnedByTouch = activeTrigger === trigger;
+    window.setTimeout(() =&gt; {
+      if (activeTrigger === trigger &amp;&amp; !trigger.isConnected) {
+        closeTooltip(false);
+      }
+    }, 0);
+  };
+  const handleLeave = (event) =&gt; {
+    if (pinnedByTouch) {
+      return;
+    }
+    const trigger = getTrigger(event);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    lastPointerWasTouch = false;
+    const trigger = getTrigger(event);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handlers = {
+    pointerover: handlePointerOpen,
+    pointerdown: handlePointer,
+    pointercancel: handlePointer,
+    click: handleTouchClick,
+    pointerout: handleLeave,
+    focusin: handleFocusIn,
+    focusout: handleLeave,
+    keydown: handleKeyDown,
+    contextmenu: handleContextMenu,
+  };
+  const roots = new Map();
+  const handledEvents = new WeakSet();
+  const handleEvent = (event) =&gt; {
+    if (handledEvents.has(event)) return;
+    handledEvents.add(event);
+    handlers[event.type](event);
+  };
+  const discoverRoots = (node) =&gt; {
+    if (node.shadowRoot) listen(node.shadowRoot);
+    for (const element of node.querySelectorAll(&quot;*&quot;)) {
+      if (element.shadowRoot) listen(element.shadowRoot);
+    }
+  };
+  const listen = (root) =&gt; {
+    if (roots.has(root)) return;
+    for (const type of Object.keys(handlers)) root.addEventListener(type, handleEvent);
+    const observer = new window.MutationObserver((records) =&gt; {
+      for (const { addedNodes } of records) {
+        for (const node of addedNodes) {
+          if (node.nodeType === Node.ELEMENT_NODE) discoverRoots(node);
+        }
+      }
+      for (const [root, cleanup] of roots) {
+        if (root.host &amp;&amp; !root.host.isConnected) {
+          cleanup();
+          roots.delete(root);
+        }
+      }
+      if (activeTrigger &amp;&amp; !activeTrigger.isConnected) closeTooltip(false);
+    });
+    observer.observe(root, { childList: true, subtree: true });
+    roots.set(root, () =&gt; {
+      observer.disconnect();
+      for (const type of Object.keys(handlers)) root.removeEventListener(type, handleEvent);
+    });
+    discoverRoots(root);
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    lastPointerWasTouch = false;
+    for (const cleanup of roots.values()) cleanup();
+    roots.clear();
+    tooltip = null;
+  };
+
+  // Events between children of one shadow root never reach the document.
+  listen(document);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-tabs&quot;&gt;
+(() =&gt; {
+  const selector = &#x27;.nav[role=&quot;tablist&quot;] [role=&quot;tab&quot;]&#x27;;
+  const disabled = &#x27;:disabled,[aria-disabled=&quot;true&quot;]&#x27;;
+  const selectTab = (selected) =&gt; {
+    const panelId = selected.getAttribute(&quot;aria-controls&quot;);
+    for (const tab of selected.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;)) {
+      const active = tab === selected;
+      tab.classList.toggle(&quot;active&quot;, active);
+      tab.setAttribute(&quot;aria-selected&quot;, String(active));
+      const id = tab.getAttribute(&quot;aria-controls&quot;);
+      const panel = id &amp;&amp; document.getElementById(id);
+      if (panel != null) {
+        panel.hidden = id !== panelId;
+        if (!panel.hidden &amp;&amp; selected.id) {
+          panel.setAttribute(&quot;aria-labelledby&quot;, selected.id);
+        }
+      }
+    }
+  };
+  const interact = (event) =&gt; {
+    const tab = event.target?.closest?.(selector);
+    if (event.defaultPrevented || tab == null || tab.matches(disabled)) {
+      return;
+    }
+    if (event.type === &quot;click&quot;) {
+      selectTab(tab);
+      return;
+    }
+    const tabs = Array.from(
+      tab.closest(&#x27;[role=&quot;tablist&quot;]&#x27;).querySelectorAll(&#x27;[role=&quot;tab&quot;]&#x27;),
+    ).filter((candidate) =&gt; !candidate.matches(disabled));
+    const current = tabs.indexOf(tab);
+    let next;
+    if (event.key === &quot;ArrowRight&quot; || event.key === &quot;ArrowDown&quot;) {
+      next = (current + 1) % tabs.length;
+    } else if (event.key === &quot;ArrowLeft&quot; || event.key === &quot;ArrowUp&quot;) {
+      next = (current + tabs.length - 1) % tabs.length;
+    } else if (event.key === &quot;Home&quot;) {
+      next = 0;
+    } else if (event.key === &quot;End&quot;) {
+      next = tabs.length - 1;
+    } else {
+      return;
+    }
+    event.preventDefault();
+    tabs[next].focus();
+    selectTab(tabs[next]);
+  };
+
+  for (const list of document.querySelectorAll(&#x27;.nav[role=&quot;tablist&quot;]&#x27;)) {
+    const selected =
+      list.querySelector(&#x27;[role=&quot;tab&quot;][aria-selected=&quot;true&quot;]&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;].active&#x27;) ??
+      list.querySelector(&#x27;[role=&quot;tab&quot;]&#x27;);
+    if (selected != null) {
+      selectTab(selected);
+    }
+  }
+  document.addEventListener(&quot;click&quot;, interact);
+  document.addEventListener(&quot;keydown&quot;, interact);
+  window.addEventListener(&quot;pagehide&quot;, () =&gt; {
+    document.removeEventListener(&quot;click&quot;, interact);
+    document.removeEventListener(&quot;keydown&quot;, interact);
+  }, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-carousel&quot;&gt;
+  (() =&gt; {
+    for (const root of document.querySelectorAll(&quot;.viz-carousel&quot;)) {
+      const panels = Array.from(
+        root.querySelectorAll(&quot;:scope &gt; [data-variant]&quot;),
+      );
+      if (panels.length === 0) {
+        continue;
+      }
+      root.setAttribute(&quot;role&quot;, &quot;group&quot;);
+      panels.forEach((panel, index) =&gt; {
+        panel.hidden = index !== 0;
+        panel.setAttribute(&quot;role&quot;, &quot;group&quot;);
+        if (!panel.hasAttribute(&quot;aria-label&quot;)) {
+          panel.setAttribute(&quot;aria-label&quot;, panel.dataset.variant);
+        }
+      });
+      root.dataset.activeVariant = panels[0].dataset.variant;
+      if (panels.length === 1) {
+        continue;
+      }
+
+      const controls = document.createElement(&quot;div&quot;);
+      controls.className = &quot;viz-carousel-controls&quot;;
+      // Portable copy of the settings dropdown&#x27;s legacy glyph; no 14px icon-package preset matches it.
+      // https://github.com/openai/openai/blob/master/codex/codex-apps/webview/src/icons/chevron.svg
+      controls.innerHTML = `
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-previous cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;
+      &lt;details class=&quot;viz-carousel-picker&quot;&gt;
+        &lt;summary class=&quot;cursor-interaction&quot;&gt;
+          &lt;span class=&quot;viz-carousel-count tabular-nums&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;viz-carousel-name&quot;&gt;&lt;/span&gt;
+          &lt;svg class=&quot;viz-carousel-caret&quot; width=&quot;14&quot; height=&quot;14&quot; viewBox=&quot;0 0 20 21&quot; fill=&quot;none&quot; aria-hidden=&quot;true&quot; focusable=&quot;false&quot;&gt;
+            &lt;path d=&quot;M15.2793 7.71101C15.539 7.45131 15.961 7.45131 16.2207 7.71101C16.4804 7.97071 16.4804 8.39272 16.2207 8.65242L10.4707 14.4024C10.211 14.6621 9.78902 14.6621 9.52932 14.4024L3.77932 8.65242L3.69436 8.54792C3.52385 8.28979 3.55205 7.93828 3.77932 7.71101C4.00659 7.48374 4.3581 7.45554 4.61623 7.62605L4.72073 7.71101L10 12.9903L15.2793 7.71101Z&quot; fill=&quot;currentColor&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;0.6&quot; /&gt;
+          &lt;/svg&gt;
+        &lt;/summary&gt;
+        &lt;div class=&quot;viz-carousel-options&quot;&gt;&lt;/div&gt;
+      &lt;/details&gt;
+      &lt;button type=&quot;button&quot; class=&quot;viz-carousel-next cursor-interaction&quot;&gt;&lt;i data-lucide=&quot;chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;/button&gt;`;
+      const previous = controls.querySelector(&quot;.viz-carousel-previous&quot;);
+      const next = controls.querySelector(&quot;.viz-carousel-next&quot;);
+      const picker = controls.querySelector(&quot;.viz-carousel-picker&quot;);
+      const summary = picker.querySelector(&quot;summary&quot;);
+      const count = controls.querySelector(&quot;.viz-carousel-count&quot;);
+      const name = controls.querySelector(&quot;.viz-carousel-name&quot;);
+      const options = controls.querySelector(&quot;.viz-carousel-options&quot;);
+      const status = document.createElement(&quot;span&quot;);
+      status.className = &quot;sr-only&quot;;
+      status.setAttribute(&quot;role&quot;, &quot;status&quot;);
+      status.setAttribute(&quot;aria-live&quot;, &quot;polite&quot;);
+      status.setAttribute(&quot;aria-atomic&quot;, &quot;true&quot;);
+      previous.setAttribute(
+        &quot;aria-label&quot;,
+        root.dataset.previousLabel ?? &quot;Previous variant&quot;,
+      );
+      next.setAttribute(&quot;aria-label&quot;, root.dataset.nextLabel ?? &quot;Next variant&quot;);
+
+      let active = 0;
+      let mousePointerId = null;
+      let summaryPointerHandled = false;
+      summary.addEventListener(&quot;pointerdown&quot;, (event) =&gt; {
+        summaryPointerHandled =
+          event.pointerType === &quot;mouse&quot; &amp;&amp; event.button === 0 &amp;&amp; !event.ctrlKey;
+        if (!summaryPointerHandled) {
+          return;
+        }
+        event.preventDefault();
+        summary.focus({ preventScroll: true });
+        picker.open = !picker.open;
+        mousePointerId = picker.open ? event.pointerId : null;
+      });
+      summary.addEventListener(&quot;click&quot;, (event) =&gt; {
+        if (summaryPointerHandled &amp;&amp; event.detail &gt; 0) {
+          event.preventDefault();
+        }
+      });
+      const choices = panels.map((panel, index) =&gt; {
+        const choice = document.createElement(&quot;button&quot;);
+        choice.type = &quot;button&quot;;
+        choice.className = &quot;cursor-interaction&quot;;
+        choice.textContent = panel.dataset.variant;
+        choice.addEventListener(&quot;click&quot;, () =&gt; {
+          select(index);
+          summary.focus();
+        });
+        choice.addEventListener(&quot;pointerup&quot;, (event) =&gt; {
+          if (
+            picker.open &amp;&amp;
+            event.pointerType === &quot;mouse&quot; &amp;&amp;
+            event.button === 0 &amp;&amp;
+            event.pointerId === mousePointerId
+          ) {
+            choice.click();
+          }
+        });
+        options.appendChild(choice);
+        return choice;
+      });
+      const select = (index) =&gt; {
+        const changed = active !== index;
+        active = index;
+        panels.forEach((panel, position) =&gt; {
+          panel.hidden = position !== active;
+          choices[position].setAttribute(
+            &quot;aria-current&quot;,
+            String(position === active),
+          );
+        });
+        root.dataset.activeVariant = panels[active].dataset.variant;
+        count.textContent = `${active + 1} / ${panels.length}`;
+        name.textContent = panels[active].dataset.variant;
+        picker.open = false;
+        mousePointerId = null;
+        if (changed) {
+          status.textContent = `${count.textContent}: ${name.textContent}`;
+        }
+      };
+      previous.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + panels.length - 1) % panels.length),
+      );
+      next.addEventListener(&quot;click&quot;, () =&gt;
+        select((active + 1) % panels.length),
+      );
+      picker.addEventListener(&quot;keydown&quot;, (event) =&gt; {
+        if (event.key === &quot;Escape&quot; &amp;&amp; picker.open) {
+          event.preventDefault();
+          picker.open = false;
+          mousePointerId = null;
+          summary.focus();
+          return;
+        }
+        if (event.altKey || event.ctrlKey || event.metaKey) {
+          return;
+        }
+        const index = choices.indexOf(document.activeElement);
+        let nextIndex;
+        if (event.key === &quot;ArrowDown&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + 1) % choices.length;
+        } else if (event.key === &quot;ArrowUp&quot;) {
+          nextIndex = index &lt; 0 ? active : (index + choices.length - 1) % choices.length;
+        } else if (picker.open &amp;&amp; event.key === &quot;Home&quot;) {
+          nextIndex = 0;
+        } else if (picker.open &amp;&amp; event.key === &quot;End&quot;) {
+          nextIndex = choices.length - 1;
+        } else {
+          return;
+        }
+        event.preventDefault();
+        picker.open = true;
+        choices[nextIndex].focus();
+      });
+      picker.addEventListener(&quot;focusout&quot;, (event) =&gt; {
+        if (!picker.contains(event.relatedTarget)) {
+          picker.open = false;
+          mousePointerId = null;
+        }
+      });
+      const dismiss = (event) =&gt; {
+        if (!summary.contains(event.target)) {
+          mousePointerId = null;
+        }
+        if (!picker.contains(event.target)) {
+          picker.open = false;
+        }
+      };
+      const endPointerSelection = () =&gt; {
+        mousePointerId = null;
+      };
+      const sizePicker = () =&gt; {
+        root.style.setProperty(
+          &quot;--viz-carousel-picker-height&quot;,
+          `${picker.open ? options.offsetHeight : 0}px`,
+        );
+      };
+      picker.addEventListener(&quot;toggle&quot;, sizePicker);
+      window.addEventListener(&quot;resize&quot;, sizePicker);
+      document.addEventListener(&quot;pointerdown&quot;, dismiss);
+      document.addEventListener(&quot;pointerup&quot;, endPointerSelection);
+      document.addEventListener(&quot;pointercancel&quot;, endPointerSelection);
+      window.addEventListener(&quot;blur&quot;, endPointerSelection);
+      window.addEventListener(
+        &quot;pagehide&quot;,
+        () =&gt; {
+          document.removeEventListener(&quot;pointerdown&quot;, dismiss);
+          document.removeEventListener(&quot;pointerup&quot;, endPointerSelection);
+          document.removeEventListener(&quot;pointercancel&quot;, endPointerSelection);
+          window.removeEventListener(&quot;blur&quot;, endPointerSelection);
+          window.removeEventListener(&quot;resize&quot;, sizePicker);
+        },
+        { once: true },
+      );
+      root.append(controls, status);
+      select(0);
+    }
+  })();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+
+<script>(() => {
+  const frame = document.getElementById("codex-visualization");
+  if (!(frame instanceof HTMLIFrameElement)) {
+    return;
+  }
+  const isShare = document.documentElement.classList.contains(
+    "visualization-share-root",
+  );
+  let viewportHeight = globalThis.innerHeight;
+  let sizeFingerprint = null;
+  let sizeWriteTimeout;
+  let lastSize = null;
+  let pendingSize = null;
+  const storageKey = `codex:visualization-widget-state-v2:${JSON.stringify([
+    globalThis.location.pathname,
+    globalThis.location.search,
+  ])}`;
+  const sizeStorageKey = `${storageKey}:share-size-v1`;
+  const parseState = (serializedState) => {
+    if (
+      typeof serializedState !== "string" ||
+      new TextEncoder().encode(serializedState).length > 16 * 1024
+    ) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    /** @type {unknown} */
+    const state = JSON.parse(serializedState);
+    if (
+      state == null ||
+      typeof state !== "object" ||
+      Array.isArray(state) ||
+      ("imageIds" in state &&
+        (!Array.isArray(state.imageIds) || state.imageIds.length > 0))
+    ) {
+      throw new TypeError("Widget state must be a JSON object");
+    }
+    const storedState = { modelContent: null, privateContent: null, ...state };
+    const canonicalState = JSON.stringify(
+      storedState,
+      (_key, /** @type {unknown} */ value) => {
+        if (typeof value === "number" && !Number.isFinite(value)) {
+          throw new TypeError("Widget state must contain finite numbers");
+        }
+        return value;
+      },
+    );
+    if (new TextEncoder().encode(canonicalState).length > 16 * 1024) {
+      throw new TypeError(
+        "Widget state must be a JSON object of at most 16 KiB",
+      );
+    }
+    return storedState;
+  };
+  let storage = null;
+  let state = null;
+  try {
+    const localStorage = globalThis.localStorage;
+    const probeKey = `${storageKey}:probe`;
+    localStorage.setItem(probeKey, "1");
+    localStorage.removeItem(probeKey);
+    storage = localStorage;
+    const savedState = storage.getItem(storageKey);
+    if (savedState != null) {
+      try {
+        state = parseState(savedState);
+      } catch {
+        // Invalid saved state does not disable future writes.
+      }
+    }
+  } catch {
+    storage = null;
+  }
+  const persistSize = () => {
+    globalThis.clearTimeout(sizeWriteTimeout);
+    if (pendingSize == null) {
+      return;
+    }
+    try {
+      storage?.setItem(sizeStorageKey, pendingSize);
+    } catch {
+      // A denied or full cache must not affect the visualization.
+    }
+    pendingSize = null;
+  };
+  if (isShare) {
+    globalThis.addEventListener("pagehide", persistSize);
+  }
+  const initialGlobals = {
+    widgetState: state,
+    statePersistence: storage == null ? "none" : "local",
+  };
+
+  const channel = new MessageChannel();
+  channel.port1.addEventListener("message", (event) => {
+    const data = event.data;
+    if (typeof data !== "object" || data == null) {
+      return;
+    }
+    if (data.type === "widget-state-write") {
+      if (!Number.isSafeInteger(data.id) || data.id <= 0) {
+        return;
+      }
+      let ok = false;
+      try {
+        if (storage != null) {
+          const state = parseState(data.state);
+          storage.setItem(storageKey, JSON.stringify(state));
+          ok = true;
+        }
+      } catch {
+        // Storage denial, quota limits, and invalid state return a failed receipt.
+      }
+      channel.port1.postMessage({
+        type: "widget-state-result",
+        id: data.id,
+        ok,
+      });
+      return;
+    }
+    if (data.type === "height") {
+      const height = data.height;
+      if (
+        typeof height !== "number" ||
+        !Number.isFinite(height) ||
+        height < 0
+      ) {
+        return;
+      }
+      if (height <= 10_000) {
+        const width = isShare && storage != null ? frame.clientWidth : null;
+        frame.style.height = Math.ceil(height) + "px";
+        if (isShare && storage != null) {
+          const size = JSON.stringify({
+            fingerprint: sizeFingerprint,
+            width,
+            viewportHeight: globalThis.innerHeight,
+            dark: globalThis.matchMedia("(prefers-color-scheme: dark)").matches,
+            scale: globalThis.devicePixelRatio,
+            height: Math.ceil(height),
+          });
+          if (size !== lastSize) {
+            lastSize = size;
+            pendingSize = size;
+            globalThis.clearTimeout(sizeWriteTimeout);
+            sizeWriteTimeout = globalThis.setTimeout(persistSize, 100);
+          }
+        }
+      }
+      if (isShare) {
+        // Keep unusually tall content accessible without accepting an unbounded height.
+        if (height > 10_000 && Number.parseFloat(frame.style.height) === 0) {
+          frame.style.removeProperty("height");
+        }
+        frame.scrolling = height > 10_000 ? "auto" : "no";
+        document.documentElement.classList.add("visualization-share-ready");
+      }
+      return;
+    }
+    if (data.type === "scroll-to") {
+      const top = data.top;
+      if (
+        typeof top === "number" &&
+        Number.isFinite(top) &&
+        top >= 0 &&
+        globalThis.navigator.userActivation?.isActive === true
+      ) {
+        globalThis.scrollTo({
+          top: Math.ceil(
+            globalThis.scrollY + frame.getBoundingClientRect().top + top,
+          ),
+        });
+      }
+      return;
+    }
+    if (data.type === "open-external") {
+      const rawHref = data.href;
+      if (typeof rawHref !== "string") {
+        return;
+      }
+      let href;
+      try {
+        const url = new URL(rawHref, document.baseURI);
+        if (url.protocol !== "https:") {
+          return;
+        }
+        href = url.href;
+      } catch {
+        return;
+      }
+      if (globalThis.navigator.userActivation?.isActive === true) {
+        const anchor = document.createElement("a");
+        anchor.href = href;
+        anchor.rel = "noopener noreferrer";
+        anchor.target = "_blank";
+        document.body.appendChild(anchor);
+        anchor.click();
+        anchor.remove();
+      }
+      return;
+    }
+    if (data.type === "follow-up") {
+      const prompt = data.prompt;
+      if (
+        typeof prompt !== "string" ||
+        globalThis.navigator.userActivation?.isActive !== true
+      ) {
+        return;
+      }
+      const title = data.title;
+      globalThis.prompt(typeof title === "string" ? title : prompt, prompt);
+    }
+  });
+  channel.port1.start();
+  const srcdoc = frame.dataset.srcdoc;
+  if (srcdoc == null) {
+    return;
+  }
+  globalThis.addEventListener("resize", () => {
+    const height = Number.parseFloat(frame.style.height);
+    if (!isShare && (!Number.isFinite(height) || height <= viewportHeight)) {
+      frame.style.removeProperty("height");
+    }
+    viewportHeight = globalThis.innerHeight;
+    channel.port1.postMessage({ type: "measure" });
+  });
+  frame.addEventListener(
+    "load",
+    () => {
+      frame.contentWindow?.postMessage(
+        { type: "codex-visualization-initialize" },
+        "*",
+        [channel.port2],
+      );
+    },
+    { once: true },
+  );
+  // Match the trusted bootstrap element, not the same text in an authored title.
+  const frameHtml = srcdoc.replace(
+    '<script type="application/json" id="codex-visualization-widget-state">__CODEX_VISUALIZATION_WIDGET_STATE__<\/script>',
+    () =>
+      '<script type="application/json" id="codex-visualization-widget-state">' +
+      JSON.stringify(initialGlobals).replaceAll("<", "\\u003c") +
+      "<\/script>",
+  );
+  if (isShare && storage != null) {
+    // Fingerprint the rendered document, including restored widget state, without
+    // storing its content. This is a layout cache, not a security identity.
+    let hash = 5381;
+    for (let index = 0; index < frameHtml.length; index += 1) {
+      hash = (hash * 33 + frameHtml.charCodeAt(index)) % 4_294_967_296;
+    }
+    sizeFingerprint = hash.toString(36);
+    try {
+      const size = JSON.parse(storage.getItem(sizeStorageKey) ?? "null");
+      if (
+        size?.fingerprint === sizeFingerprint &&
+        size.width === frame.clientWidth &&
+        size.viewportHeight === globalThis.innerHeight &&
+        size.dark ===
+          globalThis.matchMedia("(prefers-color-scheme: dark)").matches &&
+        size.scale === globalThis.devicePixelRatio &&
+        typeof size.height === "number" &&
+        Number.isFinite(size.height) &&
+        size.height >= 0 &&
+        size.height <= 10_000
+      ) {
+        frame.style.height = size.height + "px";
+      }
+    } catch {
+      // Ignore missing or invalid cache entries and measure the live frame.
+    }
+  }
+  frame.srcdoc = frameHtml;
+  delete frame.dataset.srcdoc;
+})();
+</script>
+</body>
+</html>

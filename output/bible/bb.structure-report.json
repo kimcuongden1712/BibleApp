@@ -1,0 +1,1349 @@
+{
+  "status": "draft_requires_content_review",
+  "release_ready": false,
+  "generated_at_utc": "2026-10-24T15:28:55.954360+00:00",
+  "parser_version": "0.1.1",
+  "script_sha256": "f77b6795df34a53de0009c7a3e1cde253fd9ebd932a922c430c47d57cde2b757",
+  "source": {
+    "pages_file": "bb.pages.jsonl",
+    "pages_sha256": "2cb075fdececb152e58a430e7b8450a8a4645e10eae4e10feecea06e8c470763",
+    "page_count": 2422,
+    "source_pdf_sha256": "81c0c45531336d0693302433d520282a806c5cabffbfb2321619b3e04b5d52be"
+  },
+  "verification": {
+    "every_source_line_reconstructed_exactly": true,
+    "source_line_count_including_blank_lines": 66440,
+    "unique_chapter_ids": 1189,
+    "candidate_source_positions_valid": true
+  },
+  "summary": {
+    "books_observed": 66,
+    "chapter_headings_observed": 1189,
+    "verse_number_candidates": 31069,
+    "verified_verses": 0,
+    "chapters_with_candidate_sequence_issue": 40,
+    "hangul_pages": [
+      2391,
+      2397,
+      2398,
+      2401,
+      2405,
+      2409,
+      2411,
+      2416,
+      2418,
+      2420,
+      2422
+    ],
+    "all_nonblank_source_lines_accounted_for": true,
+    "line_accounting": {
+      "source_nonblank_lines": 63318,
+      "standalone_book_title_lines": 66,
+      "source_blank_lines": 3122,
+      "chapter_heading_lines": 1189,
+      "body_nonblank_lines": 62063,
+      "unassigned_nonblank_lines": 0
+    }
+  },
+  "book_summary": [
+    {
+      "name": "SÁNG THẾ KÝ",
+      "chapter_count": 50,
+      "first_page": 1,
+      "last_page": 96
+    },
+    {
+      "name": "XUẤT AI CẬP KÝ",
+      "chapter_count": 40,
+      "first_page": 96,
+      "last_page": 174
+    },
+    {
+      "name": "LÊ-VI KÝ",
+      "chapter_count": 27,
+      "first_page": 174,
+      "last_page": 227
+    },
+    {
+      "name": "DÂN SỐ KÝ",
+      "chapter_count": 36,
+      "first_page": 227,
+      "last_page": 303
+    },
+    {
+      "name": "PHỤC TRUYỀN LUẬT LỆ KÝ",
+      "chapter_count": 34,
+      "first_page": 303,
+      "last_page": 376
+    },
+    {
+      "name": "GIÔ-SUÊ",
+      "chapter_count": 24,
+      "first_page": 376,
+      "last_page": 419
+    },
+    {
+      "name": "CÁC QUAN XÉT",
+      "chapter_count": 21,
+      "first_page": 420,
+      "last_page": 464
+    },
+    {
+      "name": "RU-TƠ",
+      "chapter_count": 4,
+      "first_page": 465,
+      "last_page": 471
+    },
+    {
+      "name": "I SA-MU-ÊN",
+      "chapter_count": 31,
+      "first_page": 471,
+      "last_page": 529
+    },
+    {
+      "name": "II SA-MU-ÊN",
+      "chapter_count": 24,
+      "first_page": 530,
+      "last_page": 582
+    },
+    {
+      "name": "I CÁC VUA",
+      "chapter_count": 22,
+      "first_page": 583,
+      "last_page": 640
+    },
+    {
+      "name": "II CÁC VUA",
+      "chapter_count": 25,
+      "first_page": 641,
+      "last_page": 698
+    },
+    {
+      "name": "I SỬ KÝ",
+      "chapter_count": 29,
+      "first_page": 699,
+      "last_page": 753
+    },
+    {
+      "name": "II SỬ KÝ",
+      "chapter_count": 36,
+      "first_page": 754,
+      "last_page": 818
+    },
+    {
+      "name": "E-XƠ-RA",
+      "chapter_count": 10,
+      "first_page": 819,
+      "last_page": 837
+    },
+    {
+      "name": "NÊ-HÊ-MI",
+      "chapter_count": 13,
+      "first_page": 838,
+      "last_page": 866
+    },
+    {
+      "name": "Ê-XƠ-TÊ",
+      "chapter_count": 10,
+      "first_page": 867,
+      "last_page": 879
+    },
+    {
+      "name": "GIÓP",
+      "chapter_count": 42,
+      "first_page": 880,
+      "last_page": 965
+    },
+    {
+      "name": "THI THIÊN",
+      "chapter_count": 150,
+      "first_page": 966,
+      "last_page": 1198
+    },
+    {
+      "name": "CHÂM NGÔN",
+      "chapter_count": 31,
+      "first_page": 1199,
+      "last_page": 1271
+    },
+    {
+      "name": "TRUYỀN ĐẠO",
+      "chapter_count": 12,
+      "first_page": 1272,
+      "last_page": 1293
+    },
+    {
+      "name": "NHÃ CA",
+      "chapter_count": 8,
+      "first_page": 1294,
+      "last_page": 1309
+    },
+    {
+      "name": "Ê-SAI",
+      "chapter_count": 66,
+      "first_page": 1310,
+      "last_page": 1486
+    },
+    {
+      "name": "GIÊ-RÊ-MI",
+      "chapter_count": 52,
+      "first_page": 1486,
+      "last_page": 1635
+    },
+    {
+      "name": "CA THƯƠNG",
+      "chapter_count": 5,
+      "first_page": 1636,
+      "last_page": 1655
+    },
+    {
+      "name": "Ê-XÊ-CHI-ÊN",
+      "chapter_count": 48,
+      "first_page": 1656,
+      "last_page": 1751
+    },
+    {
+      "name": "ĐA-NI-ÊN",
+      "chapter_count": 12,
+      "first_page": 1752,
+      "last_page": 1781
+    },
+    {
+      "name": "Ô-SÊ",
+      "chapter_count": 14,
+      "first_page": 1782,
+      "last_page": 1810
+    },
+    {
+      "name": "GIÔ-ÊN",
+      "chapter_count": 3,
+      "first_page": 1810,
+      "last_page": 1820
+    },
+    {
+      "name": "A-MỐT",
+      "chapter_count": 9,
+      "first_page": 1820,
+      "last_page": 1839
+    },
+    {
+      "name": "ÁP-ĐIA",
+      "chapter_count": 1,
+      "first_page": 1840,
+      "last_page": 1842
+    },
+    {
+      "name": "GIÔ-NA",
+      "chapter_count": 4,
+      "first_page": 1843,
+      "last_page": 1846
+    },
+    {
+      "name": "MI-CHÊ",
+      "chapter_count": 7,
+      "first_page": 1847,
+      "last_page": 1864
+    },
+    {
+      "name": "NA-HUM",
+      "chapter_count": 3,
+      "first_page": 1865,
+      "last_page": 1872
+    },
+    {
+      "name": "HA-BA-CÚC",
+      "chapter_count": 3,
+      "first_page": 1873,
+      "last_page": 1880
+    },
+    {
+      "name": "SÔ-PHÔ-NI",
+      "chapter_count": 3,
+      "first_page": 1881,
+      "last_page": 1890
+    },
+    {
+      "name": "A-GHÊ",
+      "chapter_count": 2,
+      "first_page": 1890,
+      "last_page": 1892
+    },
+    {
+      "name": "XA-CHA-RI",
+      "chapter_count": 14,
+      "first_page": 1893,
+      "last_page": 1912
+    },
+    {
+      "name": "MA-LA-CHI",
+      "chapter_count": 4,
+      "first_page": 1913,
+      "last_page": 1918
+    },
+    {
+      "name": "MA-THI-Ơ",
+      "chapter_count": 28,
+      "first_page": 1919,
+      "last_page": 1982
+    },
+    {
+      "name": "MÁC",
+      "chapter_count": 16,
+      "first_page": 1983,
+      "last_page": 2023
+    },
+    {
+      "name": "LU-CA",
+      "chapter_count": 24,
+      "first_page": 2024,
+      "last_page": 2089
+    },
+    {
+      "name": "GIĂNG",
+      "chapter_count": 21,
+      "first_page": 2089,
+      "last_page": 2136
+    },
+    {
+      "name": "CÔNG VỤ CÁC SỨ ĐỒ",
+      "chapter_count": 28,
+      "first_page": 2136,
+      "last_page": 2195
+    },
+    {
+      "name": "RÔ-MA",
+      "chapter_count": 16,
+      "first_page": 2195,
+      "last_page": 2224
+    },
+    {
+      "name": "I CÔ-RINH-TÔ",
+      "chapter_count": 16,
+      "first_page": 2224,
+      "last_page": 2252
+    },
+    {
+      "name": "II CÔ-RINH-TÔ",
+      "chapter_count": 13,
+      "first_page": 2252,
+      "last_page": 2270
+    },
+    {
+      "name": "GA-LA-TI",
+      "chapter_count": 6,
+      "first_page": 2270,
+      "last_page": 2280
+    },
+    {
+      "name": "Ê-PHÊ-SÔ",
+      "chapter_count": 6,
+      "first_page": 2280,
+      "last_page": 2290
+    },
+    {
+      "name": "PHI-LÍP",
+      "chapter_count": 4,
+      "first_page": 2290,
+      "last_page": 2297
+    },
+    {
+      "name": "CÔ-LÔ-SE",
+      "chapter_count": 4,
+      "first_page": 2297,
+      "last_page": 2304
+    },
+    {
+      "name": "I TÊ-SA-LÔ-NI-CA",
+      "chapter_count": 5,
+      "first_page": 2304,
+      "last_page": 2310
+    },
+    {
+      "name": "II TÊ-SA-LÔ-NI-CA",
+      "chapter_count": 3,
+      "first_page": 2310,
+      "last_page": 2313
+    },
+    {
+      "name": "I TI-MÔ-THÊ",
+      "chapter_count": 6,
+      "first_page": 2313,
+      "last_page": 2321
+    },
+    {
+      "name": "II TI-MÔ-THÊ",
+      "chapter_count": 4,
+      "first_page": 2321,
+      "last_page": 2327
+    },
+    {
+      "name": "TÍT",
+      "chapter_count": 3,
+      "first_page": 2327,
+      "last_page": 2331
+    },
+    {
+      "name": "PHI-LÊ-MÔN",
+      "chapter_count": 1,
+      "first_page": 2331,
+      "last_page": 2333
+    },
+    {
+      "name": "HÊ-BƠ-RƠ",
+      "chapter_count": 13,
+      "first_page": 2333,
+      "last_page": 2355
+    },
+    {
+      "name": "GIA-CƠ",
+      "chapter_count": 5,
+      "first_page": 2355,
+      "last_page": 2362
+    },
+    {
+      "name": "I PHI-E-RƠ",
+      "chapter_count": 5,
+      "first_page": 2362,
+      "last_page": 2370
+    },
+    {
+      "name": "II PHI-E-RƠ",
+      "chapter_count": 3,
+      "first_page": 2370,
+      "last_page": 2375
+    },
+    {
+      "name": "I GIĂNG",
+      "chapter_count": 5,
+      "first_page": 2375,
+      "last_page": 2383
+    },
+    {
+      "name": "II GIĂNG",
+      "chapter_count": 1,
+      "first_page": 2383,
+      "last_page": 2384
+    },
+    {
+      "name": "III GIĂNG",
+      "chapter_count": 1,
+      "first_page": 2384,
+      "last_page": 2386
+    },
+    {
+      "name": "GIU-ĐE",
+      "chapter_count": 1,
+      "first_page": 2386,
+      "last_page": 2388
+    },
+    {
+      "name": "KHẢI HUYỀN",
+      "chapter_count": 22,
+      "first_page": 2388,
+      "last_page": 2422
+    }
+  ],
+  "exceptions": [
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "I TÊ-SA-LÔ-NI-CA",
+      "chapter": 5,
+      "page": 2308,
+      "line": 17,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 4,
+      "page": 2393,
+      "line": 24,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 5,
+      "page": 2394,
+      "line": 25,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 6,
+      "page": 2396,
+      "line": 1,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 7,
+      "page": 2397,
+      "line": 15,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 8,
+      "page": 2399,
+      "line": 1,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 9,
+      "page": 2400,
+      "line": 5,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 10,
+      "page": 2402,
+      "line": 1,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 11,
+      "page": 2403,
+      "line": 1,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 12,
+      "page": 2404,
+      "line": 21,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 13,
+      "page": 2406,
+      "line": 5,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 14,
+      "page": 2407,
+      "line": 19,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 15,
+      "page": 2409,
+      "line": 18,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 16,
+      "page": 2410,
+      "line": 13,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 17,
+      "page": 2412,
+      "line": 8,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 18,
+      "page": 2413,
+      "line": 22,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 19,
+      "page": 2416,
+      "line": 1,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 20,
+      "page": 2417,
+      "line": 24,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 21,
+      "page": 2419,
+      "line": 5,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "heading_without_colon",
+      "severity": "info",
+      "book": "KHẢI HUYỀN",
+      "chapter": 22,
+      "page": 2421,
+      "line": 10,
+      "action": "preserved_observed_source_variant"
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "XUẤT AI CẬP KÝ",
+      "chapter": 9,
+      "candidate_count": 34,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 31,
+          "observed": 32,
+          "page": 111,
+          "line": 16
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "XUẤT AI CẬP KÝ",
+      "chapter": 36,
+      "candidate_count": 39,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 16,
+          "observed": 13,
+          "page": 164,
+          "line": 4
+        },
+        {
+          "expected_after_previous_candidate": 14,
+          "observed": 16,
+          "page": 164,
+          "line": 5
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "DÂN SỐ KÝ",
+      "chapter": 5,
+      "candidate_count": 30,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 21,
+          "observed": 22,
+          "page": 238,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "PHỤC TRUYỀN LUẬT LỆ KÝ",
+      "chapter": 2,
+      "candidate_count": 35,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 10,
+          "observed": 11,
+          "page": 306,
+          "line": 21
+        },
+        {
+          "expected_after_previous_candidate": 20,
+          "observed": 21,
+          "page": 307,
+          "line": 8
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "PHỤC TRUYỀN LUẬT LỆ KÝ",
+      "chapter": 3,
+      "candidate_count": 27,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 9,
+          "observed": 10,
+          "page": 309,
+          "line": 3
+        },
+        {
+          "expected_after_previous_candidate": 11,
+          "observed": 12,
+          "page": 309,
+          "line": 8
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "PHỤC TRUYỀN LUẬT LỆ KÝ",
+      "chapter": 13,
+      "candidate_count": 17,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 17,
+          "observed": 18,
+          "page": 330,
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "CÁC QUAN XÉT",
+      "chapter": 20,
+      "candidate_count": 47,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 27,
+          "observed": 28,
+          "page": 461,
+          "line": 12
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "I SA-MU-ÊN",
+      "chapter": 9,
+      "candidate_count": 26,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 9,
+          "observed": 10,
+          "page": 485,
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "I CÁC VUA",
+      "chapter": 8,
+      "candidate_count": 65,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 42,
+          "observed": 43,
+          "page": 603,
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "I CÁC VUA",
+      "chapter": 9,
+      "candidate_count": 27,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 16,
+          "observed": 17,
+          "page": 606,
+          "line": 26
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "II CÁC VUA",
+      "chapter": 24,
+      "candidate_count": 21,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 18,
+          "observed": 3,
+          "page": 696,
+          "line": 7
+        },
+        {
+          "expected_after_previous_candidate": 4,
+          "observed": 18,
+          "page": 696,
+          "line": 8
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "II SỬ KÝ",
+      "chapter": 1,
+      "candidate_count": 16,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 4,
+          "observed": 5,
+          "page": 754,
+          "line": 14
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "II SỬ KÝ",
+      "chapter": 6,
+      "candidate_count": 41,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 13,
+          "observed": 14,
+          "page": 761,
+          "line": 5
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "II SỬ KÝ",
+      "chapter": 9,
+      "candidate_count": 31,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 10,
+          "observed": 11,
+          "page": 767,
+          "line": 21
+        },
+        {
+          "expected_after_previous_candidate": 14,
+          "observed": 666,
+          "page": 767,
+          "line": 27
+        },
+        {
+          "expected_after_previous_candidate": 667,
+          "observed": 14,
+          "page": 768,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "GIÓP",
+      "chapter": 15,
+      "candidate_count": 34,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 18,
+          "observed": 19,
+          "page": 907,
+          "line": 27
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "GIÓP",
+      "chapter": 39,
+      "candidate_count": 37,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 1,
+          "observed": 2,
+          "page": 956,
+          "line": 26
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "THI THIÊN",
+      "chapter": 105,
+      "candidate_count": 44,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 5,
+          "observed": 6,
+          "page": 1128,
+          "line": 12
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "MA-THI-Ơ",
+      "chapter": 17,
+      "candidate_count": 27,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 14,
+          "observed": 43,
+          "page": 1954,
+          "line": 2
+        },
+        {
+          "expected_after_previous_candidate": 44,
+          "observed": 14,
+          "page": 1954,
+          "line": 3
+        },
+        {
+          "expected_after_previous_candidate": 21,
+          "observed": 22,
+          "page": 1954,
+          "line": 16
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "MA-THI-Ơ",
+      "chapter": 18,
+      "candidate_count": 34,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 11,
+          "observed": 12,
+          "page": 1955,
+          "line": 22
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "MA-THI-Ơ",
+      "chapter": 23,
+      "candidate_count": 38,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 14,
+          "observed": 15,
+          "page": 1967,
+          "line": 7
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "MÁC",
+      "chapter": 7,
+      "candidate_count": 35,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 3,
+          "observed": 4,
+          "page": 1997,
+          "line": 17
+        },
+        {
+          "expected_after_previous_candidate": 16,
+          "observed": 17,
+          "page": 1998,
+          "line": 7
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "MÁC",
+      "chapter": 9,
+      "candidate_count": 49,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 14,
+          "observed": 43,
+          "page": 2002,
+          "line": 15
+        },
+        {
+          "expected_after_previous_candidate": 44,
+          "observed": 14,
+          "page": 2002,
+          "line": 16
+        },
+        {
+          "expected_after_previous_candidate": 44,
+          "observed": 45,
+          "page": 2004,
+          "line": 13
+        },
+        {
+          "expected_after_previous_candidate": 46,
+          "observed": 47,
+          "page": 2004,
+          "line": 15
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "MÁC",
+      "chapter": 11,
+      "candidate_count": 32,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 26,
+          "observed": 27,
+          "page": 2009,
+          "line": 20
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "MÁC",
+      "chapter": 15,
+      "candidate_count": 46,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 28,
+          "observed": 29,
+          "page": 2021,
+          "line": 4
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "LU-CA",
+      "chapter": 17,
+      "candidate_count": 36,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 36,
+          "observed": 37,
+          "page": 2070,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "LU-CA",
+      "chapter": 23,
+      "candidate_count": 55,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 17,
+          "observed": 18,
+          "page": 2084,
+          "line": 14
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "GIĂNG",
+      "chapter": 4,
+      "candidate_count": 52,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 2,
+          "observed": 3,
+          "page": 2095,
+          "line": 5
+        },
+        {
+          "expected_after_previous_candidate": 44,
+          "observed": 45,
+          "page": 2097,
+          "line": 1
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "GIĂNG",
+      "chapter": 5,
+      "candidate_count": 46,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 4,
+          "observed": 5,
+          "page": 2097,
+          "line": 21
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "CÔNG VỤ CÁC SỨ ĐỒ",
+      "chapter": 8,
+      "candidate_count": 39,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 37,
+          "observed": 38,
+          "page": 2153,
+          "line": 11
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "CÔNG VỤ CÁC SỨ ĐỒ",
+      "chapter": 15,
+      "candidate_count": 40,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 34,
+          "observed": 35,
+          "page": 2168,
+          "line": 2
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "CÔNG VỤ CÁC SỨ ĐỒ",
+      "chapter": 24,
+      "candidate_count": 26,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 7,
+          "observed": 8,
+          "page": 2185,
+          "line": 11
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "CÔNG VỤ CÁC SỨ ĐỒ",
+      "chapter": 28,
+      "candidate_count": 30,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 29,
+          "observed": 30,
+          "page": 2194,
+          "line": 4
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "I CÔ-RINH-TÔ",
+      "chapter": 7,
+      "candidate_count": 39,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 11,
+          "observed": 12,
+          "page": 2233,
+          "line": 18
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "PHI-LÍP",
+      "chapter": 3,
+      "candidate_count": 21,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 18,
+          "observed": 8,
+          "page": 2294,
+          "line": 25
+        },
+        {
+          "expected_after_previous_candidate": 9,
+          "observed": 19,
+          "page": 2294,
+          "line": 26
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "I TI-MÔ-THÊ",
+      "chapter": 5,
+      "candidate_count": 25,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 14,
+          "observed": 4,
+          "page": 2318,
+          "line": 2
+        },
+        {
+          "expected_after_previous_candidate": 5,
+          "observed": 15,
+          "page": 2318,
+          "line": 4
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "HÊ-BƠ-RƠ",
+      "chapter": 7,
+      "candidate_count": 27,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 19,
+          "observed": 20,
+          "page": 2342,
+          "line": 12
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "II PHI-E-RƠ",
+      "chapter": 2,
+      "candidate_count": 21,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 8,
+          "observed": 9,
+          "page": 2372,
+          "line": 3
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "KHẢI HUYỀN",
+      "chapter": 7,
+      "candidate_count": 18,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 4,
+          "observed": 12,
+          "page": 2397,
+          "line": 23
+        },
+        {
+          "expected_after_previous_candidate": 13,
+          "observed": 4,
+          "page": 2397,
+          "line": 24
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "KHẢI HUYỀN",
+      "chapter": 9,
+      "candidate_count": 22,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 4,
+          "observed": 5,
+          "page": 2400,
+          "line": 13
+        },
+        {
+          "expected_after_previous_candidate": 6,
+          "observed": 4,
+          "page": 2400,
+          "line": 14
+        }
+      ]
+    },
+    {
+      "type": "verse_candidate_sequence_requires_review",
+      "severity": "review",
+      "book": "KHẢI HUYỀN",
+      "chapter": 20,
+      "candidate_count": 14,
+      "transitions": [
+        {
+          "expected_after_previous_candidate": 5,
+          "observed": 6,
+          "page": 2418,
+          "line": 11
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Draft only: no full comparison with PDF and no verified translation identity.",
+    "Verse candidates record number positions, not verified verse text or verse counts.",
+    "Contiguous candidate numbers do not prove correct boundaries or completeness.",
+    "Section headings, explanatory material and footnotes remain in body blocks pending review.",
+    "Original wording, unusual spacing, hyphens, bullets and Korean text are not corrected or removed.",
+    "Source line and column references address extracted text; visual coordinates are not available.",
+    "No external canon, chapter count or verse count is used to add, remove or repair content."
+  ],
+  "files": {
+    "bb.structured.json": {
+      "size_bytes": 14045631,
+      "sha256": "bcf11c5bbecd509acc48fd2f17da41f59a6c34e6906db5f2f28bdf144f6c05cf"
+    },
+    "bb.reading.txt": {
+      "size_bytes": 5566733,
+      "sha256": "0fe4ba4597c8bf88435094b897bd7f98ae8bd0224229b533a9bb9437a8f8f27d"
+    }
+  }
+}

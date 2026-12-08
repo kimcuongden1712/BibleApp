@@ -1,0 +1,16 @@
+{
+  "status": "draft_for_owner_review_not_uploaded",
+  "locale": "vi",
+  "developer_name": "Dev7Jobs",
+  "title": "Ngôi lời: Bible Kinh Thánh",
+  "short_description": "Đọc Kinh Thánh tiếng Việt offline, tìm câu và lưu dấu trang trên thiết bị.",
+  "full_description": "Ngôi lời: Bible Kinh Thánh mang đến không gian đọc Kinh Thánh tiếng Việt trên điện thoại Android, với các thao tác đơn giản dành cho việc đọc và học cá nhân.\n\nĐỌC KHI KHÔNG CÓ MẠNG\nNội dung đi kèm bản cài để bạn đọc và tìm kiếm offline. Không cần tạo tài khoản để bắt đầu đọc.\n\nTÌM ĐOẠN KINH THÁNH\nChọn sách, chương và câu để mở đoạn cần đọc. Tìm theo địa chỉ hoặc những từ bạn nhớ; hỗ trợ tìm không dấu và ưu tiên kết quả có cụm từ liền nhau.\n\nLƯU DẤU TRANG VÀ ĐỌC TIẾP\nChạm vào câu để xem và lưu dấu trang. Vị trí đọc được lưu trên thiết bị để bạn tiếp tục khi quay lại.\n\nĐIỀU CHỈNH KHÔNG GIAN ĐỌC\nChọn cỡ chữ và giao diện sáng, tối hoặc theo hệ thống. Tên sách đi kèm mã viết tắt giúp bạn làm quen với cách tìm địa chỉ.\n\nDỮ LIỆU TRÊN THIẾT BỊ\nDấu trang, vị trí đọc, cài đặt và tối đa ba lịch sử tìm kiếm gần nhất được lưu cục bộ. Bạn có thể xóa dấu trang, vị trí đọc và lịch sử tìm kiếm trong Cài đặt. Dữ liệu không được đồng bộ giữa các thiết bị.\n\nLIÊN HỆ\nNếu muốn góp ý hoặc báo lỗi, bạn có thể tự gửi email đến anhtt.coder@gmail.com. Mục Góp ý trong app chỉ hiển thị địa chỉ liên hệ, không yêu cầu nhập nội dung hoặc email.\n\nNhà phát triển: Dev7Jobs.",
+  "support_email": "anhtt.coder@gmail.com",
+  "suggested_category": "Books & Reference",
+  "suggested_price": "free",
+  "target_audience": "18+",
+  "distribution_countries": ["VN"],
+  "privacy_policy_url": null,
+  "content_rights_approved": false,
+  "review_note": "Text describes intended verified release behavior. Review against actual AAB; no VIE1934 attribution until matching corpus is selected. No store publication authorization."
+}

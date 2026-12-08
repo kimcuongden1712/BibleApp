@@ -1,0 +1,59 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+Unable to initialize metrics, ensure C:\.android is writable, details: C:\.android\analytics.settings (指定されたパスが見つかりません。)
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:21:35: Unresolved reference 'util'.
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:23:13: Not enough information to infer type argument for 'K'.
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:23:63: Cannot infer type for this parameter. Specify it explicitly.
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:23:63: Not enough information to infer type argument for 'R'.
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:23:69: Unresolved reference 'load'.
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:25:99: Unresolved reference 'getProperty'.
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:25:139: No value passed for parameter 'name'.
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:26:34: Unresolved reference 'isEmpty'.
+e: file:///D:/2.Git/BibleApp/app/build.gradle.kts:26:123: Argument type mismatch: actual type is 'Any', but 'CharSequence' was expected.
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file 'D:\2.Git\BibleApp\app\build.gradle.kts' line: 21
+
+* What went wrong:
+Script compilation errors:
+
+  Line 21:         val feedbackConfig = java.util.Properties().apply {
+                                             ^ Unresolved reference 'util'.
+
+  Line 23:             if (configFile.exists()) configFile.inputStream().use { load(it) }
+                       ^ Not enough information to infer type argument for 'K'.
+
+  Line 23:             if (configFile.exists()) configFile.inputStream().use { load(it) }
+                                                                         ^ Cannot infer type for this parameter. Specify it explicitly.
+
+  Line 23:             if (configFile.exists()) configFile.inputStream().use { load(it) }
+                                                                         ^ Not enough information to infer type argument for 'R'.
+
+  Line 23:             if (configFile.exists()) configFile.inputStream().use { load(it) }
+                                                                               ^ Unresolved reference 'load'.
+
+  Line 25:         val feedbackEndpoint = providers.gradleProperty("feedbackEndpoint").orElse(feedbackConfig.getProperty("feedbackEndpoint", "")).get()
+                                                                                                             ^ Unresolved reference 'getProperty'.
+
+  Line 25:         val feedbackEndpoint = providers.gradleProperty("feedbackEndpoint").orElse(feedbackConfig.getProperty("feedbackEndpoint", "")).get()
+                                                                                                                                                     ^ No value passed for parameter 'name'.
+
+  Line 26:         require(feedbackEndpoint.isEmpty() || Regex("https://script\\.google\\.com/macros/s/[A-Za-z0-9_-]+/exec").matches(feedbackEndpoint))
+                                            ^ Unresolved reference 'isEmpty'.
+
+  Line 26:         require(feedbackEndpoint.isEmpty() || Regex("https://script\\.google\\.com/macros/s/[A-Za-z0-9_-]+/exec").matches(feedbackEndpoint))
+                                                                                                                                     ^ Argument type mismatch: actual type is 'Any', but 'CharSequence' was expected.
+
+9 errors
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 32s

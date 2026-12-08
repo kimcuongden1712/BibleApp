@@ -1,0 +1,62 @@
+{
+  "archive": "android-0.3.0-full.zip",
+  "archive_sha256": "5a9a4f81dd51de54229508f99156709cdf3ceb203c22d110c1709590d508987c",
+  "files": {
+    "reports/android/build.txt": {
+      "sha256": "cf2d9433a99af7783613413de271a5466217d4104b3d49f41f13d57ec8ea3bb1"
+    },
+    "reports/android/core/TEST-vn.ngoiloibible.core.BibleContentTest.xml": {
+      "sha256": "50cd6d7417ba30ba60efdef828817695791d94639e4e9d84c0cf008c962726ef"
+    },
+    "reports/android/core/TEST-vn.ngoiloibible.core.BibleSearchTest.xml": {
+      "sha256": "35a0da47bf37bede687efb7017f6ba524b89f491d5ec0d6e2c3c20662e2f7bec"
+    },
+    "reports/android/core/TEST-vn.ngoiloibible.core.SearchHighlightTest.xml": {
+      "sha256": "908c4a967c7405cbd3432a366d870399506fcccd3ce18f392ee85fe545233f97"
+    },
+    "reports/android/fixture-tests.txt": {
+      "sha256": "d6fd0b343d99069aca73aa183777a91e87ac3ee3e1002d41e513bcf2f3b733ab"
+    },
+    "reports/android/instrumentation.json": {
+      "sha256": "0538ad5856da0112c47ae4c32b8f3600780886b2c818def2e5458a09ec0e2ad7"
+    },
+    "reports/android/instrumentation.txt": {
+      "sha256": "69982c3cd44ac2446d1068e680c53974ad81d259e402e9edab6666d201eb1be9"
+    },
+    "reports/android/lint.xml": {
+      "sha256": "8015e0c26fd7cf2c849043b5d491016966547d438cb5563eb589c3b2804f7efe"
+    },
+    "reports/android/native-summary.json": {
+      "sha256": "46d22975989537ea577a16c928d506cc5d7c5bddc821563d388d936f090861b0"
+    },
+    "reports/android/release-guard.txt": {
+      "sha256": "28937608b15980f34bee922829e9562d5399b8c5013c7c923925e65478d36cbf"
+    },
+    "reports/android/screens/about.png": {
+      "sha256": "fab49ef5f31d3318ff853655750fa2ea2834490c56e23f91c3251d9fa592075f"
+    },
+    "reports/android/screens/current-chapter-picker.png": {
+      "sha256": "15ecece1e9e2999effda57543815f072e2263743e63f81094450da6a384c1f9d"
+    },
+    "reports/android/screens/last-chapter.png": {
+      "sha256": "55cca25bc9a8f1e84f66cb48ce34e54ecf2c45ae79ff2ea262b93038b48488c1"
+    },
+    "reports/android/screens/reader.png": {
+      "sha256": "0b5fbb24005587b7a1e0e50b4baaffffe3b5884b0847f1565b9d6531b47e0454"
+    },
+    "reports/android/screens/search-highlight.png": {
+      "sha256": "9aad293301ec5ca4d50e441d89042b17fdbebc6e8f3622b719cecd369c9c0185"
+    },
+    "reports/android/screens/settings-top.png": {
+      "sha256": "23a9ec90001d39a98bdf1d225046f6f96f242ee2611f7ad1e26d6f646525558d"
+    },
+    "reports/android/screens/settings.png": {
+      "sha256": "5f8a7e4dc03004f6fcc179b05143d7d05c517cae5b1a0d0748ab27eac0bf6e03"
+    },
+    "reports/android/screens/verse-popup.png": {
+      "sha256": "50895fc31f3ebb4771723df3f7139279068b3ed40305318dcde8c25dd64b09c6"
+    }
+  },
+  "version": "0.3.0-full",
+  "status": "Historical106PASSbeforefeedbacktransport"
+}

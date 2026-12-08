@@ -1,0 +1,285 @@
+{
+  "status": "passed_jvm_checks_android_not_run",
+  "cases": [
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.reference serialization preserves exact identity and rejects malformed values",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.footer handles a single available verse without an endless retry",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.range ending before its start rejects malformed source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.footer selection excludes the previous unit including aliases of a range",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.missing chapter and missing verse stay unresolved",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.navigation respects book transitions and total corpus boundaries",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.section headings retain their source position without changing verse text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.first reading reference follows canonical order not fixture insertion order",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.range labels resolve to one original unit while missing source labels remain absent",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.footer draws canonical source units without splitting ranged text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.overlapping source ranges reject ambiguous verse ownership",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.footer selection always pairs original text with its actual reference",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.section pointing to an absent verse rejects the invalid package",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.adjacent available chapter is returned and unavailable fixture chapter is not skipped",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.within verse heading outside text rejects malformed package",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.chapter belonging to a different book cannot be silently accepted",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.multiple within verse headings preserve exact text offsets",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.duplicate verse labels reject ambiguous identity",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.duplicate chapter references reject an invalid content package",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.font size outside supported reading range is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.reference names aliases and no accent forms open the same exact target",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.result order follows declared books chapters and verse labels",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.cached keyword views preserve ranged source text and return each unit once",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.invalid and out of fixture references never return a replacement verse",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.composed and decomposed Unicode have identical strict results",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.empty input is distinct from no matches",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.ambiguous initial exposes every candidate without guessing from fixture availability",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.Vietnamese accents and crossed d fold only when requested",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.colliding reviewed aliases require explicit book selection",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.tokens split on whitespace without silently splitting punctuation",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.reference inside a source range returns the original whole range and never fills a gap",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.all complete query tokens must occur in the same verse",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.injected reviewed aliases replace fixture assumptions",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.normalization never rewrites the displayed source text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.query regex metacharacters are literal not executable patterns",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.editing any payload field creates another request",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.accepted request can be followed by intentional identical new feedback",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.completing a different request does not discard pending retry",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.retry of unchanged draft retains ID including trimmed input",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.invalid message email and type are rejected before sending",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchEnhancementsTest.phrase promotion preserves AND matches and stable canonical order in each group",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchEnhancementsTest.history persists only three distinct completed searches newest first",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchEnhancementsTest.approved catalogue has 66 unique codes and resolves spaced codes and display labels",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchEnhancementsTest.repeated words and literal punctuation rank by the actual ordered phrase",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.duplicate query tokens do not create duplicate styles",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.accent-free and uppercase query marks original Vietnamese characters",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.reference search does not mark unrelated book and number words in verse text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.strict matching does not highlight a plain spelling for an accented word",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.strict NFC query maps back to decomposed display spelling",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.lowercase expansion maps to the single original display character",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.overlapping literal token matches merge without extending unrelated text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.whole-word boundaries reject partial words and include repeated matches",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.decomposed combining marks belong to the entire highlighted original word",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.combining-only query token does not create an empty highlight range",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.empty and punctuation-only queries have no text highlight",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.literal punctuation in a whitespace token is not split into separate words",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.offsets after supplementary Unicode use original UTF16 positions",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.context-sensitive lowercase retains whole-string engine matching",
+      "status": "PASS"
+    }
+  ],
+  "count": 58,
+  "source_sha256": {
+    "app/src/main/AndroidManifest.xml": "8e8ea1a15bf491c5b382ed9171f68d09ca83e7e27d89a4691e3443eab591136e",
+    "app/src/androidTest/java/vn/ngoiloibible/FeedbackFormTest.kt": "a533f1658956648542e8a52df38b5b0fc949fb891870a8c50310e680a611f320",
+    "app/src/androidTest/java/vn/ngoiloibible/FeedbackGatewayTest.kt": "91b1739c50278770b602addc084ccc54b172689774f049f7955ecc6e740772eb",
+    "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt": "6a784189e09bfc8b3bebd94a42a61c431ddadafcb9fe46b8a7f56daaca78ceb7",
+    "app/src/androidTest/java/vn/ngoiloibible/PrototypeParityTest.kt": "200faad96b7b545c408fb1ea0fb2ba824e7106d2faeaeac8935f529c5fffe8fc",
+    "app/src/androidTest/java/vn/ngoiloibible/ReaderInteractionTest.kt": "4298c3526f065a2f03d3350287aec5f2cf04ad70b31be26bf0a4754e3d381ac3",
+    "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt": "28dad0d263f7b1ace665eaaea7a9a7b11e2ea5561f15c1a0ab88c25c50e98c9e",
+    "app/src/androidTest/java/vn/ngoiloibible/SearchHighlightUiTest.kt": "90d785f2ded13a5cd32470e57f5c4aec995847c88b22546fcd1201acfbe00263",
+    "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt": "0b5df71c3c8ce5c1f38b2ab269baf8aeddd49b4772a5ede5b1eae4bfe3c51b55",
+    "app/src/debug/assets/bible_content.json": "37940adf7a7c1d7b951faec99047e65798bcafcd254fcb3951f08cb0bb7e7cbb",
+    "app/src/debug/assets/bible_content.manifest.json": "1f0f269c0fedc4d241e8f65913dfd04ec15a84cb91195a09dda22aabf112ee91",
+    "app/src/main/java/vn/ngoiloibible/AppState.kt": "98b1db7c1dd1ac91f7cf34046991e92d0ad555ae6b6e11b187cfb3dbafaf5ee3",
+    "app/src/main/java/vn/ngoiloibible/BibleViewModel.kt": "647de6f71c78fd7c4296fe6b7bdaeceb5b1ec50a0e5af9b257cd150a1b1065ec",
+    "app/src/main/java/vn/ngoiloibible/MainActivity.kt": "81bda84b557fbe6cade86263892897ede0662cbc3e03aaa0f7bae8a5950cf92e",
+    "app/src/main/java/vn/ngoiloibible/data/BibleContentLoader.kt": "0f2706fa3a66d61c5ad833b8a4d4825a37a681d114d9d27557b28b64e89e5227",
+    "app/src/main/java/vn/ngoiloibible/data/FeedbackGateway.kt": "5d3c066e244a30cb32186e1c83c8ab7391638835ae9b006d51f430935f3b49e2",
+    "app/src/main/java/vn/ngoiloibible/data/PersonalStateStore.kt": "15a41b5694141189ef19a88c5e4f26ec7c33740b3ecb09f7cbc30b52d9ad11d6",
+    "app/src/main/java/vn/ngoiloibible/data/SampleContentLoader.kt": "79134cfebfd58a7098dd2691f716bd78b49579eeb092752b6ae979992abf096c",
+    "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt": "adf95d899a4477673f8b969b3aedb50c764c0b3a7f6965ee72edf3253c3f7faf",
+    "app/src/main/java/vn/ngoiloibible/ui/ReaderScreen.kt": "b977a95abc5a66a2034ff903a4cfc2d6ee5049bb0b0a5983a153de93805aea7d",
+    "app/src/main/java/vn/ngoiloibible/ui/Screens.kt": "ec11cd575bb8d69603a4e4d4f608042a9816cf3a75d56544773801d25f7810da",
+    "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt": "dc2a3a105be1c4baec6a07be2137fb2f803a94b0323dacea5ee80c359336b677",
+    "app/src/main/java/vn/ngoiloibible/ui/Theme.kt": "4309566288aec2e69a08a0a634780eb488ca44542eb376acaf1370464fe53b53",
+    "app/src/main/res/drawable/ic_launcher_foreground.xml": "ebba255fa3dfd8f959657065a9617b6be45e9f602db9ab57355a81df5852973b",
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": "38520c67a78f3185f304d4256a2a44ba5c997c58588fd587dfbf254b97bb0eb3",
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml": "38520c67a78f3185f304d4256a2a44ba5c997c58588fd587dfbf254b97bb0eb3",
+    "app/src/main/res/values/launcher_colors.xml": "35dc18e3a058ee6c36237825a2765e71187dcb31acd3e26e2db238d9bbe7e9bb",
+    "app/src/main/res/values/styles.xml": "3c65989e1dbd4255a693eeb3fef68d45c862421bc9da06518efb819251e11809",
+    "app/src/main/res/xml/data_extraction_rules.xml": "cb029b35db0e976c087100424e16e14a6256b46962398887520e51508c3b5842",
+    "core/src/main/kotlin/vn/ngoiloibible/core/BibleModels.kt": "0bb1be114b7e967427b0f2153d666bad54949e5aecc9dc3a314c9f062ed5aa79",
+    "core/src/main/kotlin/vn/ngoiloibible/core/BibleSearch.kt": "3e98848484926df78f9b6d599c628c34d23cd0e451ad33635409c2a1352b4947",
+    "core/src/main/kotlin/vn/ngoiloibible/core/BookLabels.kt": "62fca9377a2c7fafeaac4bbab7bc3f770747ff487118b7223c81db7f85efae72",
+    "core/src/main/kotlin/vn/ngoiloibible/core/Feedback.kt": "9d0442f766aa4e3c44316774e7ac19ec4fe4206abb863ebd54f163b8c3a645ff",
+    "core/src/main/kotlin/vn/ngoiloibible/core/SearchHighlight.kt": "00c31ed4461a65089cfa6823962aa969ef04fa6d6c75dbe0e3f0633787012efc",
+    "core/src/main/kotlin/vn/ngoiloibible/core/SearchHistory.kt": "390cb31a6db086bf1a031eeacff54bdda184aed3a75f455108416cd0701f0424",
+    "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt": "8becdc3315a43a45ec926b8dd6a1f47ca8a6dab5e4b1e689153304acca67c96a",
+    "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt": "93695c48f25b35b4d7d7b9b153a8d099bd216b73670480e6f03f77ad14e2e620",
+    "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt": "aafa53e19626bf33509018c176737ca7c9c4072443a0aa60b70551db2c2f1d7e",
+    "core/src/test/kotlin/vn/ngoiloibible/core/SearchEnhancementsTest.kt": "22c68eca9c4a6693f0d742faa4dc00da7482ef6073c159b0ae4ed714510032e1",
+    "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt": "b1def6963ff66e81f6fd931b6a7c77adb2b9f1f9025cd462c948fb9e054d4798"
+  },
+  "android_build": "NOT_RUN",
+  "android_tests": "NOT_RUN",
+  "apk_created": false,
+  "source": "PO D-23/CHG-010",
+  "scope": "Core catalogue/aliases/history-cap/ranking;not Android persistence/IME/UI execution"
+}

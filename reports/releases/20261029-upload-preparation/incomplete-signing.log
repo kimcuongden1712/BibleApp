@@ -1,0 +1,21 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.1.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :app
+Unable to initialize metrics, ensure C:\.android is writable, details: C:\.android\analytics.settings (指定されたパスが見つかりません。)
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file 'D:\2.Git\BibleApp\app\build.gradle.kts' line: 14
+
+* What went wrong:
+Upload signing requires all four BIBLEAPP_UPLOAD_* environment variables; see release signing guide
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to generate a Build Scan (Powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 28s

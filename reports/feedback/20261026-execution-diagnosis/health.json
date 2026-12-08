@@ -1,0 +1,11 @@
+{
+  "method": "GET",
+  "email_sent": false,
+  "checked_at_utc": "2026-10-26T10:54:41.672240+00:00",
+  "endpoint": "https://script.google.com/macros/s/AKfycbwO8fX1pBpAtTQFql4c5tHq-moYlM9VNPTer4BE_5CK2K8VNvtKUjinMteoU-EqhwOMWw/exec",
+  "status": "unexpected_or_disabled",
+  "http_status": 200,
+  "response_host": "script.googleusercontent.com",
+  "service": "ngoi-loi-feedback",
+  "enabled": false
+}

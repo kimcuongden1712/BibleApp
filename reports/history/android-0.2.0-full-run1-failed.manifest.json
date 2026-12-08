@@ -1,0 +1,10 @@
+{
+  "archive": "android-0.2.0-full-run1-failed.zip",
+  "archive_sha256": "b2df400035d252b87814dfcf91b47d56ccbbc674810ca9f282275f78333359d7",
+  "files": {
+    "reports/android/instrumentation.json": "e1d1870df30e10c9ec8d3ca7539f7610ed363921da459b73ea57efb96a38cca8",
+    "reports/android/instrumentation.txt": "bd053534f22a5cb1cbc468c4e1c93c8706f369a8023494c9dc248f47a6262840",
+    "reports/android/build.txt": "2a33c30692683e6a34e6f492e396ef49975ab6431b167892d43b6855a2286eb3"
+  },
+  "result": "12PASS,1FAIL; UI tests shared persisted reading position; test isolation corrected before rerun. No corpus content removed to satisfy assertion."
+}

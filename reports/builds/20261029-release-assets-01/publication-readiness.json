@@ -1,0 +1,16 @@
+{
+  "status": "BLOCKED",
+  "blockers": [
+    "content_license_verified",
+    "content_review_approved",
+    "external_mail_retention_approved",
+    "production_package_confirmed_in_console",
+    "upload_signing_configured",
+    "release_acceptance_passed",
+    "public_policy_url"
+  ],
+  "source_permissions": [],
+  "source_internet_permission_absent": true,
+  "readiness_sha256": "db9c19f0fa0bf8bc08c036e559d30a8ed3a775bbc32fdf7b17c515b45fb54325",
+  "scope": "Static preparation only; JSON flags are not proof of rights, test results, signing or Console acceptance."
+}

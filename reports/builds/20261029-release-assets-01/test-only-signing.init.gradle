@@ -1,0 +1,8 @@
+// Test-only signing override: same release code/R8, local debug signer, never upload.
+allprojects { p ->
+    p.plugins.withId('com.android.application') {
+        p.extensions.getByName('androidComponents').finalizeDsl { extension ->
+            extension.buildTypes.getByName('release').signingConfig = extension.signingConfigs.getByName('debug')
+        }
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "files": {
+    "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt": "a705b38cd001fd1e34790e91eeb5efd4c1477e5bb6fb25512da62c02871d1b49",
+    "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt": "5fc7391816a381b982a93a33f202d7b04a16e1ef5030e405a97105c62cf118d2",
+    "docs/releases/1.0.0/readiness.json": "8c3dbddd4ea8d42e92b033891f316d86c97950f2ef09c5db6e69410d017bd013",
+    "docs/06-quality/pending-source-changes.json": "24b9b6b3aec311c5dc2bd0255e8c88709558f344fb0d42aea153932ba939b362",
+    "scripts/docs/validate_baseline.py": "30c3cc8cd3fdd92d5462dbb4dd31e423ae1158c390db055ffca855f1629993ad",
+    "docs/README.md": "552fd93860abd923e2fa60610a014472c5f8bbd14b4458f1e5df01c90da98579",
+    "docs/00-governance/agent-handover.md": "2c1210046e3fd1e04e9750febcf49b7a7bc5448abc7ee22d96ced574ac8ee62c",
+    "docs/00-governance/baseline.md": "d49a66e1c7813d024599aa3c36c9418e85eb9025fae295ad6541578f2ae8eb2c",
+    "docs/releases/1.0.0/README.md": "5c7343841962d2047217e716f3987d182ccadc19251acdb42254824b6533f7c1",
+    "docs/01-product/research-and-decisions.md": "7ffe9376269b5159b43aed28a23ac525085e48426056e5708ccc8a878c869a6c",
+    "docs/07-feedback/feedback-and-changes.md": "b562da3a64fd5f7ddd833c4d5dbf678ec91c9000cd436c52b2ecf9c753fb55a8"
+  },
+  "archive": "before.zip",
+  "archive_sha256": "da687f64890c301c372e613891d471473828381f23056b6dfd862fa0e2fa4284"
+}

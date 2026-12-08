@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "viewport": 390,
+      "scroll": 390,
+      "headings": 8,
+      "draft": true,
+      "hasInputs": false
+    },
+    {
+      "viewport": 1280,
+      "scroll": 1280,
+      "headings": 8,
+      "draft": true,
+      "hasInputs": false
+    }
+  ],
+  "externalRequests": 0,
+  "scope": "Local draft visual/layout verification; no hosting or public URL"
+}

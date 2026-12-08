@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.ngoiloibible.core.BibleContentTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2026-10-26T02:41:01.118Z" hostname="AT89_DESK" time="0.098">
+  <properties/>
+  <testcase name="reference serialization preserves exact identity and rejects malformed values" classname="vn.ngoiloibible.core.BibleContentTest" time="0.049"/>
+  <testcase name="footer handles a single available verse without an endless retry" classname="vn.ngoiloibible.core.BibleContentTest" time="0.004"/>
+  <testcase name="range ending before its start rejects malformed source metadata" classname="vn.ngoiloibible.core.BibleContentTest" time="0.002"/>
+  <testcase name="footer selection excludes the previous unit including aliases of a range" classname="vn.ngoiloibible.core.BibleContentTest" time="0.001"/>
+  <testcase name="missing chapter and missing verse stay unresolved" classname="vn.ngoiloibible.core.BibleContentTest" time="0.001"/>
+  <testcase name="navigation respects book transitions and total corpus boundaries" classname="vn.ngoiloibible.core.BibleContentTest" time="0.003"/>
+  <testcase name="section headings retain their source position without changing verse text" classname="vn.ngoiloibible.core.BibleContentTest" time="0.018"/>
+  <testcase name="first reading reference follows canonical order not fixture insertion order" classname="vn.ngoiloibible.core.BibleContentTest" time="0.0"/>
+  <testcase name="range labels resolve to one original unit while missing source labels remain absent" classname="vn.ngoiloibible.core.BibleContentTest" time="0.003"/>
+  <testcase name="footer draws canonical source units without splitting ranged text" classname="vn.ngoiloibible.core.BibleContentTest" time="0.01"/>
+  <testcase name="overlapping source ranges reject ambiguous verse ownership" classname="vn.ngoiloibible.core.BibleContentTest" time="0.0"/>
+  <testcase name="footer selection always pairs original text with its actual reference" classname="vn.ngoiloibible.core.BibleContentTest" time="0.001"/>
+  <testcase name="section pointing to an absent verse rejects the invalid package" classname="vn.ngoiloibible.core.BibleContentTest" time="0.001"/>
+  <testcase name="adjacent available chapter is returned and unavailable fixture chapter is not skipped" classname="vn.ngoiloibible.core.BibleContentTest" time="0.0"/>
+  <testcase name="chapter belonging to a different book cannot be silently accepted" classname="vn.ngoiloibible.core.BibleContentTest" time="0.001"/>
+  <testcase name="duplicate verse labels reject ambiguous identity" classname="vn.ngoiloibible.core.BibleContentTest" time="0.0"/>
+  <testcase name="duplicate chapter references reject an invalid content package" classname="vn.ngoiloibible.core.BibleContentTest" time="0.001"/>
+  <testcase name="font size outside supported reading range is rejected" classname="vn.ngoiloibible.core.BibleContentTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

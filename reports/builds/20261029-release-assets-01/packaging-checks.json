@@ -1,0 +1,299 @@
+{
+  "status": "PASS",
+  "artifacts": [
+    {
+      "artifact": "artifacts/android/release-candidate/20261029-release-assets-01/Ngôi lời-release-unsigned.aab",
+      "sha256": "4f5dfcb3d5765391fb844359f1f20e5097a7b86d4173850cb3f2853da3c0a750",
+      "bytes": 5442953,
+      "content_sha256": "37940adf7a7c1d7b951faec99047e65798bcafcd254fcb3951f08cb0bb7e7cbb",
+      "content_matches_debug": true,
+      "manifest_purpose": "release_candidate_full_corpus",
+      "release_ready": false,
+      "content_edition": "bb-full-81c0c4553133-v1",
+      "unsigned_archive": true
+    },
+    {
+      "artifact": "artifacts/android/release-candidate/20261029-release-assets-01/Ngôi lời-release-unsigned.apk",
+      "sha256": "3322d5a21fabafa90527638e35632d19b1d402a6c7d561f363b131a6778468a3",
+      "bytes": 3560531,
+      "content_sha256": "37940adf7a7c1d7b951faec99047e65798bcafcd254fcb3951f08cb0bb7e7cbb",
+      "content_matches_debug": true,
+      "manifest_purpose": "release_candidate_full_corpus",
+      "release_ready": false,
+      "content_edition": "bb-full-81c0c4553133-v1",
+      "unsigned_archive": true
+    }
+  ],
+  "release_apk_not_debuggable": true,
+  "release_apk_no_internet": true,
+  "release_apk_no_preview_activity": true,
+  "zipalign_16kb": true,
+  "core_tests": [
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.reference serialization preserves exact identity and rejects malformed values",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.footer handles a single available verse without an endless retry",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.range ending before its start rejects malformed source metadata",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.footer selection excludes the previous unit including aliases of a range",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.missing chapter and missing verse stay unresolved",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.navigation respects book transitions and total corpus boundaries",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.section headings retain their source position without changing verse text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.first reading reference follows canonical order not fixture insertion order",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.range labels resolve to one original unit while missing source labels remain absent",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.footer draws canonical source units without splitting ranged text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.overlapping source ranges reject ambiguous verse ownership",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.footer selection always pairs original text with its actual reference",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.section pointing to an absent verse rejects the invalid package",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.adjacent available chapter is returned and unavailable fixture chapter is not skipped",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.within verse heading outside text rejects malformed package",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.chapter belonging to a different book cannot be silently accepted",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.multiple within verse headings preserve exact text offsets",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.duplicate verse labels reject ambiguous identity",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.duplicate chapter references reject an invalid content package",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleContentTest.font size outside supported reading range is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.reference names aliases and no accent forms open the same exact target",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.result order follows declared books chapters and verse labels",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.cached keyword views preserve ranged source text and return each unit once",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.invalid and out of fixture references never return a replacement verse",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.composed and decomposed Unicode have identical strict results",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.empty input is distinct from no matches",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.ambiguous initial exposes every candidate without guessing from fixture availability",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.Vietnamese accents and crossed d fold only when requested",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.colliding reviewed aliases require explicit book selection",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.tokens split on whitespace without silently splitting punctuation",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.reference inside a source range returns the original whole range and never fills a gap",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.all complete query tokens must occur in the same verse",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.injected reviewed aliases replace fixture assumptions",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.normalization never rewrites the displayed source text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.BibleSearchTest.query regex metacharacters are literal not executable patterns",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.ContentPackageContractTest.unknown schema variant and asset names fail",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.ContentPackageContractTest.source and edition cannot silently change personal state identity",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.ContentPackageContractTest.corrupt asset is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.ContentPackageContractTest.readiness and status cannot be relabelled approved",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.ContentPackageContractTest.debug and release candidate retain the same edition without publication approval",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.ContentPackageContractTest.debug and release manifests cannot be interchanged",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.email is mandatory and invalid addresses never become pending requests",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.editing any payload field creates another request",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.accepted request can be followed by intentional identical new feedback",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.completing a different request does not discard pending retry",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.retry of unchanged draft retains ID including trimmed input",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.FeedbackTest.invalid message email and type are rejected before sending",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchEnhancementsTest.phrase promotion preserves AND matches and stable canonical order in each group",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchEnhancementsTest.history persists only three distinct completed searches newest first",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchEnhancementsTest.approved catalogue has 66 unique codes and resolves spaced codes and display labels",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchEnhancementsTest.repeated words and literal punctuation rank by the actual ordered phrase",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.duplicate query tokens do not create duplicate styles",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.accent-free and uppercase query marks original Vietnamese characters",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.reference search does not mark unrelated book and number words in verse text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.strict matching does not highlight a plain spelling for an accented word",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.strict NFC query maps back to decomposed display spelling",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.lowercase expansion maps to the single original display character",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.overlapping literal token matches merge without extending unrelated text",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.whole-word boundaries reject partial words and include repeated matches",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.decomposed combining marks belong to the entire highlighted original word",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.combining-only query token does not create an empty highlight range",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.empty and punctuation-only queries have no text highlight",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.literal punctuation in a whitespace token is not split into separate words",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.offsets after supplementary Unicode use original UTF16 positions",
+      "status": "PASS"
+    },
+    {
+      "name": "vn.ngoiloibible.core.SearchHighlightTest.context-sensitive lowercase retains whole-string engine matching",
+      "status": "PASS"
+    }
+  ],
+  "staging_tests": 3,
+  "limits": [
+    "Local unsigned artifacts;no upload signing",
+    "Not content rights/proofreading approval",
+    "APK static alignment does not replace16KB runtime"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "date": "2026-10-29",
+  "status": "PUBLIC_PAGE_UPDATED_OBSERVED",
+  "url": "https://sites.google.com/view/dev7jobs-ngoi-loi/home",
+  "method": "IAB accessibility tree including nested Google Sites embed",
+  "checks": {
+    "effective_date_2026_10_29": true,
+    "updated_date_2026_10_29": true,
+    "support_mail_retention_max_12_months_from_receipt": true,
+    "deletion_contact_anhtt_coder_gmail_com": true,
+    "previous_draft_placeholders_absent": true,
+    "sign_in_prompt_absent": true
+  },
+  "limitations": [
+    "Not an incognito or worldwide availability test",
+    "Does not verify signed AAB, Play Console acceptance or Bible content rights"
+  ],
+  "website_modified_by_agent": false
+}

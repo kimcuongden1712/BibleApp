@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "variant": "release",
+  "package": "vn.ngoiloibible.app",
+  "version_name": "0.1.0",
+  "version_code": 5,
+  "signing": "TEST ONLY local debug signer via preserved init override;not upload key",
+  "apk": "reports/builds/20261029-release-assets-01/DO_NOT_UPLOAD-release-smoke.apk",
+  "apk_sha256": "ec044a4277f62598582639053a5392572d3bb33cea15b95f96a6a11cc04b57ae",
+  "emulator": "emulator-5580",
+  "api": "35",
+  "airplane": true,
+  "installed_before": false,
+  "install": "Performing Streamed Install\nSuccess",
+  "start": "Starting: Intent { cmp=vn.ngoiloibible.app/vn.ngoiloibible.MainActivity }\nStatus: ok\nLaunchState: COLD\nActivity: vn.ngoiloibible.app/vn.ngoiloibible.MainActivity\nTotalTime: 1548\nWaitTime: 1557\nComplete",
+  "assertions": [
+    "nondebuggable release APK",
+    "no INTERNET",
+    "no PreviewActivity",
+    "reader and actual first verse visible offline after R8"
+  ],
+  "limits": [
+    "Smoke only,not all release acceptance",
+    "Not the unsigned AAB artifact or Play-generated splits",
+    "No rights/public approval or upload"
+  ]
+}

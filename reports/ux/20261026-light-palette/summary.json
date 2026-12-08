@@ -1,0 +1,237 @@
+{
+  "status": "passed_static_palette_comparison",
+  "source": "PO D-25/CHG-012;light UI matches current prototype",
+  "prototype_filename": "ngoi-loi-prototype.html",
+  "prototype_sha256": "94548deee2f09354ae76ffe4ba360d3aa5fa08022fb5f08dde89f587e6b640fe",
+  "prototype_variables": {
+    "paper": "#F7F4ED",
+    "surface": "#FFFEF9",
+    "ink": "#233A32",
+    "muted": "#5C6B62",
+    "green": "#1F4B3E",
+    "on-green": "#FFFEF9",
+    "soft": "#E2EBDF",
+    "line": "#DCDDD3",
+    "error": "#9E342B"
+  },
+  "material_role_checks": [
+    {
+      "role": "background",
+      "prototype_variable": "paper",
+      "expected": "#F7F4ED",
+      "actual": "#F7F4ED",
+      "passed": true
+    },
+    {
+      "role": "onBackground",
+      "prototype_variable": "ink",
+      "expected": "#233A32",
+      "actual": "#233A32",
+      "passed": true
+    },
+    {
+      "role": "surface",
+      "prototype_variable": "surface",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "onSurface",
+      "prototype_variable": "ink",
+      "expected": "#233A32",
+      "actual": "#233A32",
+      "passed": true
+    },
+    {
+      "role": "primary",
+      "prototype_variable": "green",
+      "expected": "#1F4B3E",
+      "actual": "#1F4B3E",
+      "passed": true
+    },
+    {
+      "role": "onPrimary",
+      "prototype_variable": "on-green",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "primaryContainer",
+      "prototype_variable": "soft",
+      "expected": "#E2EBDF",
+      "actual": "#E2EBDF",
+      "passed": true
+    },
+    {
+      "role": "onPrimaryContainer",
+      "prototype_variable": "green",
+      "expected": "#1F4B3E",
+      "actual": "#1F4B3E",
+      "passed": true
+    },
+    {
+      "role": "outline",
+      "prototype_variable": "line",
+      "expected": "#DCDDD3",
+      "actual": "#DCDDD3",
+      "passed": true
+    },
+    {
+      "role": "outlineVariant",
+      "prototype_variable": "line",
+      "expected": "#DCDDD3",
+      "actual": "#DCDDD3",
+      "passed": true
+    },
+    {
+      "role": "onSurfaceVariant",
+      "prototype_variable": "muted",
+      "expected": "#5C6B62",
+      "actual": "#5C6B62",
+      "passed": true
+    },
+    {
+      "role": "error",
+      "prototype_variable": "error",
+      "expected": "#9E342B",
+      "actual": "#9E342B",
+      "passed": true
+    },
+    {
+      "role": "tertiary",
+      "prototype_variable": "green",
+      "expected": "#1F4B3E",
+      "actual": "#1F4B3E",
+      "passed": true
+    },
+    {
+      "role": "tertiaryContainer",
+      "prototype_variable": "soft",
+      "expected": "#E2EBDF",
+      "actual": "#E2EBDF",
+      "passed": true
+    },
+    {
+      "role": "inverseSurface",
+      "prototype_variable": "green",
+      "expected": "#1F4B3E",
+      "actual": "#1F4B3E",
+      "passed": true
+    },
+    {
+      "role": "inverseOnSurface",
+      "prototype_variable": "surface",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "surfaceBright",
+      "prototype_variable": "surface",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "surfaceContainer",
+      "prototype_variable": "surface",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "surfaceContainerHigh",
+      "prototype_variable": "surface",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "surfaceContainerLowest",
+      "prototype_variable": "surface",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "surfaceContainerLow",
+      "prototype_variable": "surface",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "surfaceContainerHighest",
+      "prototype_variable": "soft",
+      "expected": "#E2EBDF",
+      "actual": "#E2EBDF",
+      "passed": true
+    },
+    {
+      "role": "surfaceTint",
+      "prototype_variable": "surface",
+      "expected": "#FFFEF9",
+      "actual": "#FFFEF9",
+      "passed": true
+    },
+    {
+      "role": "surfaceDim",
+      "prototype_variable": "paper",
+      "expected": "#F7F4ED",
+      "actual": "#F7F4ED",
+      "passed": true
+    }
+  ],
+  "night_color_scheme_unchanged": true,
+  "source_sha256": {
+    "app/src/main/AndroidManifest.xml": "8e8ea1a15bf491c5b382ed9171f68d09ca83e7e27d89a4691e3443eab591136e",
+    "app/src/androidTest/java/vn/ngoiloibible/FeedbackFormTest.kt": "ecadfaf1d1099ee1ceb2d4a9acf469a649eb4c7b752912802250c4a3f837745f",
+    "app/src/androidTest/java/vn/ngoiloibible/FeedbackGatewayTest.kt": "35e54e759edbb00b50fc7696226151ac1b4a961f36cc3aaa6420a19a3457b349",
+    "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt": "8c9b38add1c93e0eb4dbded9c5ab3c711ae9565e0d039c1c321c4f735bafbb44",
+    "app/src/androidTest/java/vn/ngoiloibible/PrototypeParityTest.kt": "62905b5622bff13005068d4958d5852dd5d3361b6fe5e4c300ece4a8435cf4a5",
+    "app/src/androidTest/java/vn/ngoiloibible/ReaderInteractionTest.kt": "4298c3526f065a2f03d3350287aec5f2cf04ad70b31be26bf0a4754e3d381ac3",
+    "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt": "28dad0d263f7b1ace665eaaea7a9a7b11e2ea5561f15c1a0ab88c25c50e98c9e",
+    "app/src/androidTest/java/vn/ngoiloibible/SearchHighlightUiTest.kt": "90d785f2ded13a5cd32470e57f5c4aec995847c88b22546fcd1201acfbe00263",
+    "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt": "0b5df71c3c8ce5c1f38b2ab269baf8aeddd49b4772a5ede5b1eae4bfe3c51b55",
+    "app/src/debug/assets/bible_content.json": "37940adf7a7c1d7b951faec99047e65798bcafcd254fcb3951f08cb0bb7e7cbb",
+    "app/src/debug/assets/bible_content.manifest.json": "1f0f269c0fedc4d241e8f65913dfd04ec15a84cb91195a09dda22aabf112ee91",
+    "app/src/main/java/vn/ngoiloibible/AppState.kt": "3f46f5ecec4687a040afa867424c933bd92b0393a849f7deabde3aa9610f1e6e",
+    "app/src/main/java/vn/ngoiloibible/BibleViewModel.kt": "175d7bc2591e4b3f5b18742951b309ff0e6fb5935bfd5b6aded02750e24372e6",
+    "app/src/main/java/vn/ngoiloibible/MainActivity.kt": "81bda84b557fbe6cade86263892897ede0662cbc3e03aaa0f7bae8a5950cf92e",
+    "app/src/main/java/vn/ngoiloibible/data/BibleContentLoader.kt": "0f2706fa3a66d61c5ad833b8a4d4825a37a681d114d9d27557b28b64e89e5227",
+    "app/src/main/java/vn/ngoiloibible/data/FeedbackGateway.kt": "111f2d1cf3174b8900b4dc34ea4c75d5ba198b4417160d8f08b0e365367e42b7",
+    "app/src/main/java/vn/ngoiloibible/data/PersonalStateStore.kt": "ed5e30b084fff5c552a62accf4517aad6925794377bf1daa028b2df8dc9ba59e",
+    "app/src/main/java/vn/ngoiloibible/data/SampleContentLoader.kt": "79134cfebfd58a7098dd2691f716bd78b49579eeb092752b6ae979992abf096c",
+    "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt": "357da9aeccca5435125d0978a5b60e71be9baba3b1482f82331f1be6cfe63cc6",
+    "app/src/main/java/vn/ngoiloibible/ui/ReaderScreen.kt": "96991cb2c86d30ae2f41b07d690b99c57205dc3d96c85cf78ff795fce25e3e4f",
+    "app/src/main/java/vn/ngoiloibible/ui/Screens.kt": "649fd354217f1cbd5a579a0354044d39a497a53415a6ed1e7c9a4d496659dbaa",
+    "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt": "1f8425835b0ea5e908d90bda73ea9329bd01c9b1db431c450b6f82341f003ba9",
+    "app/src/main/java/vn/ngoiloibible/ui/Theme.kt": "562e6b42b409e17734fc8c0917037968a5b443cc18838c602abe8592fa26f3a2",
+    "app/src/main/res/drawable/ic_launcher_foreground.xml": "ebba255fa3dfd8f959657065a9617b6be45e9f602db9ab57355a81df5852973b",
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": "38520c67a78f3185f304d4256a2a44ba5c997c58588fd587dfbf254b97bb0eb3",
+    "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml": "38520c67a78f3185f304d4256a2a44ba5c997c58588fd587dfbf254b97bb0eb3",
+    "app/src/main/res/values/launcher_colors.xml": "35dc18e3a058ee6c36237825a2765e71187dcb31acd3e26e2db238d9bbe7e9bb",
+    "app/src/main/res/values/styles.xml": "3c65989e1dbd4255a693eeb3fef68d45c862421bc9da06518efb819251e11809",
+    "app/src/main/res/xml/data_extraction_rules.xml": "cb029b35db0e976c087100424e16e14a6256b46962398887520e51508c3b5842"
+  },
+  "component_mapping": [
+    "fields surface/green focus/line border",
+    "book/ambiguous rows paper",
+    "navigation surface with zero tonal elevation and explicit selected/muted colors",
+    "history chip surface/green",
+    "helper soft",
+    "sheet scrim #09201670",
+    "unselected picker circles paper/line"
+  ],
+  "retained_exception": "Search result yellow/bold highlight retained from explicit FR-08;prototype CSS mark uses soft green. D-25 is interpreted as general light UI palette,not a change to keyword marking.",
+  "android_build": "NOT_RUN",
+  "android_lint": "NOT_RUN",
+  "device_visual_qa": "NOT_RUN",
+  "apk_created": false,
+  "limitations": [
+    "Static CSS-to-source comparison;not a pixel screenshot comparison or accessibility certification",
+    "Original design/tokens.json and HTML/Figma retained;native role overrides documented at D-25"
+  ]
+}

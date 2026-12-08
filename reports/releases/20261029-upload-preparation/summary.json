@@ -1,0 +1,70 @@
+{
+  "status": "PASS_UNSIGNED_BUILD_SIGNING_PENDING",
+  "date": "2026-10-29",
+  "decision": "D-29/CHG-015",
+  "build_exit_code": 0,
+  "build_log": "reports/releases/20261029-upload-preparation/build-02.log",
+  "build_log_sha256": "c9897acbbd498385e7642c0e74ec65d9552aa7a52eea7e895591f960ef490138",
+  "previous_gradle_sha256": "5dc04ab4a130b8bc2e9bea69a7c3b203f8ecc6d9e527aae8a87a0745b94a62ac",
+  "current_gradle_sha256": "afb18c7aa435472bb2408dae0a9d0148fd2200c53dddd867517ab18f0637b726",
+  "changed_application_sources": [
+    "app/build.gradle.kts"
+  ],
+  "runtime_sources_unchanged_since_previous_instrumentation": true,
+  "previous_runtime_evidence": "reports/builds/20261029-release-assets-01/instrumentation.json",
+  "current_runtime_test": "NOT_RUN;no runtime source changes;previous tests remain historical",
+  "core_tests": {
+    "count": 65,
+    "status": "PASS",
+    "execution": "Task core:test executed; XML preserved"
+  },
+  "lint": {
+    "errors": 0,
+    "warnings": 6,
+    "warning_ids": [
+      "ConfigurationScreenWidthHeight",
+      "ConfigurationScreenWidthHeight",
+      "ObsoleteSdkInt",
+      "VectorPath",
+      "MonochromeLauncherIcon",
+      "MonochromeLauncherIcon"
+    ]
+  },
+  "powershell_parser": "PASS",
+  "verifier_rejection_tests": {
+    "count": 4,
+    "status": "PASS",
+    "scope": "Unsigned/corruption/signature/debugcertificate rejection; mocks do not prove real signing"
+  },
+  "unsigned_artifact": "artifacts/android/release-candidate/20261029-upload-preparation/NgoiLoi-1.0.0-code1-UNSIGNED-DO-NOT-UPLOAD.aab",
+  "unsigned_sha256": "3355dc2bc71da05956c3684fef3d096b0d5427021b19f7cef803fa3a70d352c0",
+  "merged_manifest": {
+    "package": "vn.ngoiloibible.app",
+    "version_name": "1.0.0",
+    "version_code": 1,
+    "target_sdk": 36,
+    "debuggable": false,
+    "permissions": [
+      "vn.ngoiloibible.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ]
+  },
+  "content_sha256": "37940adf7a7c1d7b951faec99047e65798bcafcd254fcb3951f08cb0bb7e7cbb",
+  "signing": "NOT_RUN;owner has no upload key",
+  "policy_url": "AWAITING_OWNER;Console does not host policy",
+  "console": {
+    "source": "Owner statement;not independently inspected",
+    "account_type": "Personal",
+    "verification": "completed",
+    "listing": "completed",
+    "app_content": "completed",
+    "prior_uploads": "none"
+  },
+  "limitations": [
+    "No signed AAB;no upload/publish",
+    "PDF licensing/review remain unverified",
+    "Public policy URL and in-app link remain unavailable",
+    "No new emulator/real-device/Play split/16KB acceptance execution"
+  ],
+  "git": "unavailable:not a git repository",
+  "incomplete_signing_configuration_rejected": "PASS;Gradle fails with expected validation message;no secret used"
+}

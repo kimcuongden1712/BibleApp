@@ -1,0 +1,41 @@
+{
+  "date": "2026-10-25",
+  "requested_by": "User requested revisions from docs/08 UI/UX review.",
+  "fileKey": "HEP1h675BGTd6rVhVtn4H4",
+  "sessionId": "275fff3a-db77-45b8-bff8-53aebef6bf1b",
+  "plan_confirmed": "starter",
+  "action": "One focused NumberCell instance repair attempt through use_figma.",
+  "result": "blocked_before_execution",
+  "provider_message": "You've reached the Figma MCP tool call limit on the Starter plan.",
+  "canvas_mutations_applied": false,
+  "repairScript": "scripts/figma/04-number-cell-repair.js",
+  "no_retry_or_paid_upgrade_performed": true,
+  "pending_native_scope": [
+    "UX-02 fixed chapter/verse instance sizing",
+    "UX-03 readable UI labels and 48px controls",
+    "UX-04 compact reader chrome",
+    "UX-05 bookmark discovery hint",
+    "UX-06 edit-query route keeps query state",
+    "UX-07 state-dependent empty-search copy",
+    "UX-09 factual source metadata"
+  ],
+  "preserved": {
+    "screenCount": 22,
+    "reactionCount": 477
+  },
+  "uiFallback": {
+    "date": "2026-10-25",
+    "method": "Figma editor UI through CUA in a separate hidden tab",
+    "result": "guest_editor_no_edit_session",
+    "observedText": "Sign up to comment, edit, inspect and more.",
+    "observedControls": [
+      "Sign up",
+      "Continue with Google"
+    ],
+    "evidence": "screens/figma-ui-guest-blocker.png",
+    "nativeMutationsApplied": false,
+    "authenticationAttempted": false,
+    "temporaryTabClosed": true
+  },
+  "remainingBlocker": "MCP Starter tool-call limit; browser fallback is a guest editor with no authenticated edit session."
+}

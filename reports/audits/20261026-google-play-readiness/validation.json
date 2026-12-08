@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "inventoried_inputs_unchanged",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "current_sources_match_existing_build_evidence",
+      "passed": true,
+      "details": {
+        "files": 66,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "apk_sha256",
+      "passed": true,
+      "details": "e53003ee069c5693953b662997957346ee7a48ef457eae89fe581e73e7ecc63a"
+    },
+    {
+      "name": "unique_findings_and_counts",
+      "passed": true,
+      "details": {
+        "Blocker": 3,
+        "High": 4,
+        "Medium": 5,
+        "Low": 1,
+        "Not Verified": 5
+      }
+    },
+    {
+      "name": "internal_markdown_links",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "apk_zipalign_static_16kb",
+      "passed": true,
+      "details": "Recorded read-only command result; runtime/AAB not verified"
+    },
+    {
+      "name": "native_load_alignment_static",
+      "passed": true,
+      "details": {
+        "libraries": 4,
+        "scope": "static PT_LOAD; not runtime certification"
+      }
+    }
+  ],
+  "limitations": "Audit consistency only; not policy approval, new app tests or release readiness approval."
+}

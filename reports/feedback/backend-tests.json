@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "scope": "Mock Google services only; no actual deployment,network or email delivery",
+  "source_sha256": "15d5617af0f53da2484fa1d1cdf526070c8c7cd747aa54d6e130d99b3c38fe0d",
+  "cases": [
+    {
+      "name": "accepted mail targets only owner mailbox and receipt echoes exact request",
+      "status": "PASS"
+    },
+    {
+      "name": "same request retry sends exactly one email",
+      "status": "PASS"
+    },
+    {
+      "name": "changed payload with reused ID is rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "recipient override and unknown fields are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "optional contact is reply-to not mail recipient",
+      "status": "PASS"
+    },
+    {
+      "name": "empty short long invalid type and injected email are rejected",
+      "status": "PASS"
+    },
+    {
+      "name": "disabled service sends nothing",
+      "status": "PASS"
+    },
+    {
+      "name": "provider exception and subsequent retry do not claim success or resend",
+      "status": "PASS"
+    },
+    {
+      "name": "daily cap limits abuse without turning into an open mail relay",
+      "status": "PASS"
+    },
+    {
+      "name": "Google quota and concurrent lock protect service",
+      "status": "PASS"
+    },
+    {
+      "name": "server metadata does not persist message or contact text",
+      "status": "PASS"
+    },
+    {
+      "name": "malformed JSON and excessive bodies are rejected",
+      "status": "PASS"
+    }
+  ]
+}

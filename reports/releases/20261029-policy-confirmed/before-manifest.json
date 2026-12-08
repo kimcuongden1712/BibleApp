@@ -1,0 +1,15 @@
+{
+  "archive": "before.zip",
+  "files": {
+    "docs/releases/1.0.0/privacy-policy.vi.md": "207d3b0deb8650b9950c45cfcf4d410ba36cfee21b35719dc4816835ef582139",
+    "docs/releases/1.0.0/readiness.json": "be1dd0cf12eeca3902969f6458eb9b8781094894bb46cb3b38dd61e98eeea83d",
+    "release/privacy-policy.html": "f3826b8fc149a6663fc9f87ac9c91047bbbf0bb05daee1a2b030127168d44d37",
+    "docs/README.md": "f6c50a031cb2d161a408f3aacdb59b2c437ce204c4551626087f154b96cf41cc",
+    "docs/00-governance/agent-handover.md": "2d4a1cdb188f29f3ccbab6e8c60f449ce1e85847ce8a0f2631a1a263ae0ed9b4",
+    "docs/releases/1.0.0/privacy-policy-publication.md": "54ebf8550b6bd1679acd5b180533d6672db49a654a94b80801a38331315553b1",
+    "docs/01-product/research-and-decisions.md": "0a401a08abac9541f78a8c2dba23c1090a393f50d70af93349126bfdcf240166",
+    "docs/07-feedback/feedback-and-changes.md": "76e125b88a88a2998e2d21fddfddbc339269478ef5fddd3b14e6929e8daf5ab6",
+    "scripts/docs/build_baseline_support.py": "f2dc4fdc890d7bdc9283df0a1effe21c382ca2e5692e77daccc18334e9d70364",
+    "scripts/docs/validate_baseline.py": "4a7161e11915978d565e073b5cf4acff44da5545339cf7c72c33db173967fab6"
+  }
+}

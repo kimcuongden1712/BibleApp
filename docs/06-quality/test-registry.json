@@ -1,0 +1,2912 @@
+{
+  "baseline": "NL-REQ-1.1",
+  "id_catalogue": {
+    "reading starts directly with semantic text and navigation icons": "TEST-P-001",
+    "book chapter verse picker opens the exact passage": "TEST-P-002",
+    "keyboard accessible verse action saves and reopens the exact verse": "TEST-P-003",
+    "preview switching preserves reviewer-created bookmarks": "TEST-P-004",
+    "accent free search returns whole word matches and highlights them": "TEST-P-005",
+    "reference alias STK resolves without replacing the requested passage": "TEST-P-006",
+    "ambiguous book alias requires an explicit selection": "TEST-P-007",
+    "invalid reference does not navigate or erase the query": "TEST-P-008",
+    "edit search preserves text while clear search is a separate action": "TEST-P-009",
+    "empty search guidance reflects the accent setting": "TEST-P-010",
+    "search exposes one custom clear control and suppresses the browser duplicate": "TEST-P-011",
+    "modal makes background inert and restores keyboard focus": "TEST-P-012",
+    "font and theme changes persist through reload": "TEST-P-013",
+    "delete confirmation can cancel without changing bookmarks": "TEST-P-014",
+    "returning from another tab restores the same reading passage": "TEST-P-015",
+    "returning from a result restores the search-list position": "TEST-P-016",
+    "settings removes the source row and exposes feedback": "TEST-P-017",
+    "settings footer quotes a real full verse with a stable matching reference": "TEST-P-018",
+    "random footer can select different source verses across app sessions": "TEST-P-019",
+    "feedback form validates input and keeps the draft when reopened": "TEST-P-020",
+    "feedback submit shows an honest local preview without discarding the draft": "TEST-P-021",
+    "feedback form keeps its submit control reachable on short narrow screens": "TEST-P-022",
+    "controls remain visible at narrow and short viewports": "TEST-P-023",
+    "primary reading controls and number cells have roomy touch targets": "TEST-P-024",
+    "large reading font does not hide controls or create horizontal overflow": "TEST-P-025",
+    "failed bookmark save keeps memory and disk unchanged and announces failure": "TEST-F-001",
+    "retry commits the exact pending bookmark after storage becomes available": "TEST-F-002",
+    "failed bookmark removal preserves the item until retry succeeds": "TEST-F-003",
+    "failed data deletion does not announce success or lose existing bookmarks": "TEST-F-004",
+    "First clean Android start into offline reading": "TEST-A-001",
+    "Content identity, integrity and source-conformant rendering": "TEST-A-002",
+    "Full-corpus navigation, aliases, ambiguity and boundaries": "TEST-A-003",
+    "Reading anchor through lifecycle, resize and upgrade": "TEST-A-004",
+    "Full-corpus Vietnamese reference and keyword search": "TEST-A-005",
+    "Bookmarks uniqueness, restart and storage faults": "TEST-A-006",
+    "Theme, system font 200 percent and TalkBack accessibility": "TEST-A-007",
+    "Personal-data information, cancel/delete and Bible preservation": "TEST-A-008",
+    "Invalid package, interrupted update and reference recovery": "TEST-A-009",
+    "One-time content pipeline and all PDF acceptance checks": "TEST-A-010",
+    "Real feedback delivery, validation, error and offline recovery": "TEST-A-011",
+    "Random full verse/reference footer and selected-verse copy": "TEST-A-012",
+    "Native cold start, chapter and search performance": "TEST-A-013",
+    "Permissions, default logs, network privacy and OS backup": "TEST-A-014",
+    "Airplane-mode end-to-end core tasks without network blocking": "TEST-A-015",
+    "vn.ngoiloibible.core.BibleContentTest.adjacent available chapter is returned and unavailable fixture chapter is not skipped": "TEST-JVM-001",
+    "vn.ngoiloibible.core.BibleContentTest.chapter belonging to a different book cannot be silently accepted": "TEST-JVM-002",
+    "vn.ngoiloibible.core.BibleContentTest.duplicate chapter references reject an invalid content package": "TEST-JVM-003",
+    "vn.ngoiloibible.core.BibleContentTest.duplicate verse labels reject ambiguous identity": "TEST-JVM-004",
+    "vn.ngoiloibible.core.BibleContentTest.first reading reference follows canonical order not fixture insertion order": "TEST-JVM-005",
+    "vn.ngoiloibible.core.BibleContentTest.font size outside supported reading range is rejected": "TEST-JVM-006",
+    "vn.ngoiloibible.core.BibleContentTest.footer draws canonical source units without splitting ranged text": "TEST-JVM-007",
+    "vn.ngoiloibible.core.BibleContentTest.footer selection always pairs original text with its actual reference": "TEST-JVM-008",
+    "vn.ngoiloibible.core.BibleContentTest.missing chapter and missing verse stay unresolved": "TEST-JVM-009",
+    "vn.ngoiloibible.core.BibleContentTest.navigation respects book transitions and total corpus boundaries": "TEST-JVM-010",
+    "vn.ngoiloibible.core.BibleContentTest.overlapping source ranges reject ambiguous verse ownership": "TEST-JVM-011",
+    "vn.ngoiloibible.core.BibleContentTest.range ending before its start rejects malformed source metadata": "TEST-JVM-012",
+    "vn.ngoiloibible.core.BibleContentTest.range labels resolve to one original unit while missing source labels remain absent": "TEST-JVM-013",
+    "vn.ngoiloibible.core.BibleContentTest.reference serialization preserves exact identity and rejects malformed values": "TEST-JVM-014",
+    "vn.ngoiloibible.core.BibleContentTest.section headings retain their source position without changing verse text": "TEST-JVM-015",
+    "vn.ngoiloibible.core.BibleContentTest.section pointing to an absent verse rejects the invalid package": "TEST-JVM-016",
+    "vn.ngoiloibible.core.BibleSearchTest.Vietnamese accents and crossed d fold only when requested": "TEST-JVM-017",
+    "vn.ngoiloibible.core.BibleSearchTest.all complete query tokens must occur in the same verse": "TEST-JVM-018",
+    "vn.ngoiloibible.core.BibleSearchTest.ambiguous initial exposes every candidate without guessing from fixture availability": "TEST-JVM-019",
+    "vn.ngoiloibible.core.BibleSearchTest.cached keyword views preserve ranged source text and return each unit once": "TEST-JVM-020",
+    "vn.ngoiloibible.core.BibleSearchTest.colliding reviewed aliases require explicit book selection": "TEST-JVM-021",
+    "vn.ngoiloibible.core.BibleSearchTest.composed and decomposed Unicode have identical strict results": "TEST-JVM-022",
+    "vn.ngoiloibible.core.BibleSearchTest.empty input is distinct from no matches": "TEST-JVM-023",
+    "vn.ngoiloibible.core.BibleSearchTest.injected reviewed aliases replace fixture assumptions": "TEST-JVM-024",
+    "vn.ngoiloibible.core.BibleSearchTest.invalid and out of fixture references never return a replacement verse": "TEST-JVM-025",
+    "vn.ngoiloibible.core.BibleSearchTest.normalization never rewrites the displayed source text": "TEST-JVM-026",
+    "vn.ngoiloibible.core.BibleSearchTest.query regex metacharacters are literal not executable patterns": "TEST-JVM-027",
+    "vn.ngoiloibible.core.BibleSearchTest.reference inside a source range returns the original whole range and never fills a gap": "TEST-JVM-028",
+    "vn.ngoiloibible.core.BibleSearchTest.reference names aliases and no accent forms open the same exact target": "TEST-JVM-029",
+    "vn.ngoiloibible.core.BibleSearchTest.result order follows declared books chapters and verse labels": "TEST-JVM-030",
+    "vn.ngoiloibible.core.BibleSearchTest.tokens split on whitespace without silently splitting punctuation": "TEST-JVM-031",
+    "test_prepare_full_content.FullContentTests.test_absent_source_labels_are_explicit_gaps_not_invented_verses": "TEST-FIXTURE-001",
+    "test_prepare_full_content.FullContentTests.test_changed_page_hash_is_rejected": "TEST-FIXTURE-002",
+    "test_prepare_full_content.FullContentTests.test_changed_source_status_is_never_promoted_to_release_ready": "TEST-FIXTURE-003",
+    "test_prepare_full_content.FullContentTests.test_changed_structured_source_fails_without_creating_output": "TEST-FIXTURE-004",
+    "test_prepare_full_content.FullContentTests.test_combined_labels_keep_one_shared_original_text_unit": "TEST-FIXTURE-005",
+    "test_prepare_full_content.FullContentTests.test_debug_output_contains_only_runtime_asset_and_manifest": "TEST-FIXTURE-006",
+    "test_prepare_full_content.FullContentTests.test_duplicate_json_properties_and_sensitive_fields_are_rejected": "TEST-FIXTURE-007",
+    "test_prepare_full_content.FullContentTests.test_every_chapter_body_reconstructs_exactly_from_prefix_markers_and_text": "TEST-FIXTURE-008",
+    "test_prepare_full_content.FullContentTests.test_every_observed_book_and_chapter_has_complete_reading_content": "TEST-FIXTURE-009",
+    "test_prepare_full_content.FullContentTests.test_every_verse_text_resolves_to_exact_source_columns_and_line_breaks": "TEST-FIXTURE-010",
+    "test_prepare_full_content.FullContentTests.test_false_numeric_candidates_remain_source_content_and_never_become_markers": "TEST-FIXTURE-011",
+    "test_prepare_full_content.FullContentTests.test_middle_headings_and_multilingual_material_are_retained_and_flagged": "TEST-FIXTURE-012",
+    "test_prepare_full_content.FullContentTests.test_output_is_deterministic_and_manifest_hashes_match_asset_and_source_map": "TEST-FIXTURE-013",
+    "test_prepare_full_content.FullContentTests.test_overlapping_labels_are_rejected_instead_of_remapping_text": "TEST-FIXTURE-014",
+    "test_prepare_full_content.FullContentTests.test_parenthesized_markers_are_recovered_without_removing_parentheses": "TEST-FIXTURE-015",
+    "test_prepare_full_content.FullContentTests.test_runtime_asset_is_compact_without_duplicate_chapter_raw_text_or_source_map": "TEST-FIXTURE-016",
+    "test_prepare_full_content.FullContentTests.test_spacing_correction_requires_exact_source_line_and_location": "TEST-FIXTURE-017",
+    "test_prepare_full_content.FullContentTests.test_spacing_repairs_change_identity_only_and_preserve_raw_markers": "TEST-FIXTURE-018",
+    "test_prepare_full_content.FullContentTests.test_unsafe_release_main_and_arbitrary_output_are_rejected_before_reading": "TEST-FIXTURE-019",
+    "test_prepare_sample_content.SampleContentTests.test_actual_repository_fixture_has_expected_provenance_counts": "TEST-FIXTURE-020",
+    "test_prepare_sample_content.SampleContentTests.test_debug_asset_preserves_all_bytes_and_manifest_is_deterministic": "TEST-FIXTURE-021",
+    "test_prepare_sample_content.SampleContentTests.test_invalid_fixture_does_not_create_partial_asset": "TEST-FIXTURE-022",
+    "test_prepare_sample_content.SampleContentTests.test_rejects_blank_text_and_credential_fields": "TEST-FIXTURE-023",
+    "test_prepare_sample_content.SampleContentTests.test_rejects_declared_count_or_section_provenance_mismatch": "TEST-FIXTURE-024",
+    "test_prepare_sample_content.SampleContentTests.test_rejects_duplicate_json_properties": "TEST-FIXTURE-025",
+    "test_prepare_sample_content.SampleContentTests.test_rejects_duplicate_verse_reference": "TEST-FIXTURE-026",
+    "test_prepare_sample_content.SampleContentTests.test_rejects_invalid_chapter_and_verse_numbers": "TEST-FIXTURE-027",
+    "test_prepare_sample_content.SampleContentTests.test_rejects_page_outside_source_and_unmapped_chapter_page": "TEST-FIXTURE-028",
+    "test_prepare_sample_content.SampleContentTests.test_rejects_unknown_book_and_mismatched_name": "TEST-FIXTURE-029",
+    "test_prepare_sample_content.SampleContentTests.test_rejects_unproven_status_promotion_and_changed_source": "TEST-FIXTURE-030",
+    "test_prepare_sample_content.SampleContentTests.test_release_or_main_output_is_forbidden_before_writing": "TEST-FIXTURE-031",
+    "vn.ngoiloibible.PersonalStateStoreTest.blockedCommitDoesNotReturnSuccessOrRemoveExistingTarget": "TEST-ANDROID-001",
+    "vn.ngoiloibible.PersonalStateStoreTest.corruptStateIsReportedAndNotSilentlyRewritten": "TEST-ANDROID-002",
+    "vn.ngoiloibible.PersonalStateStoreTest.editionsKeepIndependentPersonalState": "TEST-ANDROID-003",
+    "vn.ngoiloibible.PersonalStateStoreTest.interruptedLegacyAtomicWriteRecoversBackup": "TEST-ANDROID-004",
+    "vn.ngoiloibible.PersonalStateStoreTest.stateRoundTripsAcrossNewStoreInstance": "TEST-ANDROID-005",
+    "vn.ngoiloibible.PersonalStateStoreTest.unresolvedReferencesArePreservedInsteadOfRemapped": "TEST-ANDROID-006",
+    "vn.ngoiloibible.ReaderSmokeTest.accentFreeSearchFindsActualSampleReference": "TEST-ANDROID-007",
+    "vn.ngoiloibible.ReaderSmokeTest.finalBookCanBeFoundAndOpenedBeyondFormerSample": "TEST-ANDROID-008",
+    "vn.ngoiloibible.ReaderSmokeTest.fullContentContainsEveryBookAndChapterOffline": "TEST-ANDROID-009",
+    "vn.ngoiloibible.ReaderSmokeTest.longPsalmOutsideSampleCanBeOpenedAtItsLastVerse": "TEST-ANDROID-010",
+    "vn.ngoiloibible.ReaderSmokeTest.settingsHasFeedbackAndNoSourceEntry": "TEST-ANDROID-011",
+    "vn.ngoiloibible.ReaderSmokeTest.sourceCombinedRangeResolvesBothLabelsWithoutInventedVerses": "TEST-ANDROID-012",
+    "vn.ngoiloibible.ReaderSmokeTest.startsIntoOfflineReaderAndShowsBundledScripture": "TEST-ANDROID-013",
+    "vn.ngoiloibible.core.BibleContentTest.footer handles a single available verse without an endless retry": "TEST-JVM-032",
+    "vn.ngoiloibible.core.BibleContentTest.footer selection excludes the previous unit including aliases of a range": "TEST-JVM-033",
+    "vn.ngoiloibible.core.SearchHighlightTest.accent-free and uppercase query marks original Vietnamese characters": "TEST-JVM-034",
+    "vn.ngoiloibible.core.SearchHighlightTest.combining-only query token does not create an empty highlight range": "TEST-JVM-035",
+    "vn.ngoiloibible.core.SearchHighlightTest.context-sensitive lowercase retains whole-string engine matching": "TEST-JVM-036",
+    "vn.ngoiloibible.core.SearchHighlightTest.decomposed combining marks belong to the entire highlighted original word": "TEST-JVM-037",
+    "vn.ngoiloibible.core.SearchHighlightTest.duplicate query tokens do not create duplicate styles": "TEST-JVM-038",
+    "vn.ngoiloibible.core.SearchHighlightTest.empty and punctuation-only queries have no text highlight": "TEST-JVM-039",
+    "vn.ngoiloibible.core.SearchHighlightTest.literal punctuation in a whitespace token is not split into separate words": "TEST-JVM-040",
+    "vn.ngoiloibible.core.SearchHighlightTest.lowercase expansion maps to the single original display character": "TEST-JVM-041",
+    "vn.ngoiloibible.core.SearchHighlightTest.offsets after supplementary Unicode use original UTF16 positions": "TEST-JVM-042",
+    "vn.ngoiloibible.core.SearchHighlightTest.overlapping literal token matches merge without extending unrelated text": "TEST-JVM-043",
+    "vn.ngoiloibible.core.SearchHighlightTest.reference search does not mark unrelated book and number words in verse text": "TEST-JVM-044",
+    "vn.ngoiloibible.core.SearchHighlightTest.strict NFC query maps back to decomposed display spelling": "TEST-JVM-045",
+    "vn.ngoiloibible.core.SearchHighlightTest.strict matching does not highlight a plain spelling for an accented word": "TEST-JVM-046",
+    "vn.ngoiloibible.core.SearchHighlightTest.whole-word boundaries reject partial words and include repeated matches": "TEST-JVM-047",
+    "test_prepare_full_content.FullContentTests.test_changed_editorial_source_anchor_is_rejected": "TEST-FIXTURE-032",
+    "test_prepare_full_content.FullContentTests.test_confirmed_revelation_spacing_is_fixed_and_original_text_is_retained": "TEST-FIXTURE-033",
+    "test_prepare_full_content.FullContentTests.test_editorial_overlay_rejects_wording_changes": "TEST-FIXTURE-034",
+    "test_prepare_full_content.FullContentTests.test_every_editorial_change_replays_exactly_without_changing_letters": "TEST-FIXTURE-035",
+    "test_prepare_full_content.FullContentTests.test_spacing_audit_keeps_unreviewed_candidates_separate": "TEST-FIXTURE-036",
+    "test_prepare_full_content.FullContentTests.test_unreviewed_spacing_pattern_is_not_automatically_joined": "TEST-FIXTURE-037",
+    "vn.ngoiloibible.ReaderInteractionTest.locationPickerStartsAtCurrentChapterAndKeepsBookSearch": "TEST-ANDROID-014",
+    "vn.ngoiloibible.ReaderInteractionTest.saveVerseToolbarRemainsAnAlternativeToTappingText": "TEST-ANDROID-015",
+    "vn.ngoiloibible.ReaderInteractionTest.tappingVerseOpensItsAddressTextAndSaveAction": "TEST-ANDROID-016",
+    "vn.ngoiloibible.SearchHighlightUiTest.searchResultsDisplayYellowBoldMatchesWithoutChangingScripture": "TEST-ANDROID-017",
+    "vn.ngoiloibible.SearchHighlightUiTest.typingSearchTextDoesNotDisplayAClearButton": "TEST-ANDROID-018",
+    "vn.ngoiloibible.SettingsRevisionTest.aboutDisplaysTheExactProductOwnerContent": "TEST-ANDROID-019",
+    "vn.ngoiloibible.SettingsRevisionTest.correctedRevelationWordsAreBundledAndDisplayedWithoutSplitLetters": "TEST-ANDROID-020",
+    "vn.ngoiloibible.SettingsRevisionTest.installedApplicationHasTheRequestedLauncherAndInstallerLabel": "TEST-ANDROID-021",
+    "vn.ngoiloibible.SettingsRevisionTest.settingsFooterChangesOnReentryButNotOnRecompositionOrRepeatedTabTap": "TEST-ANDROID-022",
+    "vn.ngoiloibible.core.FeedbackTest.accepted request can be followed by intentional identical new feedback": "TEST-JVM-048",
+    "vn.ngoiloibible.core.FeedbackTest.completing a different request does not discard pending retry": "TEST-JVM-049",
+    "vn.ngoiloibible.core.FeedbackTest.editing any payload field creates another request": "TEST-JVM-050",
+    "vn.ngoiloibible.core.FeedbackTest.invalid message email and type are rejected before sending": "TEST-JVM-051",
+    "vn.ngoiloibible.core.FeedbackTest.retry of unchanged draft retains ID including trimmed input": "TEST-JVM-052",
+    "vn.ngoiloibible.FeedbackFormTest.sendingDisablesRepeatedSubmissionAndEditing": "TEST-ANDROID-023",
+    "vn.ngoiloibible.FeedbackFormTest.validApprovedFormSubmitsAndRetainsDraftOnFailure": "TEST-ANDROID-024",
+    "vn.ngoiloibible.FeedbackGatewayTest.acceptedReplyMatchesRequestAndContainsNoUnchosenFields": "TEST-ANDROID-025",
+    "vn.ngoiloibible.FeedbackGatewayTest.unconfiguredAndUntrustedEndpointsNeverCallTransport": "TEST-ANDROID-026",
+    "vn.ngoiloibible.FeedbackGatewayTest.wrongReceiptOrServerErrorIsNeverReportedAsAccepted": "TEST-ANDROID-027",
+    "Google quota and concurrent lock protect service": "TEST-MAIL-001",
+    "accepted mail targets only owner mailbox and receipt echoes exact request": "TEST-MAIL-002",
+    "changed payload with reused ID is rejected": "TEST-MAIL-003",
+    "daily cap limits abuse without turning into an open mail relay": "TEST-MAIL-004",
+    "disabled service sends nothing": "TEST-MAIL-005",
+    "empty short long invalid type and injected email are rejected": "TEST-MAIL-006",
+    "malformed JSON and excessive bodies are rejected": "TEST-MAIL-007",
+    "optional contact is reply-to not mail recipient": "TEST-MAIL-008",
+    "provider exception and subsequent retry do not claim success or resend": "TEST-MAIL-009",
+    "recipient override and unknown fields are rejected": "TEST-MAIL-010",
+    "same request retry sends exactly one email": "TEST-MAIL-011",
+    "server metadata does not persist message or contact text": "TEST-MAIL-012"
+  },
+  "authority": "Test IDs,exact existing case names,scope and evidence links;no execution performed by this generator.",
+  "tests": [
+    {
+      "id": "TEST-P-001",
+      "case_name": "reading starts directly with semantic text and navigation icons",
+      "requirements": [
+        "FR-01",
+        "FR-04",
+        "NFR-05"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-002",
+      "case_name": "book chapter verse picker opens the exact passage",
+      "requirements": [
+        "FR-03",
+        "FR-07"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-003",
+      "case_name": "keyboard accessible verse action saves and reopens the exact verse",
+      "requirements": [
+        "FR-02",
+        "FR-03",
+        "FR-09"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance.",
+      "coverage_note": "FR-02 link checks removal of selected-verse metadata or Settings source entry only;not edition identity,licensing or attribution acceptance."
+    },
+    {
+      "id": "TEST-P-004",
+      "case_name": "preview switching preserves reviewer-created bookmarks",
+      "requirements": [
+        "FR-09"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-005",
+      "case_name": "accent free search returns whole word matches and highlights them",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-006",
+      "case_name": "reference alias STK resolves without replacing the requested passage",
+      "requirements": [
+        "FR-07"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-007",
+      "case_name": "ambiguous book alias requires an explicit selection",
+      "requirements": [
+        "FR-07"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-008",
+      "case_name": "invalid reference does not navigate or erase the query",
+      "requirements": [
+        "FR-07"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-009",
+      "case_name": "edit search preserves text while clear search is a separate action",
+      "requirements": [
+        "FR-08"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-010",
+      "case_name": "empty search guidance reflects the accent setting",
+      "requirements": [
+        "FR-08"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-011",
+      "case_name": "search exposes one custom clear control and suppresses the browser duplicate",
+      "requirements": [
+        "FR-08"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance.",
+      "current_baseline_applicability": "Historical behavior;clear control/footer session cadence superseded by D-18. Not acceptance of the new Android behavior."
+    },
+    {
+      "id": "TEST-P-012",
+      "case_name": "modal makes background inert and restores keyboard focus",
+      "requirements": [
+        "NFR-05"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-013",
+      "case_name": "font and theme changes persist through reload",
+      "requirements": [
+        "FR-10"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-014",
+      "case_name": "delete confirmation can cancel without changing bookmarks",
+      "requirements": [
+        "FR-15"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-015",
+      "case_name": "returning from another tab restores the same reading passage",
+      "requirements": [
+        "FR-05"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-016",
+      "case_name": "returning from a result restores the search-list position",
+      "requirements": [
+        "FR-08"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-017",
+      "case_name": "settings removes the source row and exposes feedback",
+      "requirements": [
+        "FR-02",
+        "FR-15",
+        "FR-18"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance.",
+      "coverage_note": "FR-02 link checks removal of selected-verse metadata or Settings source entry only;not edition identity,licensing or attribution acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-P-018",
+      "case_name": "settings footer quotes a real full verse with a stable matching reference",
+      "requirements": [
+        "FR-19"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance.",
+      "current_baseline_applicability": "Historical behavior;clear control/footer session cadence superseded by D-18. Not acceptance of the new Android behavior."
+    },
+    {
+      "id": "TEST-P-019",
+      "case_name": "random footer can select different source verses across app sessions",
+      "requirements": [
+        "FR-19"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance.",
+      "current_baseline_applicability": "Historical behavior;clear control/footer session cadence superseded by D-18. Not acceptance of the new Android behavior."
+    },
+    {
+      "id": "TEST-P-020",
+      "case_name": "feedback form validates input and keeps the draft when reopened",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-P-021",
+      "case_name": "feedback submit shows an honest local preview without discarding the draft",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-P-022",
+      "case_name": "feedback form keeps its submit control reachable on short narrow screens",
+      "requirements": [
+        "FR-18",
+        "NFR-05"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-P-023",
+      "case_name": "controls remain visible at narrow and short viewports",
+      "requirements": [
+        "FR-10",
+        "NFR-05"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-024",
+      "case_name": "primary reading controls and number cells have roomy touch targets",
+      "requirements": [
+        "FR-03",
+        "FR-09",
+        "NFR-05"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-P-025",
+      "case_name": "large reading font does not hide controls or create horizontal overflow",
+      "requirements": [
+        "FR-10",
+        "NFR-05"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-qa.json",
+      "recorded_at": "2026-10-25T01:36:46.795Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-F-001",
+      "case_name": "failed bookmark save keeps memory and disk unchanged and announces failure",
+      "requirements": [
+        "FR-09",
+        "NFR-04"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-failure-qa.json",
+      "recorded_at": "2026-10-25T01:36:54.748Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype_failures.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-F-002",
+      "case_name": "retry commits the exact pending bookmark after storage becomes available",
+      "requirements": [
+        "FR-09",
+        "NFR-04"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-failure-qa.json",
+      "recorded_at": "2026-10-25T01:36:54.748Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype_failures.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-F-003",
+      "case_name": "failed bookmark removal preserves the item until retry succeeds",
+      "requirements": [
+        "FR-09",
+        "NFR-04"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-failure-qa.json",
+      "recorded_at": "2026-10-25T01:36:54.748Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype_failures.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-F-004",
+      "case_name": "failed data deletion does not announce success or lose existing bookmarks",
+      "requirements": [
+        "FR-15",
+        "NFR-04"
+      ],
+      "level": "browser-prototype",
+      "status": "RECORDED_PASS",
+      "evidence_report": "docs/history/pre-baseline-1.0/files/design/prototype-failure-qa.json",
+      "recorded_at": "2026-10-25T01:36:54.748Z",
+      "prototype_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+      "source_script": "docs/history/pre-baseline-1.0/files/scripts/verify_prototype_failures.cjs",
+      "limitations": "Existing report;not rerun during documentation consolidation;sample only;not Android acceptance."
+    },
+    {
+      "id": "TEST-A-001",
+      "case_name": "First clean Android start into offline reading",
+      "requirements": [
+        "FR-01",
+        "FR-06"
+      ],
+      "acceptance_criteria": [
+        "AC-01.1",
+        "AC-04.1",
+        "AC-04.2",
+        "AC-01.6"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-002",
+      "case_name": "Content identity, integrity and source-conformant rendering",
+      "requirements": [
+        "FR-02",
+        "FR-04",
+        "NFR-03",
+        "BR-01"
+      ],
+      "acceptance_criteria": [
+        "AC-01.2",
+        "AC-01.3"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-003",
+      "case_name": "Full-corpus navigation, aliases, ambiguity and boundaries",
+      "requirements": [
+        "FR-03",
+        "FR-07",
+        "BR-01",
+        "BR-06"
+      ],
+      "acceptance_criteria": [
+        "AC-02.1",
+        "AC-02.2",
+        "AC-02.3",
+        "AC-02.4",
+        "AC-02.5"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-004",
+      "case_name": "Reading anchor through lifecycle, resize and upgrade",
+      "requirements": [
+        "FR-05",
+        "NFR-04"
+      ],
+      "acceptance_criteria": [
+        "AC-03.1",
+        "AC-03.2",
+        "AC-03.3"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-005",
+      "case_name": "Full-corpus Vietnamese reference and keyword search",
+      "requirements": [
+        "FR-07",
+        "FR-08",
+        "BR-04",
+        "BR-05",
+        "BR-06"
+      ],
+      "acceptance_criteria": [
+        "AC-02.4",
+        "AC-05.1",
+        "AC-05.2",
+        "AC-05.3",
+        "AC-05.4",
+        "AC-05.5",
+        "AC-05.7"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-006",
+      "case_name": "Bookmarks uniqueness, restart and storage faults",
+      "requirements": [
+        "FR-09",
+        "NFR-04",
+        "BR-02"
+      ],
+      "acceptance_criteria": [
+        "AC-06.1",
+        "AC-06.2",
+        "AC-06.3",
+        "AC-06.4"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-007",
+      "case_name": "Theme, system font 200 percent and TalkBack accessibility",
+      "requirements": [
+        "FR-10",
+        "NFR-05"
+      ],
+      "acceptance_criteria": [
+        "AC-07.1",
+        "AC-07.2",
+        "AC-07.3"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-008",
+      "case_name": "Personal-data information, cancel/delete and Bible preservation",
+      "requirements": [
+        "FR-15",
+        "NFR-08"
+      ],
+      "acceptance_criteria": [
+        "AC-08.1",
+        "AC-08.2",
+        "AC-08.4"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-009",
+      "case_name": "Invalid package, interrupted update and reference recovery",
+      "requirements": [
+        "FR-16",
+        "NFR-07",
+        "BR-02",
+        "BR-03",
+        "BR-08"
+      ],
+      "acceptance_criteria": [
+        "AC-01.4",
+        "AC-01.5"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-010",
+      "case_name": "One-time content pipeline and all PDF acceptance checks",
+      "requirements": [
+        "FR-17",
+        "NFR-03"
+      ],
+      "acceptance_criteria": [
+        "AC-00.1",
+        "AC-00.2",
+        "AC-00.3",
+        "AC-00.4",
+        "AC-00.5"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [
+        "PDF-AC-01",
+        "PDF-AC-02",
+        "PDF-AC-03",
+        "PDF-AC-04",
+        "PDF-AC-05",
+        "PDF-AC-06",
+        "PDF-AC-07",
+        "PDF-AC-08",
+        "PDF-AC-09",
+        "PDF-AC-10",
+        "PDF-AC-11",
+        "PDF-AC-12"
+      ],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-011",
+      "case_name": "Real feedback delivery, validation, error and offline recovery",
+      "requirements": [
+        "FR-18",
+        "BR-09",
+        "BR-12"
+      ],
+      "acceptance_criteria": [
+        "AC-12.1",
+        "AC-12.2",
+        "AC-12.3",
+        "AC-12.4",
+        "AC-12.5",
+        "AC-12.6"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-A-012",
+      "case_name": "Random full verse/reference footer and selected-verse copy",
+      "requirements": [
+        "FR-02",
+        "FR-19",
+        "FR-15"
+      ],
+      "acceptance_criteria": [
+        "AC-01.2",
+        "AC-13.1",
+        "AC-13.2",
+        "AC-13.3",
+        "AC-13.4"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-013",
+      "case_name": "Native cold start, chapter and search performance",
+      "requirements": [
+        "NFR-01",
+        "NFR-02"
+      ],
+      "acceptance_criteria": [
+        "AC-01.1",
+        "AC-05.6"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-014",
+      "case_name": "Permissions, default logs, network privacy and OS backup",
+      "requirements": [
+        "NFR-06",
+        "NFR-08",
+        "BR-09",
+        "BR-12"
+      ],
+      "acceptance_criteria": [
+        "AC-08.1",
+        "AC-08.3",
+        "AC-12.6"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-A-015",
+      "case_name": "Airplane-mode end-to-end core tasks without network blocking",
+      "requirements": [
+        "FR-06",
+        "BR-07"
+      ],
+      "acceptance_criteria": [
+        "AC-04.1",
+        "AC-04.2",
+        "AC-04.3"
+      ],
+      "level": "planned-android-or-content-acceptance",
+      "status": "NOT_RUN",
+      "evidence_report": null,
+      "content_criteria": [],
+      "limitations": "Full acceptance group NOT_RUN;component/sample results do not complete this group."
+    },
+    {
+      "id": "TEST-JVM-001",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.adjacent available chapter is returned and unavailable fixture chapter is not skipped",
+      "requirements": [
+        "FR-03",
+        "BR-01"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-002",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.chapter belonging to a different book cannot be silently accepted",
+      "requirements": [
+        "FR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-003",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.duplicate chapter references reject an invalid content package",
+      "requirements": [
+        "FR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-004",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.duplicate verse labels reject ambiguous identity",
+      "requirements": [
+        "FR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-005",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.first reading reference follows canonical order not fixture insertion order",
+      "requirements": [
+        "FR-03",
+        "BR-01"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-006",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.font size outside supported reading range is rejected",
+      "requirements": [
+        "FR-10"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-007",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.footer draws canonical source units without splitting ranged text",
+      "requirements": [
+        "FR-19"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-032",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.footer handles a single available verse without an endless retry",
+      "requirements": [
+        "FR-19"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-008",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.footer selection always pairs original text with its actual reference",
+      "requirements": [
+        "FR-19"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-033",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.footer selection excludes the previous unit including aliases of a range",
+      "requirements": [
+        "FR-19"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-009",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.missing chapter and missing verse stay unresolved",
+      "requirements": [
+        "FR-03",
+        "FR-07"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-010",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.navigation respects book transitions and total corpus boundaries",
+      "requirements": [
+        "FR-03",
+        "BR-01"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-011",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.overlapping source ranges reject ambiguous verse ownership",
+      "requirements": [
+        "FR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-012",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.range ending before its start rejects malformed source metadata",
+      "requirements": [
+        "FR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-013",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.range labels resolve to one original unit while missing source labels remain absent",
+      "requirements": [
+        "FR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-014",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.reference serialization preserves exact identity and rejects malformed values",
+      "requirements": [
+        "FR-09",
+        "BR-02"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-015",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.section headings retain their source position without changing verse text",
+      "requirements": [
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-016",
+      "case_name": "vn.ngoiloibible.core.BibleContentTest.section pointing to an absent verse rejects the invalid package",
+      "requirements": [
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-017",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.Vietnamese accents and crossed d fold only when requested",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-018",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.all complete query tokens must occur in the same verse",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-019",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.ambiguous initial exposes every candidate without guessing from fixture availability",
+      "requirements": [
+        "FR-07",
+        "BR-06"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-020",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.cached keyword views preserve ranged source text and return each unit once",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-021",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.colliding reviewed aliases require explicit book selection",
+      "requirements": [
+        "FR-07",
+        "BR-06"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-022",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.composed and decomposed Unicode have identical strict results",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-023",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.empty input is distinct from no matches",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-024",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.injected reviewed aliases replace fixture assumptions",
+      "requirements": [
+        "FR-07",
+        "BR-06"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-025",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.invalid and out of fixture references never return a replacement verse",
+      "requirements": [
+        "FR-07"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-026",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.normalization never rewrites the displayed source text",
+      "requirements": [
+        "FR-04",
+        "FR-08",
+        "BR-04"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-027",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.query regex metacharacters are literal not executable patterns",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-028",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.reference inside a source range returns the original whole range and never fills a gap",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-029",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.reference names aliases and no accent forms open the same exact target",
+      "requirements": [
+        "FR-07",
+        "BR-06"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-030",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.result order follows declared books chapters and verse labels",
+      "requirements": [
+        "FR-08",
+        "BR-06"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-031",
+      "case_name": "vn.ngoiloibible.core.BibleSearchTest.tokens split on whitespace without silently splitting punctuation",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-JVM-048",
+      "case_name": "vn.ngoiloibible.core.FeedbackTest.accepted request can be followed by intentional identical new feedback",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-JVM-049",
+      "case_name": "vn.ngoiloibible.core.FeedbackTest.completing a different request does not discard pending retry",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-JVM-050",
+      "case_name": "vn.ngoiloibible.core.FeedbackTest.editing any payload field creates another request",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-JVM-051",
+      "case_name": "vn.ngoiloibible.core.FeedbackTest.invalid message email and type are rejected before sending",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-JVM-052",
+      "case_name": "vn.ngoiloibible.core.FeedbackTest.retry of unchanged draft retains ID including trimmed input",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-JVM-034",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.accent-free and uppercase query marks original Vietnamese characters",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-035",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.combining-only query token does not create an empty highlight range",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-036",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.context-sensitive lowercase retains whole-string engine matching",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-037",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.decomposed combining marks belong to the entire highlighted original word",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-038",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.duplicate query tokens do not create duplicate styles",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-039",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.empty and punctuation-only queries have no text highlight",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-040",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.literal punctuation in a whitespace token is not split into separate words",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-041",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.lowercase expansion maps to the single original display character",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-042",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.offsets after supplementary Unicode use original UTF16 positions",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-043",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.overlapping literal token matches merge without extending unrelated text",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-044",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.reference search does not mark unrelated book and number words in verse text",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-045",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.strict NFC query maps back to decomposed display spelling",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-046",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.strict matching does not highlight a plain spelling for an accented word",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-JVM-047",
+      "case_name": "vn.ngoiloibible.core.SearchHighlightTest.whole-word boundaries reject partial words and include repeated matches",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "jvm-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "core_tests",
+      "apk_sha256": null,
+      "source_script": "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-FIXTURE-001",
+      "case_name": "test_prepare_full_content.FullContentTests.test_absent_source_labels_are_explicit_gaps_not_invented_verses",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-032",
+      "case_name": "test_prepare_full_content.FullContentTests.test_changed_editorial_source_anchor_is_rejected",
+      "requirements": [
+        "FR-17",
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-002",
+      "case_name": "test_prepare_full_content.FullContentTests.test_changed_page_hash_is_rejected",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-003",
+      "case_name": "test_prepare_full_content.FullContentTests.test_changed_source_status_is_never_promoted_to_release_ready",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-004",
+      "case_name": "test_prepare_full_content.FullContentTests.test_changed_structured_source_fails_without_creating_output",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-005",
+      "case_name": "test_prepare_full_content.FullContentTests.test_combined_labels_keep_one_shared_original_text_unit",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-033",
+      "case_name": "test_prepare_full_content.FullContentTests.test_confirmed_revelation_spacing_is_fixed_and_original_text_is_retained",
+      "requirements": [
+        "FR-17",
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-006",
+      "case_name": "test_prepare_full_content.FullContentTests.test_debug_output_contains_only_runtime_asset_and_manifest",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-007",
+      "case_name": "test_prepare_full_content.FullContentTests.test_duplicate_json_properties_and_sensitive_fields_are_rejected",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-034",
+      "case_name": "test_prepare_full_content.FullContentTests.test_editorial_overlay_rejects_wording_changes",
+      "requirements": [
+        "FR-17",
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-008",
+      "case_name": "test_prepare_full_content.FullContentTests.test_every_chapter_body_reconstructs_exactly_from_prefix_markers_and_text",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-035",
+      "case_name": "test_prepare_full_content.FullContentTests.test_every_editorial_change_replays_exactly_without_changing_letters",
+      "requirements": [
+        "FR-17",
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-009",
+      "case_name": "test_prepare_full_content.FullContentTests.test_every_observed_book_and_chapter_has_complete_reading_content",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-010",
+      "case_name": "test_prepare_full_content.FullContentTests.test_every_verse_text_resolves_to_exact_source_columns_and_line_breaks",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-011",
+      "case_name": "test_prepare_full_content.FullContentTests.test_false_numeric_candidates_remain_source_content_and_never_become_markers",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-012",
+      "case_name": "test_prepare_full_content.FullContentTests.test_middle_headings_and_multilingual_material_are_retained_and_flagged",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-013",
+      "case_name": "test_prepare_full_content.FullContentTests.test_output_is_deterministic_and_manifest_hashes_match_asset_and_source_map",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-014",
+      "case_name": "test_prepare_full_content.FullContentTests.test_overlapping_labels_are_rejected_instead_of_remapping_text",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-015",
+      "case_name": "test_prepare_full_content.FullContentTests.test_parenthesized_markers_are_recovered_without_removing_parentheses",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-016",
+      "case_name": "test_prepare_full_content.FullContentTests.test_runtime_asset_is_compact_without_duplicate_chapter_raw_text_or_source_map",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-036",
+      "case_name": "test_prepare_full_content.FullContentTests.test_spacing_audit_keeps_unreviewed_candidates_separate",
+      "requirements": [
+        "FR-17",
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-017",
+      "case_name": "test_prepare_full_content.FullContentTests.test_spacing_correction_requires_exact_source_line_and_location",
+      "requirements": [
+        "FR-17",
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-018",
+      "case_name": "test_prepare_full_content.FullContentTests.test_spacing_repairs_change_identity_only_and_preserve_raw_markers",
+      "requirements": [
+        "FR-17",
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-037",
+      "case_name": "test_prepare_full_content.FullContentTests.test_unreviewed_spacing_pattern_is_not_automatically_joined",
+      "requirements": [
+        "FR-17",
+        "FR-04",
+        "BR-04"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-019",
+      "case_name": "test_prepare_full_content.FullContentTests.test_unsafe_release_main_and_arbitrary_output_are_rejected_before_reading",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_full_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-020",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_actual_repository_fixture_has_expected_provenance_counts",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-021",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_debug_asset_preserves_all_bytes_and_manifest_is_deterministic",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-022",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_invalid_fixture_does_not_create_partial_asset",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-023",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_rejects_blank_text_and_credential_fields",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-024",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_rejects_declared_count_or_section_provenance_mismatch",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-025",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_rejects_duplicate_json_properties",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-026",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_rejects_duplicate_verse_reference",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-027",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_rejects_invalid_chapter_and_verse_numbers",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-028",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_rejects_page_outside_source_and_unmapped_chapter_page",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-029",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_rejects_unknown_book_and_mismatched_name",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-030",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_rejects_unproven_status_promotion_and_changed_source",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-FIXTURE-031",
+      "case_name": "test_prepare_sample_content.SampleContentTests.test_release_or_main_output_is_forbidden_before_writing",
+      "requirements": [
+        "FR-17"
+      ],
+      "level": "fixture-unit",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "fixture_tests",
+      "apk_sha256": null,
+      "source_script": "scripts/android/test_prepare_sample_content.py",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-023",
+      "case_name": "vn.ngoiloibible.FeedbackFormTest.sendingDisablesRepeatedSubmissionAndEditing",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/FeedbackFormTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-ANDROID-024",
+      "case_name": "vn.ngoiloibible.FeedbackFormTest.validApprovedFormSubmitsAndRetainsDraftOnFailure",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/FeedbackFormTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-ANDROID-025",
+      "case_name": "vn.ngoiloibible.FeedbackGatewayTest.acceptedReplyMatchesRequestAndContainsNoUnchosenFields",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/FeedbackGatewayTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-ANDROID-026",
+      "case_name": "vn.ngoiloibible.FeedbackGatewayTest.unconfiguredAndUntrustedEndpointsNeverCallTransport",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/FeedbackGatewayTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-ANDROID-027",
+      "case_name": "vn.ngoiloibible.FeedbackGatewayTest.wrongReceiptOrServerErrorIsNeverReportedAsAccepted",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/FeedbackGatewayTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-ANDROID-001",
+      "case_name": "vn.ngoiloibible.PersonalStateStoreTest.blockedCommitDoesNotReturnSuccessOrRemoveExistingTarget",
+      "requirements": [
+        "FR-09",
+        "NFR-04"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-002",
+      "case_name": "vn.ngoiloibible.PersonalStateStoreTest.corruptStateIsReportedAndNotSilentlyRewritten",
+      "requirements": [
+        "FR-09",
+        "NFR-04"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-003",
+      "case_name": "vn.ngoiloibible.PersonalStateStoreTest.editionsKeepIndependentPersonalState",
+      "requirements": [
+        "FR-09",
+        "BR-02",
+        "BR-03"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-004",
+      "case_name": "vn.ngoiloibible.PersonalStateStoreTest.interruptedLegacyAtomicWriteRecoversBackup",
+      "requirements": [
+        "FR-09",
+        "NFR-04"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-005",
+      "case_name": "vn.ngoiloibible.PersonalStateStoreTest.stateRoundTripsAcrossNewStoreInstance",
+      "requirements": [
+        "FR-05",
+        "FR-09",
+        "FR-10",
+        "NFR-04"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-006",
+      "case_name": "vn.ngoiloibible.PersonalStateStoreTest.unresolvedReferencesArePreservedInsteadOfRemapped",
+      "requirements": [
+        "FR-05",
+        "FR-09",
+        "BR-02",
+        "BR-08"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-014",
+      "case_name": "vn.ngoiloibible.ReaderInteractionTest.locationPickerStartsAtCurrentChapterAndKeepsBookSearch",
+      "requirements": [
+        "FR-03",
+        "FR-07"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderInteractionTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-02.5"
+      ]
+    },
+    {
+      "id": "TEST-ANDROID-015",
+      "case_name": "vn.ngoiloibible.ReaderInteractionTest.saveVerseToolbarRemainsAnAlternativeToTappingText",
+      "requirements": [
+        "FR-09",
+        "FR-02",
+        "NFR-05"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderInteractionTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-06.4"
+      ]
+    },
+    {
+      "id": "TEST-ANDROID-016",
+      "case_name": "vn.ngoiloibible.ReaderInteractionTest.tappingVerseOpensItsAddressTextAndSaveAction",
+      "requirements": [
+        "FR-09",
+        "FR-02",
+        "NFR-05"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderInteractionTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-06.4"
+      ]
+    },
+    {
+      "id": "TEST-ANDROID-007",
+      "case_name": "vn.ngoiloibible.ReaderSmokeTest.accentFreeSearchFindsActualSampleReference",
+      "requirements": [
+        "FR-08",
+        "BR-05"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-008",
+      "case_name": "vn.ngoiloibible.ReaderSmokeTest.finalBookCanBeFoundAndOpenedBeyondFormerSample",
+      "requirements": [
+        "FR-03",
+        "FR-07"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-009",
+      "case_name": "vn.ngoiloibible.ReaderSmokeTest.fullContentContainsEveryBookAndChapterOffline",
+      "requirements": [
+        "FR-03",
+        "FR-04",
+        "FR-06",
+        "FR-17",
+        "BR-01"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-010",
+      "case_name": "vn.ngoiloibible.ReaderSmokeTest.longPsalmOutsideSampleCanBeOpenedAtItsLastVerse",
+      "requirements": [
+        "FR-03",
+        "FR-07"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-011",
+      "case_name": "vn.ngoiloibible.ReaderSmokeTest.settingsHasFeedbackAndNoSourceEntry",
+      "requirements": [
+        "FR-02",
+        "FR-15",
+        "FR-18",
+        "FR-19"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-ANDROID-012",
+      "case_name": "vn.ngoiloibible.ReaderSmokeTest.sourceCombinedRangeResolvesBothLabelsWithoutInventedVerses",
+      "requirements": [
+        "FR-04",
+        "FR-07",
+        "BR-01"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-013",
+      "case_name": "vn.ngoiloibible.ReaderSmokeTest.startsIntoOfflineReaderAndShowsBundledScripture",
+      "requirements": [
+        "FR-01",
+        "FR-04",
+        "FR-06"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance."
+    },
+    {
+      "id": "TEST-ANDROID-017",
+      "case_name": "vn.ngoiloibible.SearchHighlightUiTest.searchResultsDisplayYellowBoldMatchesWithoutChangingScripture",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/SearchHighlightUiTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.7"
+      ]
+    },
+    {
+      "id": "TEST-ANDROID-018",
+      "case_name": "vn.ngoiloibible.SearchHighlightUiTest.typingSearchTextDoesNotDisplayAClearButton",
+      "requirements": [
+        "FR-08",
+        "BR-04",
+        "BR-05"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/SearchHighlightUiTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-05.5"
+      ]
+    },
+    {
+      "id": "TEST-ANDROID-019",
+      "case_name": "vn.ngoiloibible.SettingsRevisionTest.aboutDisplaysTheExactProductOwnerContent",
+      "requirements": [
+        "FR-15"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-08.4"
+      ]
+    },
+    {
+      "id": "TEST-ANDROID-020",
+      "case_name": "vn.ngoiloibible.SettingsRevisionTest.correctedRevelationWordsAreBundledAndDisplayedWithoutSplitLetters",
+      "requirements": [
+        "FR-04",
+        "FR-17",
+        "BR-04"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-01.3"
+      ]
+    },
+    {
+      "id": "TEST-ANDROID-021",
+      "case_name": "vn.ngoiloibible.SettingsRevisionTest.installedApplicationHasTheRequestedLauncherAndInstallerLabel",
+      "requirements": [
+        "FR-01",
+        "FR-02"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-01.6"
+      ]
+    },
+    {
+      "id": "TEST-ANDROID-022",
+      "case_name": "vn.ngoiloibible.SettingsRevisionTest.settingsFooterChangesOnReentryButNotOnRecompositionOrRepeatedTabTap",
+      "requirements": [
+        "FR-19"
+      ],
+      "level": "android-instrumentation",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "device_tests",
+      "apk_sha256": "b4e1b26d32223d0360494cca0564ec5ede89c94efbb875a1f72eb573baf6ca62",
+      "source_script": "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "acceptance_criteria": [
+        "AC-13.3"
+      ]
+    },
+    {
+      "id": "TEST-MAIL-001",
+      "case_name": "Google quota and concurrent lock protect service",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-002",
+      "case_name": "accepted mail targets only owner mailbox and receipt echoes exact request",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-003",
+      "case_name": "changed payload with reused ID is rejected",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-004",
+      "case_name": "daily cap limits abuse without turning into an open mail relay",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-005",
+      "case_name": "disabled service sends nothing",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-006",
+      "case_name": "empty short long invalid type and injected email are rejected",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-007",
+      "case_name": "malformed JSON and excessive bodies are rejected",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-008",
+      "case_name": "optional contact is reply-to not mail recipient",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-009",
+      "case_name": "provider exception and subsequent retry do not claim success or resend",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-010",
+      "case_name": "recipient override and unknown fields are rejected",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-011",
+      "case_name": "same request retry sends exactly one email",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    },
+    {
+      "id": "TEST-MAIL-012",
+      "case_name": "server metadata does not persist message or contact text",
+      "requirements": [
+        "FR-18"
+      ],
+      "level": "backend-mock",
+      "status": "PASS",
+      "evidence_report": "reports/android/native-summary.json",
+      "evidence_group": "mail_tests",
+      "apk_sha256": null,
+      "source_script": "backend/feedback-apps-script/test.cjs",
+      "limitations": "Executed component/development-corpus coverage only;not full MVP,proofreading,licensing,TalkBack,performance or production feedback acceptance.",
+      "current_scope_note": "D-27 supersedes in-app form/send behavior; recorded results remain historical. Current contact cases/evidence in docs/releases/1.0.0."
+    }
+  ],
+  "latest_execution_report": "reports/builds/20261026-search-feedback-light-02/build.json",
+  "latest_execution_scope": "Separate0.1.0-dev D-23–D-25 run;legacy test records keep original artifacts. Current cases/source/coverage in latest build report."
+}

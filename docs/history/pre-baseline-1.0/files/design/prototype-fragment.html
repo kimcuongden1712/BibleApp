@@ -1,0 +1,178 @@
+<div id="nl-mockup" data-revision="0.3.0">
+  <div class="nl-review">
+    <span>NGÔI LỜI <span class="nl-review-dot">/</span> MOBILE PROTOTYPE</span>
+    <label>Màn hình <select id="nl-preview" aria-label="Màn hình xem trước">
+      <option value="reader">Đọc Kinh Thánh</option><option value="picker">Chọn đoạn</option>
+      <option value="search">Tìm kiếm</option><option value="saved">Đã lưu</option>
+      <option value="appearance">Hiển thị</option><option value="dark">Đọc tối</option>
+      <option value="empty">Không có kết quả</option><option value="settings">Cài đặt</option><option value="feedback">Góp ý</option>
+    </select></label>
+  </div>
+  <div class="nl-stage viz-dotted-background">
+    <div class="nl-device" id="nl-device" data-theme="system" aria-label="Ngôi lời: Bible Kinh Thánh, bản mẫu điện thoại">
+      <div class="nl-status"><span>9:41</span><span class="nl-status-icons"><i data-lucide="signal" aria-hidden="true"></i><i data-lucide="wifi" aria-hidden="true"></i><i data-lucide="battery-full" aria-hidden="true"></i></span></div>
+      <header class="nl-header"><div><span class="nl-wordmark">Ngôi lời<span class="nl-wordmark-period">.</span></span><span class="nl-edition">Kinh Thánh tiếng Việt</span></div><span class="nl-offline"><i data-lucide="circle-check" aria-hidden="true"></i> Có sẵn trên máy</span></header>
+      <div id="nl-body" class="nl-body"></div>
+      <div id="nl-chapter-nav" class="nl-chapter-nav"></div>
+      <nav class="nl-bottom-nav" aria-label="Điều hướng chính">
+        <button type="button" data-tab="reader"><i data-lucide="book-open" aria-hidden="true"></i><span>Đọc</span></button>
+        <button type="button" data-tab="search"><i data-lucide="search" aria-hidden="true"></i><span>Tìm kiếm</span></button>
+        <button type="button" data-tab="saved"><i data-lucide="bookmark" aria-hidden="true"></i><span>Đã lưu</span></button>
+        <button type="button" data-tab="settings"><i data-lucide="sliders-horizontal" aria-hidden="true"></i><span>Cài đặt</span></button>
+      </nav>
+      <div class="nl-home-indicator" aria-hidden="true"></div>
+      <div id="nl-overlay" class="nl-overlay" hidden></div>
+      <div id="nl-toast" class="nl-toast" role="status" aria-live="polite" hidden></div>
+    </div>
+  </div>
+  <div class="nl-review-foot"><span>Đọc · Tìm · Lưu · Cá nhân hóa</span><span>Dữ liệu minh họa · 4 chương</span></div>
+</div>
+<style>
+#nl-mockup{color-scheme:light dark;font-family:"Segoe UI",Arial,sans-serif;color:light-dark(#233a32,#e8ede7);width:100%;max-width:736px;margin:0 auto}
+#nl-mockup *{box-sizing:border-box}#nl-mockup button,#nl-mockup input,#nl-mockup select{font:inherit}#nl-mockup button{cursor:var(--cursor-interaction,pointer)}
+#nl-mockup .nl-review{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:12px 0 20px;font-size:11px;font-weight:600;letter-spacing:1.4px}#nl-mockup .nl-review-dot{padding:0 8px;opacity:.35}#nl-mockup .nl-review label{display:flex;gap:10px;align-items:center;font-size:12px;letter-spacing:0;font-weight:400}#nl-mockup .nl-review select{max-width:210px;padding:8px 28px 8px 10px;border:1px solid light-dark(#c8cec4,#52645a);background:light-dark(#fffef9,#1c3027);color:inherit;border-radius:8px;font-size:13px}
+#nl-mockup .nl-stage{display:flex;justify-content:center;align-items:flex-start;padding:24px 16px;background-color:light-dark(#edf0e9,#15221c);border-radius:12px}
+#nl-mockup .nl-device{--nl-paper:light-dark(#f7f4ed,#14241e);--nl-surface:light-dark(#fffef9,#1c3027);--nl-ink:light-dark(#233a32,#e8ede7);--nl-muted:light-dark(#5c6b62,#afbeb3);--nl-green:light-dark(#1f4b3e,#b6d0bc);--nl-on-green:light-dark(#fffef9,#173126);--nl-soft:light-dark(#e2ebdf,#304c3c);--nl-line:light-dark(#dcddd3,#385045);--nl-error:light-dark(#9e342b,#ffb4a9);--nl-font:20px;--nl-leading:1.78;position:relative;width:390px;max-width:100%;height:844px;border:1px solid var(--nl-line);border-radius:30px;background:var(--nl-paper);color:var(--nl-ink);overflow:hidden;box-shadow:0 18px 50px light-dark(#1d382519,#00000030)}
+#nl-mockup .nl-device[data-theme=light]{color-scheme:light}#nl-mockup .nl-device[data-theme=dark]{color-scheme:dark}
+#nl-mockup .nl-device button{color:inherit;background:none;border:0;padding:0}#nl-mockup .nl-device button:focus-visible,#nl-mockup .nl-device input:focus-visible,#nl-mockup .nl-device select:focus-visible{outline:2px solid var(--nl-green);outline-offset:2px}
+#nl-mockup .nl-device svg{width:20px;height:20px;stroke-width:1.6;flex-shrink:0;vertical-align:middle}#nl-mockup [hidden]{display:none!important}
+#nl-mockup .nl-status{height:34px;display:flex;justify-content:space-between;align-items:center;padding:9px 25px 0;font-size:13px;font-weight:600}#nl-mockup .nl-status-icons{display:flex;align-items:center;gap:5px}#nl-mockup .nl-status-icons svg{width:15px;height:15px}
+#nl-mockup .nl-header{height:82px;padding:15px 24px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px}#nl-mockup .nl-wordmark{font:29px/1.05 "Times New Roman",serif;letter-spacing:-1.2px;display:block;color:var(--nl-green)}#nl-mockup .nl-wordmark-period{color:var(--nl-muted)}#nl-mockup .nl-edition{display:block;font-size:9px;letter-spacing:1.7px;margin-top:8px;color:var(--nl-muted)}#nl-mockup .nl-offline{font-size:11px;white-space:nowrap;display:flex;align-items:center;gap:5px;color:var(--nl-green);padding-top:10px}#nl-mockup .nl-offline svg{width:13px;height:13px}
+#nl-mockup .nl-body{position:absolute;inset:116px 0 91px;overflow:hidden;display:flex;flex-direction:column}#nl-mockup .nl-body.nl-reading-body{bottom:151px}
+#nl-mockup .nl-reader-tools{padding:9px 19px 12px 24px;border-bottom:1px solid var(--nl-line);display:flex;align-items:center;justify-content:space-between;gap:8px;flex-shrink:0}#nl-mockup .nl-location{font-size:15px;min-height:44px;display:flex;align-items:center;gap:9px;font-weight:600;text-align:left}#nl-mockup .nl-location svg{width:16px;height:16px;color:var(--nl-muted)}#nl-mockup .nl-aa{font-family:"Times New Roman",serif;font-size:22px;min-width:44px;min-height:44px;border-radius:12px!important;background:var(--nl-surface)!important}
+#nl-mockup .nl-scroll{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--nl-line) transparent;flex:1;min-height:0}#nl-mockup .nl-reader{padding:26px 24px 40px}#nl-mockup .nl-overline{font-size:10px;letter-spacing:2px;font-weight:600;color:var(--nl-muted);text-transform:uppercase;margin:0 0 12px}#nl-mockup .nl-chapter-title{font:38px/1.15 "Times New Roman",serif;letter-spacing:-1.2px;margin:0 0 10px;color:var(--nl-ink);font-weight:400}#nl-mockup .nl-section-title{font-size:13px;font-weight:500;line-height:1.6;color:var(--nl-muted);margin:0 0 22px}#nl-mockup .nl-section-break{font-size:14px;font-weight:600;line-height:1.5;color:var(--nl-green);margin:25px 0 12px}
+#nl-mockup .nl-verse{display:block;position:relative;width:100%;font:var(--nl-font)/var(--nl-leading) "Times New Roman",serif!important;letter-spacing:.03px;text-align:left;margin:0 0 17px;padding:0 0 0 0!important;border-radius:6px!important;transition:background .12s ease}#nl-mockup .nl-verse:focus-visible{outline-offset:4px!important}#nl-mockup .nl-verse.nl-highlighted{background:var(--nl-soft)!important;box-shadow:0 0 0 8px var(--nl-soft)}#nl-mockup .nl-verse-number{font:11px/1 "Segoe UI",Arial,sans-serif;color:var(--nl-muted);vertical-align:super;margin-right:7px;letter-spacing:0}#nl-mockup .nl-verse-saved{position:absolute;left:-16px;top:9px;width:3px;height:18px;border-radius:2px;background:var(--nl-green)}
+#nl-mockup .nl-chapter-nav{position:absolute;left:0;right:0;bottom:91px;height:60px;border-top:1px solid var(--nl-line);display:flex;align-items:center;justify-content:space-between;padding:7px 14px;background:var(--nl-paper)}#nl-mockup .nl-chapter-nav button{display:flex;gap:6px;align-items:center;font-size:12px;min-height:44px;padding:0 8px}#nl-mockup .nl-chapter-nav button:disabled{opacity:.32;cursor:default}#nl-mockup .nl-chapter-nav .nl-chapter-small{color:var(--nl-muted);font-size:11px}
+#nl-mockup .nl-bottom-nav{position:absolute;left:0;right:0;bottom:21px;height:70px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--nl-line);background:var(--nl-surface);padding:8px 9px 4px}#nl-mockup .nl-bottom-nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;font-size:10px;color:var(--nl-muted);border-radius:14px}#nl-mockup .nl-bottom-nav button svg{width:21px;height:21px}#nl-mockup .nl-bottom-nav button[aria-current=page]{color:var(--nl-green);font-weight:600;background:var(--nl-soft)}#nl-mockup .nl-home-indicator{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:92px;height:4px;border-radius:4px;background:var(--nl-ink);opacity:.8}
+#nl-mockup .nl-page-head{padding:20px 24px 18px;flex-shrink:0}#nl-mockup .nl-page-title{font:34px/1.2 "Times New Roman",serif;letter-spacing:-1px;font-weight:400;margin:0 0 8px}#nl-mockup .nl-page-sub{font-size:13px;color:var(--nl-muted);line-height:1.6;margin:0}#nl-mockup .nl-search-box{margin-top:23px;display:flex;align-items:center;gap:8px;min-height:52px;border:1px solid var(--nl-line);background:var(--nl-surface);border-radius:13px;padding:0 12px}#nl-mockup .nl-search-box>svg{color:var(--nl-muted);width:19px}#nl-mockup .nl-search-box input{width:100%;min-width:0;min-height:48px;border:0;outline:none;background:none;color:var(--nl-ink);font-size:14px}#nl-mockup .nl-search-box input::placeholder{color:var(--nl-muted);opacity:.85}#nl-mockup .nl-icon-button{display:flex;align-items:center;justify-content:center;width:44px;height:44px;flex-shrink:0;border-radius:12px!important}#nl-mockup .nl-search-option{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font-size:12px;color:var(--nl-muted);gap:10px}#nl-mockup .nl-check{display:flex;align-items:center;gap:7px;min-height:44px}#nl-mockup .nl-check input{accent-color:var(--nl-green);width:16px;height:16px}#nl-mockup .nl-result-summary{font-size:11px;color:var(--nl-muted);padding:13px 24px;background:var(--nl-paper);border-top:1px solid var(--nl-line);border-bottom:1px solid var(--nl-line)}
+#nl-mockup .nl-results{padding:0 24px 24px}#nl-mockup .nl-result{width:100%;display:block;text-align:left;padding:20px 0!important;border-bottom:1px solid var(--nl-line)!important}#nl-mockup .nl-result-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}#nl-mockup .nl-ref{font-size:13px;color:var(--nl-green);font-weight:600}#nl-mockup .nl-result-text{font:17px/1.75 "Times New Roman",serif;margin:0;color:var(--nl-ink)}#nl-mockup mark{background:var(--nl-soft);color:var(--nl-green);border-radius:2px;padding:1px 2px}
+#nl-mockup .nl-empty{min-height:360px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:35px 28px;gap:14px}#nl-mockup .nl-empty-icon{display:flex;align-items:center;justify-content:center;width:72px;height:72px;border-radius:50%;background:var(--nl-soft);color:var(--nl-green);margin-bottom:8px}#nl-mockup .nl-empty-icon svg{width:28px;height:28px}#nl-mockup .nl-empty h3{font:25px/1.35 "Times New Roman",serif;margin:0;font-weight:400}#nl-mockup .nl-empty p{font-size:14px;line-height:1.7;color:var(--nl-muted);margin:0;max-width:270px}#nl-mockup .nl-primary{min-height:48px;background:var(--nl-green)!important;color:var(--nl-on-green)!important;border-radius:12px!important;padding:0 20px!important;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px}#nl-mockup .nl-secondary{min-height:44px;border:1px solid var(--nl-line)!important;border-radius:12px!important;padding:0 16px!important;font-size:14px}
+#nl-mockup .nl-saved-item{display:flex;gap:6px;align-items:center;border-bottom:1px solid var(--nl-line);padding:5px 0}#nl-mockup .nl-saved-item .nl-result{border-bottom:0!important;min-width:0;flex:1}#nl-mockup .nl-saved-item .nl-result-text{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}#nl-mockup .nl-saved-date{font-size:10px;color:var(--nl-muted);margin-top:10px;display:block}
+#nl-mockup .nl-settings-content{padding:0 24px 30px}#nl-mockup .nl-settings-label{margin:26px 0 10px;font-size:10px;letter-spacing:1.5px;color:var(--nl-muted);font-weight:600}#nl-mockup .nl-setting-row{width:100%;display:flex;align-items:center;gap:12px;text-align:left;min-height:70px;border-bottom:1px solid var(--nl-line)!important;padding:11px 0!important}#nl-mockup .nl-setting-row>svg{color:var(--nl-green);width:20px;height:20px}#nl-mockup .nl-setting-text{flex:1;min-width:0}#nl-mockup .nl-setting-title{display:block;font-size:14px;line-height:1.6}#nl-mockup .nl-setting-detail{display:block;font-size:11px;line-height:1.5;color:var(--nl-muted);margin-top:2px}#nl-mockup .nl-setting-row .nl-chevron{width:16px;color:var(--nl-muted)}#nl-mockup .nl-version{font-size:11px;text-align:center;margin-top:32px;color:var(--nl-muted);line-height:1.8}
+#nl-mockup .nl-overlay{position:absolute;inset:0;display:flex;align-items:flex-end;background:#09201670;z-index:10;isolation:isolate}#nl-mockup .nl-sheet{width:100%;max-height:84%;background:var(--nl-paper);border-radius:26px 26px 0 0;display:flex;flex-direction:column;overflow:hidden;padding:0 24px 24px;box-shadow:0 -8px 40px #00000010}#nl-mockup .nl-sheet-handle{width:34px;height:4px;border-radius:4px;background:var(--nl-line);margin:11px auto 6px;flex-shrink:0}#nl-mockup .nl-sheet-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:12px;flex-shrink:0}#nl-mockup .nl-sheet-heading h2{font:27px/1.25 "Times New Roman",serif;margin:0;font-weight:400}#nl-mockup .nl-sheet-heading .nl-sheet-back{display:flex;align-items:center;gap:7px;min-height:44px;font-size:12px;color:var(--nl-muted)}#nl-mockup .nl-sheet-sub{font-size:12px;color:var(--nl-muted);margin:0 0 18px;line-height:1.6}#nl-mockup .nl-picker-steps{display:flex;gap:18px;padding:5px 0 18px;font-size:12px;color:var(--nl-muted)}#nl-mockup .nl-picker-step.active{color:var(--nl-green);font-weight:600}#nl-mockup .nl-picker-step em{font-style:normal;font-size:10px;border:1px solid var(--nl-line);border-radius:50%;width:20px;height:20px;display:inline-flex;align-items:center;justify-content:center;margin-right:5px}#nl-mockup .nl-picker-step.active em{background:var(--nl-green);color:var(--nl-on-green);border-color:var(--nl-green)}#nl-mockup .nl-sheet .nl-search-box{margin-top:0;margin-bottom:14px;flex-shrink:0}#nl-mockup .nl-book-row{display:flex;align-items:center;justify-content:space-between;min-height:53px;width:100%;font-size:14px;border-bottom:1px solid var(--nl-line)!important;text-align:left}#nl-mockup .nl-book-row small{color:var(--nl-muted);font-size:11px;margin-left:10px}#nl-mockup .nl-book-row svg{width:15px;color:var(--nl-muted)}#nl-mockup .nl-book-row.selected{color:var(--nl-green);font-weight:600}#nl-mockup .nl-number-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;padding:0 0 16px}#nl-mockup .nl-number-button{min-width:0;min-height:48px;border:1px solid var(--nl-line)!important;border-radius:10px!important;background:var(--nl-surface)!important;font-size:16px}#nl-mockup .nl-number-button.selected{background:var(--nl-green)!important;color:var(--nl-on-green)!important;border-color:var(--nl-green)!important}
+#nl-mockup .nl-font-preview{padding:20px;border-radius:14px;background:var(--nl-surface);border:1px solid var(--nl-line);margin:0 0 22px}#nl-mockup .nl-font-preview p{font:var(--nl-font)/1.7 "Times New Roman",serif;margin:0 0 12px}#nl-mockup .nl-font-preview span{font-size:10px;color:var(--nl-muted)}#nl-mockup .nl-control-label{display:flex;align-items:center;justify-content:space-between;font-size:13px;margin:18px 0 12px}#nl-mockup .nl-font-control{display:flex;gap:10px;align-items:center}#nl-mockup .nl-font-control input{accent-color:var(--nl-green);min-width:0;flex:1;min-height:44px}#nl-mockup .nl-theme-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 25px}#nl-mockup .nl-theme-option{border:1px solid var(--nl-line)!important;border-radius:12px!important;min-height:80px;display:flex;flex-direction:column;gap:9px;align-items:center;justify-content:center;font-size:12px;background:var(--nl-surface)!important}#nl-mockup .nl-theme-option[aria-pressed=true]{border:2px solid var(--nl-green)!important;background:var(--nl-soft)!important;color:var(--nl-green)}#nl-mockup .nl-sheet .nl-primary{width:100%;flex-shrink:0}#nl-mockup .nl-selected-verse{font:19px/1.75 "Times New Roman",serif;margin:6px 0 20px}#nl-mockup .nl-action-meta{font-size:11px;color:var(--nl-muted);margin:0 0 20px}#nl-mockup .nl-toast{position:absolute;bottom:105px;left:20px;right:20px;border:1px solid var(--nl-line);border-radius:13px;background:var(--nl-green);color:var(--nl-on-green);padding:14px 17px;font-size:13px;line-height:1.5;z-index:20;box-shadow:0 6px 25px #00000020}
+#nl-mockup .nl-information{font-size:14px;line-height:1.75}#nl-mockup .nl-information p{margin:0 0 16px}#nl-mockup .nl-information dl{margin:20px 0}#nl-mockup .nl-information dt{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--nl-muted);margin-top:17px}#nl-mockup .nl-information dd{margin:5px 0 0;font-size:14px}#nl-mockup .nl-danger{color:var(--nl-error)!important}#nl-mockup .nl-confirm-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}#nl-mockup .nl-error-state{padding:12px 0 18px;font-size:13px;color:var(--nl-error);line-height:1.6}#nl-mockup .nl-suggested{padding:12px 24px;display:flex;gap:8px;flex-wrap:wrap}#nl-mockup .nl-suggested button{border:1px solid var(--nl-line);background:var(--nl-surface);border-radius:20px;padding:9px 12px;min-height:44px;font-size:12px;color:var(--nl-green)}
+#nl-mockup .nl-review-foot{font-size:10px;line-height:1.5;color:light-dark(#5c6b62,#aabbaf);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:15px 3px 0}
+@media(max-width:430px){#nl-mockup .nl-stage{padding:12px 0;background:none;border-radius:0}#nl-mockup .nl-device{border-radius:22px}#nl-mockup .nl-review{font-size:10px;letter-spacing:.8px;padding-bottom:4px}#nl-mockup .nl-review label{width:100%;justify-content:space-between}#nl-mockup .nl-review select{flex:1;max-width:220px}#nl-mockup .nl-header{padding-left:20px;padding-right:20px}#nl-mockup .nl-reader{padding-left:20px;padding-right:20px}#nl-mockup .nl-sheet{padding-left:20px;padding-right:20px}#nl-mockup .nl-wordmark{font-size:27px}#nl-mockup .nl-offline{font-size:10px}}
+@media(prefers-reduced-motion:reduce){#nl-mockup *{scroll-behavior:auto!important;transition:none!important}}
+
+/* Revision 0.2: readable controls, compact reading, accessible actions. */
+#nl-mockup .nl-status{height:28px;padding-top:5px}
+#nl-mockup .nl-header{height:60px;padding:7px 20px 9px;gap:8px}
+#nl-mockup .nl-wordmark{font-size:24px;letter-spacing:-.6px}
+#nl-mockup .nl-edition{font-size:12px;letter-spacing:0;margin-top:3px}
+#nl-mockup .nl-offline{font-size:12px;gap:4px;padding-top:0}
+#nl-mockup .nl-offline svg{width:14px;height:14px}
+#nl-mockup .nl-body{top:88px}
+#nl-mockup .nl-reader-tools{padding:3px 12px 3px 20px;gap:4px;min-height:56px}
+#nl-mockup .nl-location{font-size:15px;min-height:48px;min-width:0;flex:1;gap:4px}
+#nl-mockup .nl-location svg{width:14px;height:14px}
+#nl-mockup .nl-aa{min-width:48px;min-height:48px;font-size:22px;background:none!important}
+#nl-mockup .nl-verse-toolbar{display:flex;align-items:center;gap:4px;flex-shrink:0}
+#nl-mockup [data-action=verse-actions]{min-height:48px;min-width:68px;font-size:13px;display:flex;gap:5px;align-items:center;justify-content:center;white-space:nowrap;color:var(--nl-green)}
+#nl-mockup .nl-save-entry{width:auto}
+#nl-mockup [data-action=verse-actions] svg{width:18px;height:18px}
+#nl-mockup .nl-reader{padding:18px 20px 32px}
+#nl-mockup .nl-overline{font-size:12px;letter-spacing:1.1px;margin-bottom:6px}
+#nl-mockup .nl-chapter-title{font-size:28px;line-height:1.25;letter-spacing:-.4px;margin-bottom:14px}
+#nl-mockup .nl-section-title{font-size:15px;line-height:1.5;margin-bottom:15px}
+#nl-mockup .nl-reading-hint{font:13px/1.5 "Segoe UI",Arial,sans-serif;color:var(--nl-muted);padding:10px 12px;border-radius:10px;background:var(--nl-soft);margin:0 0 20px;display:flex;gap:8px;align-items:flex-start}
+#nl-mockup .nl-reading-hint svg{width:16px;height:16px;margin-top:2px}
+#nl-mockup .nl-reading-hint>span{flex:1;min-width:0}
+#nl-mockup .nl-reading-hint .nl-icon-button{margin:-8px -10px -8px -2px}
+#nl-mockup .nl-inline-section{display:block;font-size:16px;line-height:1.5}
+#nl-mockup .nl-verse{font:var(--nl-font)/var(--nl-leading) "Times New Roman",serif!important;letter-spacing:0;user-select:text;cursor:text}
+#nl-mockup .nl-verse-number{font-size:12px;margin-right:8px;user-select:none}
+#nl-mockup .nl-verse-saved{left:-12px}
+#nl-mockup .nl-chapter-nav{padding-left:10px;padding-right:10px}
+#nl-mockup .nl-chapter-nav button{min-height:48px;font-size:13px;gap:3px}
+#nl-mockup .nl-chapter-nav .nl-chapter-small{font-size:12px}
+#nl-mockup .nl-bottom-nav{height:70px;padding:6px 6px 4px;gap:3px}
+#nl-mockup .nl-bottom-nav button{font-size:12px;min-height:48px;gap:4px}
+#nl-mockup .nl-icon-button{min-width:48px;min-height:48px;width:48px;height:48px}
+#nl-mockup .nl-page-head{padding:17px 20px 15px}
+#nl-mockup .nl-page-title{font-size:30px}
+#nl-mockup .nl-page-sub{font-size:14px;line-height:1.5}
+#nl-mockup .nl-search-box{margin-top:17px;padding:0 4px 0 12px;gap:5px}
+#nl-mockup .nl-search-box input{font-size:16px;min-height:50px;outline-offset:0}
+#nl-mockup .nl-search-box input::-webkit-search-cancel-button,
+#nl-mockup .nl-search-box input::-webkit-search-decoration{-webkit-appearance:none;appearance:none;display:none}
+#nl-mockup .nl-search-option{font-size:13px;margin-top:7px}
+#nl-mockup .nl-check{min-height:48px}
+#nl-mockup .nl-check input{width:18px;height:18px}
+#nl-mockup .nl-result-summary{font-size:12px;line-height:1.5;padding:11px 20px}
+#nl-mockup .nl-results{padding-left:20px;padding-right:20px}
+#nl-mockup .nl-ref{font-size:14px}
+#nl-mockup .nl-result-text{font-size:18px;line-height:1.65}
+#nl-mockup mark,#nl-mockup .nl-highlight{color:var(--nl-green);background:var(--nl-soft);padding:0 2px;border-radius:2px;font-weight:600}
+#nl-mockup .nl-result{padding-top:16px!important;padding-bottom:16px!important}
+#nl-mockup .nl-saved-date{font-size:12px}
+#nl-mockup .nl-empty{min-height:0;padding:26px 20px;gap:12px}
+#nl-mockup .nl-empty h3{font-size:25px}
+#nl-mockup .nl-empty p{font-size:14px;line-height:1.6}
+#nl-mockup .nl-empty-icon{width:56px;height:56px;margin-bottom:3px}
+#nl-mockup .nl-primary,#nl-mockup .nl-secondary{min-height:48px;font-size:15px}
+#nl-mockup .nl-settings-content{padding:0 20px 24px}
+#nl-mockup .nl-settings-label{font-size:12px;letter-spacing:1px;margin-top:20px}
+#nl-mockup .nl-setting-row{min-height:74px;gap:10px}
+#nl-mockup .nl-setting-title{font-size:16px;line-height:1.4}
+#nl-mockup .nl-setting-detail{font-size:13px;line-height:1.4;margin-top:4px}
+#nl-mockup .nl-version{font-size:12px;margin-top:24px}
+#nl-mockup .nl-sheet{max-height:88%;padding:0 20px 20px}
+#nl-mockup .nl-sheet-heading{padding-bottom:9px}
+#nl-mockup .nl-sheet-heading h2{font-size:27px}
+#nl-mockup .nl-sheet-heading .nl-sheet-back{min-height:48px;font-size:14px}
+#nl-mockup .nl-sheet-sub{font-size:14px;line-height:1.5;margin-bottom:15px}
+#nl-mockup .nl-picker-steps{font-size:13px;gap:14px;padding-bottom:14px}
+#nl-mockup .nl-picker-step em{font-size:12px;width:23px;height:23px}
+#nl-mockup .nl-book-row{font-size:16px;min-height:56px;gap:8px}
+#nl-mockup .nl-book-row small{font-size:12px;white-space:nowrap;margin-left:4px}
+#nl-mockup .nl-number-grid{gap:8px}
+#nl-mockup .nl-number-button{min-height:48px}
+#nl-mockup .nl-font-preview{padding:16px;margin-bottom:14px}
+#nl-mockup .nl-font-preview span{font-size:12px}
+#nl-mockup .nl-control-label{font-size:15px;margin:12px 0 7px}
+#nl-mockup .nl-font-control input{min-height:48px}
+#nl-mockup .nl-theme-options{margin-bottom:18px}
+#nl-mockup .nl-theme-option{font-size:14px;min-height:78px}
+#nl-mockup .nl-action-meta{font-size:13px}
+#nl-mockup .nl-source-status{font-size:13px;line-height:1.6;background:var(--nl-soft);color:var(--nl-green);padding:12px;border-radius:10px;margin-bottom:16px}
+#nl-mockup .nl-information{font-size:15px;line-height:1.6}
+#nl-mockup .nl-information dt{font-size:12px;letter-spacing:.8px}
+#nl-mockup .nl-information dd{font-size:15px}
+#nl-mockup .nl-storage-alert{position:absolute;bottom:100px;left:14px;right:14px;z-index:30;border:1px solid var(--nl-error);border-radius:14px;padding:14px;background:var(--nl-surface);color:var(--nl-ink);font-size:14px;line-height:1.5;box-shadow:0 8px 28px #00000020}
+#nl-mockup .nl-storage-alert p{margin:0 0 10px}
+#nl-mockup .nl-storage-alert-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#nl-mockup .nl-storage-alert-actions button{min-height:48px;padding:0 14px!important;font-size:14px;border-radius:10px!important;border:1px solid var(--nl-line)!important}
+#nl-mockup .nl-storage-alert-actions [data-action=retry-save]{background:var(--nl-green)!important;color:var(--nl-on-green)!important;border-color:var(--nl-green)!important}
+#nl-mockup .nl-sheet .nl-storage-alert{position:static;margin:10px 0 14px;box-shadow:none;flex-shrink:0}
+#nl-mockup .nl-toast{font-size:14px;bottom:100px}
+#nl-mockup .nl-suggested{padding-left:20px;padding-right:20px}
+#nl-mockup .nl-suggested button{font-size:14px;min-height:48px}
+#nl-mockup .nl-sheet-back{font-size:14px!important;min-height:48px!important}
+/* Revision 0.3: feedback and a verse in the settings footer. */
+#nl-mockup .nl-settings-verse{margin:28px 0 4px;padding-top:24px;text-align:center;color:var(--nl-green)}
+#nl-mockup .nl-settings-verse::before{content:"";display:block;width:32px;height:2px;background:var(--nl-line);margin:0 auto 18px}
+#nl-mockup .nl-settings-verse blockquote{margin:0 0 10px}
+#nl-mockup .nl-settings-verse blockquote p{font:18px/1.7 "Times New Roman",serif;margin:0;overflow-wrap:anywhere}
+#nl-mockup .nl-settings-verse cite{font-size:13px;line-height:1.5;font-style:normal;color:var(--nl-muted)}
+#nl-mockup .nl-feedback-form{display:flex;flex-direction:column;min-height:0;flex:1;gap:16px}
+#nl-mockup .nl-feedback-fields{padding:0 3px 4px}
+#nl-mockup .nl-field-label{display:block;font-size:14px;line-height:1.5;margin:16px 0 7px;font-weight:600}
+#nl-mockup .nl-field-label span{font-weight:400;color:var(--nl-muted)}
+#nl-mockup .nl-feedback-form input,#nl-mockup .nl-feedback-form textarea,#nl-mockup .nl-feedback-form select{display:block;width:100%;min-width:0;min-height:48px;border:1px solid var(--nl-line);border-radius:12px;padding:11px 12px;background:var(--nl-surface);color:var(--nl-ink);font:16px/1.5 "Segoe UI",Arial,sans-serif}
+#nl-mockup .nl-feedback-form textarea{min-height:120px;resize:vertical;max-height:240px}
+#nl-mockup .nl-feedback-form input::placeholder,#nl-mockup .nl-feedback-form textarea::placeholder{color:var(--nl-muted);opacity:1}
+#nl-mockup .nl-feedback-form textarea:focus-visible{outline:2px solid var(--nl-green);outline-offset:2px}
+#nl-mockup .nl-feedback-caption{display:flex;justify-content:space-between;gap:8px;font-size:12px;line-height:1.5;color:var(--nl-muted);margin-top:7px}
+#nl-mockup .nl-field-hint{font-size:13px;line-height:1.5;color:var(--nl-muted);margin:7px 0 0}
+#nl-mockup .nl-feedback-demo{font-size:13px;line-height:1.5;color:var(--nl-green);background:var(--nl-soft);border-radius:10px;padding:12px;margin:16px 0 0}
+#nl-mockup .nl-feedback-preview .nl-feedback-demo{margin:0 0 14px}
+#nl-mockup .nl-feedback-preview dl{margin:0;font-size:15px;line-height:1.6}
+#nl-mockup .nl-feedback-preview dt{font-size:13px;color:var(--nl-muted);margin:16px 0 5px}
+#nl-mockup .nl-feedback-preview dd{margin:0;overflow-wrap:anywhere}
+#nl-mockup .nl-feedback-copy{white-space:pre-wrap}
+@media(max-width:350px){#nl-mockup .nl-reader-tools{padding-left:16px;padding-right:8px}#nl-mockup .nl-location{font-size:14px}#nl-mockup .nl-location svg{width:12px}#nl-mockup [data-action=verse-actions]{min-width:62px;font-size:12px;gap:3px}#nl-mockup .nl-offline{font-size:12px}#nl-mockup .nl-reader{padding-left:16px;padding-right:16px}#nl-mockup .nl-sheet{padding-left:16px;padding-right:16px}#nl-mockup .nl-picker-steps{gap:9px}#nl-mockup .nl-number-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<!-- NGOI_LOI_DATA_SLOT -->
+<!-- NGOI_LOI_APP_SLOT -->

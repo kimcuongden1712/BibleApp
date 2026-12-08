@@ -1,0 +1,49 @@
+{
+  "status": "preparation_completed_public_release_blocked",
+  "date": "2026-10-29",
+  "decisions": [
+    "D-26",
+    "D-27"
+  ],
+  "change": "CHG-013",
+  "native_build_report": "reports/builds/20261029-contact-only-01/build.json",
+  "native_tests": {
+    "passed": 36,
+    "api": 35,
+    "emulator": "5580",
+    "airplane": true
+  },
+  "policy": "draft_not_published_not_in_app_yet",
+  "listing": "draft_local_review",
+  "store_assets": [
+    {
+      "path": "release/store-assets/feature-graphic.png",
+      "size": [
+        1024,
+        500
+      ],
+      "mode": "RGB",
+      "bytes": 33386,
+      "sha256": "ea7f960f134784c2dd603c2595008de37c886f58f7ce36d06c5e01e8c6052d8a"
+    },
+    {
+      "path": "release/store-assets/icon-512.png",
+      "size": [
+        512,
+        512
+      ],
+      "mode": "RGBA",
+      "bytes": 16526,
+      "sha256": "a69bdf09fdc917901b9a948e878bddd1cca6ff356763f7062763523f4033ec7f"
+    }
+  ],
+  "permissions": "no INTERNET in merged APK",
+  "content_unchanged": true,
+  "aab": null,
+  "release_guard": "verified blocks unapproved content",
+  "sources_preserved": "docs/history/NL-REQ-1.1-docs-1.1.8/documents.zip",
+  "rights_verified": false,
+  "console_accessed": false,
+  "external_changes": false,
+  "git": "metadata unavailable;no init/commit/push"
+}

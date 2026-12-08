@@ -1,0 +1,59 @@
+{
+  "artifact": "Android 0.1.0-sample evidence snapshot",
+  "archived_at_utc": "2026-10-25T17:46:13.918679+00:00",
+  "archive": "reports/history/android-0.1.0-sample.zip",
+  "archive_sha256": "c8a6123fa6fdfa9fa4f1a7626a7e868a1d18381d375bfb6720ea15addd145cb8",
+  "source_summary_version": "0.1.0-sample",
+  "tested_apk_sha256": "27ebbaece4d3325ee3c5005dcc827193722c7bab6fe410f907794986016eb60f",
+  "apk_not_embedded": true,
+  "files": {
+    "reports/android/build.txt": {
+      "sha256": "1c2c1c597a5a10a49ede244294ce036bf5ee3233ba139d795e839491fcffbb67",
+      "bytes": 5869
+    },
+    "reports/android/core/TEST-vn.ngoiloibible.core.BibleContentTest.xml": {
+      "sha256": "7d08a0a24b01c579fee3b7072adce47a03abf95ea2eaaa32c40a382ec3ef4548",
+      "bytes": 2138
+    },
+    "reports/android/core/TEST-vn.ngoiloibible.core.BibleSearchTest.xml": {
+      "sha256": "3d98a891c5cbf39b4f18a3e90593ddeb804ba94262ab77a0a2eb43320874a37f",
+      "bytes": 2218
+    },
+    "reports/android/fixture-tests.txt": {
+      "sha256": "ec42c1089adc3b8fca8fdce42ceb3829b63208e0f85c8748a3c9dfc70eed26dc",
+      "bytes": 2046
+    },
+    "reports/android/instrumentation.json": {
+      "sha256": "3937624d84cbba7be644ee06ff5cc8106fc15852c86870af5b30eba43de6ad16",
+      "bytes": 5156
+    },
+    "reports/android/instrumentation.txt": {
+      "sha256": "6b33a876b021e93cdc2d3430bcb02b1f482f92080a752cd4eb8ca89da42963f5",
+      "bytes": 6025
+    },
+    "reports/android/lint.xml": {
+      "sha256": "661c354db1795d1bac5bd6576e8f687708be6c4890dc246b96aecc556348d89d",
+      "bytes": 6364
+    },
+    "reports/android/native-summary.json": {
+      "sha256": "41519c136fb2cce1aecd404944675790b8baa87066b1087b198472824e82b829",
+      "bytes": 15516
+    },
+    "reports/android/release-guard.txt": {
+      "sha256": "2da92ca6c0be16bc8f49f46453ab412a2a655af94e9684108de6c9a124f54f5d",
+      "bytes": 898
+    },
+    "reports/android/screens/reader.png": {
+      "sha256": "ab323cf446e6ae8599cc76933c4f7261eb7da7bf05412c7decb251ae420587b5",
+      "bytes": 282653
+    },
+    "reports/android/screens/settings-top.png": {
+      "sha256": "4b6f71a6c332c9e903e37873fe8e53ee07c38b0a85cc3e4327691d7f0187cca7",
+      "bytes": 178392
+    },
+    "reports/android/screens/settings.png": {
+      "sha256": "912c40052773fcbc1fb29614ae2b468aca033771e0d06e0624e0d6e28f8c9fad",
+      "bytes": 224937
+    }
+  }
+}

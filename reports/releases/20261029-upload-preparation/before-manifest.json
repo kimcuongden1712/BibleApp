@@ -1,0 +1,17 @@
+{
+  "purpose": "Preserve files before D-29 upload preparation",
+  "files": {
+    "app/build.gradle.kts": "5dc04ab4a130b8bc2e9bea69a7c3b203f8ecc6d9e527aae8a87a0745b94a62ac",
+    "scripts/docs/build_baseline_support.py": "8cd2f750f377d7ab4ebed0ebbaed8dbb653924717a7225174be767f73357278a",
+    "scripts/docs/validate_baseline.py": "d46f32e2a2a48ce100bdcfb2727366d70c2c242abc82e792f4ba7b7f09c1923d",
+    "docs/releases/1.0.0/readiness.json": "db9c19f0fa0bf8bc08c036e559d30a8ed3a775bbc32fdf7b17c515b45fb54325",
+    "docs/releases/1.0.0/README.md": "613c0c870a84917f386e97dbab6c022cfcab12a36a648adfff281c7ca274c8b7",
+    "docs/README.md": "1e874828c0be06afac5c161151a17af5bf6bd3dd4f02bebab0e2ff4e37e3e991",
+    "docs/00-governance/agent-handover.md": "bd98712d40a831517315db04b25c922c2d74f2124133c1a6fdafbec5fd69abad",
+    "docs/01-product/research-and-decisions.md": "c03b997242339bc80348dead4bd5734019a0c0a0754e4fb43bc7ac776f813410",
+    "docs/07-feedback/feedback-and-changes.md": "4f8ba2d466ece6d29ceecbf8830efbc74696859c0f36ad4db172e9fa18ee0ecf",
+    "docs/00-governance/baseline.md": "4e8f45461f8ac02b7d5b48ca4ec15c74b0ec1bf37e675d0ff3e2f08d56e4d70f"
+  },
+  "archive": "before.zip",
+  "archive_sha256": "1388a67ad764da5cc5e494c0d22b0625b8005e742bc7405b84cc4d6b0e5e61ab"
+}

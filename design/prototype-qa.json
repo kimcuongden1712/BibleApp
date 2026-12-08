@@ -1,0 +1,97 @@
+{
+  "status": "passed",
+  "generatedAt": "2026-10-25T01:36:46.795Z",
+  "prototypeSha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+  "runtimeErrors": [],
+  "checks": 25,
+  "checkNames": [
+    "reading starts directly with semantic text and navigation icons",
+    "book chapter verse picker opens the exact passage",
+    "keyboard accessible verse action saves and reopens the exact verse",
+    "preview switching preserves reviewer-created bookmarks",
+    "accent free search returns whole word matches and highlights them",
+    "reference alias STK resolves without replacing the requested passage",
+    "ambiguous book alias requires an explicit selection",
+    "invalid reference does not navigate or erase the query",
+    "edit search preserves text while clear search is a separate action",
+    "empty search guidance reflects the accent setting",
+    "search exposes one custom clear control and suppresses the browser duplicate",
+    "modal makes background inert and restores keyboard focus",
+    "font and theme changes persist through reload",
+    "delete confirmation can cancel without changing bookmarks",
+    "returning from another tab restores the same reading passage",
+    "returning from a result restores the search-list position",
+    "settings removes the source row and exposes feedback",
+    "settings footer quotes a real full verse with a stable matching reference",
+    "random footer can select different source verses across app sessions",
+    "feedback form validates input and keeps the draft when reopened",
+    "feedback submit shows an honest local preview without discarding the draft",
+    "feedback form keeps its submit control reachable on short narrow screens",
+    "controls remain visible at narrow and short viewports",
+    "primary reading controls and number cells have roomy touch targets",
+    "large reading font does not hide controls or create horizontal overflow"
+  ],
+  "viewportChecks": [
+    {
+      "width": 320,
+      "height": 640,
+      "scrollWidth": 320,
+      "deviceWidth": 304,
+      "deviceHeight": 537,
+      "navTop": 518,
+      "navBottom": 588,
+      "navLabelFont": 12,
+      "editionFont": 12
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "scrollWidth": 360,
+      "deviceWidth": 344,
+      "deviceHeight": 537,
+      "navTop": 518,
+      "navBottom": 588,
+      "navLabelFont": 12,
+      "editionFont": 12
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "deviceWidth": 374,
+      "deviceHeight": 741,
+      "navTop": 722,
+      "navBottom": 792,
+      "navLabelFont": 12,
+      "editionFont": 12
+    },
+    {
+      "width": 736,
+      "height": 1100,
+      "scrollWidth": 736,
+      "deviceWidth": 390,
+      "deviceHeight": 844,
+      "navTop": 893.34375,
+      "navBottom": 963.34375,
+      "navLabelFont": 12,
+      "editionFont": 12
+    }
+  ],
+  "screens": [
+    "01-reader.png",
+    "02-picker.png",
+    "03-search.png",
+    "04-saved.png",
+    "05-appearance.png",
+    "06-reader-dark.png",
+    "07-search-empty.png",
+    "08-settings.png",
+    "09-feedback.png",
+    "10-feedback-preview.png"
+  ],
+  "limitations": [
+    "Local presentation prototype, not a native mobile build.",
+    "Four sample chapters; source content remains unreviewed.",
+    "A 40px reading sample does not certify native system-font scaling or TalkBack/VoiceOver."
+  ]
+}

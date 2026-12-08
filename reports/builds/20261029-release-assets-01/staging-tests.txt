@@ -1,0 +1,8 @@
+test_corruption_does_not_replace_existing_destination (test_prepare_release_content.ReleaseStagingTest.test_corruption_does_not_replace_existing_destination) ... ok
+test_repeated_staging_is_deterministic_and_does_not_modify_source (test_prepare_release_content.ReleaseStagingTest.test_repeated_staging_is_deterministic_and_does_not_modify_source) ... ok
+test_staging_preserves_bytes_and_approval_status (test_prepare_release_content.ReleaseStagingTest.test_staging_preserves_bytes_and_approval_status) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.151s
+
+OK

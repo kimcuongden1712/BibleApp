@@ -1,0 +1,16 @@
+{
+  "archive": "android-0.3.0-run1-failed.zip",
+  "archive_sha256": "afe35adad058a9b97c534b415f3051b6e46cb235416fc0cf5112118ff4617420",
+  "files": {
+    "reports/android/instrumentation.json": {
+      "sha256": "458e3dc1dc99c079280ed1a1d11b4217fa6ebcfee85a7eb6a4df2c52d1beff38"
+    },
+    "reports/android/instrumentation.txt": {
+      "sha256": "b77c2253a46c593f6cf7ad234164cc734418552f13c37286f9d3d32f7f653f8b"
+    },
+    "reports/android/build.txt": {
+      "sha256": "8a986607f516212a3698b734d2c45923317d6bed078d74daa0aafa53f8c86927"
+    }
+  },
+  "result": "21PASS1FAIL; picker input retained correct EditableText but assertTextEquals also compared TextField label. Fix assertion to compare exact EditableText; capture modal content tag rather than activity root."
+}

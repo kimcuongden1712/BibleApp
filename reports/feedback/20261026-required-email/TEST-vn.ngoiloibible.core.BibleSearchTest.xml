@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.ngoiloibible.core.BibleSearchTest" tests="15" skipped="0" failures="0" errors="0" timestamp="2026-10-26T07:06:28.311Z" hostname="AT89_DESK" time="0.035">
+  <properties/>
+  <testcase name="reference names aliases and no accent forms open the same exact target" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.006"/>
+  <testcase name="result order follows declared books chapters and verse labels" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.002"/>
+  <testcase name="cached keyword views preserve ranged source text and return each unit once" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.003"/>
+  <testcase name="invalid and out of fixture references never return a replacement verse" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.005"/>
+  <testcase name="composed and decomposed Unicode have identical strict results" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.002"/>
+  <testcase name="empty input is distinct from no matches" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.002"/>
+  <testcase name="ambiguous initial exposes every candidate without guessing from fixture availability" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.001"/>
+  <testcase name="Vietnamese accents and crossed d fold only when requested" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.001"/>
+  <testcase name="colliding reviewed aliases require explicit book selection" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.002"/>
+  <testcase name="tokens split on whitespace without silently splitting punctuation" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.002"/>
+  <testcase name="reference inside a source range returns the original whole range and never fills a gap" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.002"/>
+  <testcase name="all complete query tokens must occur in the same verse" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.002"/>
+  <testcase name="injected reviewed aliases replace fixture assumptions" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.001"/>
+  <testcase name="normalization never rewrites the displayed source text" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.001"/>
+  <testcase name="query regex metacharacters are literal not executable patterns" classname="vn.ngoiloibible.core.BibleSearchTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

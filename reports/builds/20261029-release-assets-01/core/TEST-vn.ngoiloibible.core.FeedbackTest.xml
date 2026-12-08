@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.ngoiloibible.core.FeedbackTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-10-29T02:56:59.834Z" hostname="AT89_DESK" time="0.024">
+  <properties/>
+  <testcase name="email is mandatory and invalid addresses never become pending requests" classname="vn.ngoiloibible.core.FeedbackTest" time="0.008"/>
+  <testcase name="editing any payload field creates another request" classname="vn.ngoiloibible.core.FeedbackTest" time="0.002"/>
+  <testcase name="accepted request can be followed by intentional identical new feedback" classname="vn.ngoiloibible.core.FeedbackTest" time="0.002"/>
+  <testcase name="completing a different request does not discard pending retry" classname="vn.ngoiloibible.core.FeedbackTest" time="0.001"/>
+  <testcase name="retry of unchanged draft retains ID including trimmed input" classname="vn.ngoiloibible.core.FeedbackTest" time="0.001"/>
+  <testcase name="invalid message email and type are rejected before sending" classname="vn.ngoiloibible.core.FeedbackTest" time="0.008"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

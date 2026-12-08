@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "store_character_limits",
+      "passed": true,
+      "details": {
+        "title": 26,
+        "short_description": 74,
+        "full_description": 1156
+      }
+    },
+    {
+      "name": "store_asset_icon-512.png",
+      "passed": true,
+      "details": {
+        "width": 512,
+        "height": 512,
+        "bit_depth": 8,
+        "color_type": 6,
+        "bytes": 16526,
+        "sha256": "a69bdf09fdc917901b9a948e878bddd1cca6ff356763f7062763523f4033ec7f"
+      }
+    },
+    {
+      "name": "store_asset_feature-graphic.png",
+      "passed": true,
+      "details": {
+        "width": 1024,
+        "height": 500,
+        "bit_depth": 8,
+        "color_type": 2,
+        "bytes": 33386,
+        "sha256": "ea7f960f134784c2dd603c2595008de37c886f58f7ce36d06c5e01e8c6052d8a"
+      }
+    },
+    {
+      "name": "policy_explicit_draft_and_no_scripts_forms",
+      "passed": true,
+      "details": "Local HTML only, not a public policy URL"
+    },
+    {
+      "name": "policy_mobile_desktop_layout",
+      "passed": true,
+      "details": {
+        "checks": [
+          {
+            "viewport": 390,
+            "scroll": 390,
+            "headings": 8,
+            "draft": true,
+            "hasInputs": false
+          },
+          {
+            "viewport": 1280,
+            "scroll": 1280,
+            "headings": 8,
+            "draft": true,
+            "hasInputs": false
+          }
+        ],
+        "externalRequests": 0,
+        "scope": "Local draft visual/layout verification; no hosting or public URL"
+      }
+    },
+    {
+      "name": "current_source_apk_device_binding",
+      "passed": true,
+      "details": "Source/APK hashes, not a release AAB"
+    },
+    {
+      "name": "contact_only_native_cases",
+      "passed": true,
+      "details": [
+        {
+          "name": "vn.ngoiloibible.FeedbackFormTest.contactDisplaysExactOwnerCopyWithoutInputOrSendButton",
+          "status": "PASS",
+          "status_code": 0,
+          "failure": null
+        },
+        {
+          "name": "vn.ngoiloibible.FeedbackFormTest.installedApplicationDoesNotRequestInternetPermission",
+          "status": "PASS",
+          "status_code": 0,
+          "failure": null
+        },
+        {
+          "name": "vn.ngoiloibible.FeedbackFormTest.contactSheetCanCloseWithoutSendingAnything",
+          "status": "PASS",
+          "status_code": 0,
+          "failure": null
+        }
+      ]
+    },
+    {
+      "name": "no_internet_or_runtime_transport",
+      "passed": true,
+      "details": "Merged APK manifest and DEX; historical mock transport is in test source set only"
+    },
+    {
+      "name": "corpus_unchanged",
+      "passed": true,
+      "details": "37940adf7a7c1d7b951faec99047e65798bcafcd254fcb3951f08cb0bb7e7cbb"
+    },
+    {
+      "name": "release_remains_honestly_blocked",
+      "passed": true,
+      "details": [
+        "content_license_verified",
+        "content_review_approved",
+        "external_mail_retention_approved",
+        "production_package_confirmed_in_console",
+        "upload_signing_configured",
+        "release_content_loader_integrated",
+        "release_acceptance_passed",
+        "public_policy_url",
+        "aab",
+        "source_release_guard_still_active"
+      ]
+    }
+  ],
+  "limits": "Local draft/build consistency. No license approval, hosting, AAB/production tests, Console actions or publish."
+}

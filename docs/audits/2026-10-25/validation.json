@@ -1,0 +1,163 @@
+{
+  "validated_at_utc": "2026-10-25T09:05:29.233985+00:00",
+  "status": "passed_for_document_integrity_only",
+  "phase": "Stage1/2 only;consolidation awaits owner review",
+  "baseline_status": "draft_unapproved;Git repository unavailable",
+  "checks": [
+    {
+      "name": "original_files_preserved",
+      "passed": true,
+      "details": {
+        "files_rehashed": 88,
+        "changed_or_missing": []
+      }
+    },
+    {
+      "name": "no_other_new_files_outside_audit",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "inventory_complete_unique_snapshot_ids",
+      "passed": true,
+      "details": {
+        "rows": 92,
+        "missing_fields": [],
+        "invalid_status": [],
+        "ids_scope": "Audit snapshot IDs; existing product identifiers preserved."
+      }
+    },
+    {
+      "name": "local_markdown_targets_exist",
+      "passed": true,
+      "details": {
+        "targets_checked": 108,
+        "broken_targets": [],
+        "limitations": "File targets only; remote availability and heading fragments not certified."
+      }
+    },
+    {
+      "name": "existing_definition_counts_and_uniqueness",
+      "passed": true,
+      "details": {
+        "definitions": {
+          "FR": {
+            "count": 17,
+            "unique": 17,
+            "expected_count": 17
+          },
+          "NFR": {
+            "count": 8,
+            "unique": 8,
+            "expected_count": 8
+          },
+          "BR": {
+            "count": 13,
+            "unique": 13,
+            "expected_count": 13
+          },
+          "US": {
+            "count": 12,
+            "unique": 12,
+            "expected_count": 12
+          },
+          "AC": {
+            "count": 48,
+            "unique": 48,
+            "expected_count": 48
+          },
+          "PDF-AC": {
+            "count": 12,
+            "unique": 12,
+            "expected_count": 12
+          }
+        },
+        "limitations": "Uniqueness of canonical definitions in original defining files, not repeated references across documents."
+      }
+    },
+    {
+      "name": "every_existing_fr_has_backlog_story_link",
+      "passed": true,
+      "details": {
+        "linked_requirements": 17,
+        "unmapped": [],
+        "limitations": "A story link is not proof of item approval, per-AC coverage or completed implementation."
+      }
+    },
+    {
+      "name": "traceability_uses_actual_existing_case_names",
+      "passed": true,
+      "details": {
+        "report_cases": 29,
+        "errors": [],
+        "tests_rerun": false
+      }
+    },
+    {
+      "name": "traceability_snapshot_has_all_fr_nfr_and_unassigned_changes",
+      "passed": true,
+      "details": {
+        "rows": 27,
+        "missing_requirements": [],
+        "unassigned_changes": 2,
+        "missing_fields": [],
+        "limitations": "BR/PDF-AC detailed mapping and GOAL/TEST/REL registry remain consolidation work; inferred links are marked."
+      }
+    },
+    {
+      "name": "existing_reports_match_current_html",
+      "passed": true,
+      "details": {
+        "html_sha256": "c8a2240f70c77e93929faa6b3452b10f8e79e6c796a71030a91dc513a985299c",
+        "recorded_checks": [
+          25,
+          4
+        ],
+        "recorded_status": [
+          "passed",
+          "passed"
+        ],
+        "tests_rerun": false,
+        "scope": "Evidence linkage only; no native acceptance certification."
+      }
+    },
+    {
+      "name": "captured_assembly_and_fixture_checks",
+      "passed": true,
+      "details": {
+        "snapshot_results": {
+          "html_matches_sources": true,
+          "inline_matches_sources": true,
+          "fixture_json_js_equal": true,
+          "generated_fragment_bytes": 96800
+        },
+        "unchanged_sources_since_snapshot": true
+      }
+    },
+    {
+      "name": "audit_findings_have_unique_ids",
+      "passed": true,
+      "details": {
+        "findings": 20,
+        "unique": 20,
+        "open": "All remain findings or proposed actions; no source conflict silently resolved."
+      }
+    },
+    {
+      "name": "stage_1_2_package_present",
+      "passed": true,
+      "details": {
+        "missing": []
+      }
+    }
+  ],
+  "not_performed": [
+    "Native build or tests",
+    "Application test rerun",
+    "Full scripture proofreading",
+    "Live Figma or external policy verification",
+    "PO approval or baseline freeze",
+    "Application/dependency/data/design source modifications"
+  ],
+  "known_findings_remain_open": 20
+}

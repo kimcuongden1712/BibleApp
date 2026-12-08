@@ -1,0 +1,362 @@
+{
+  "baseline": "NL-REQ-1.1",
+  "validated_at_utc": "2026-10-29T05:02:12.682574+00:00",
+  "status": "passed_documentation_checks",
+  "checks": [
+    {
+      "name": "historical_88_files_preserved",
+      "passed": true,
+      "details": {
+        "file_count": 88,
+        "errors": []
+      }
+    },
+    {
+      "name": "previous_document_revision_preserved",
+      "passed": true,
+      "details": {
+        "revision": "1.0.0",
+        "files": 35,
+        "errors": []
+      }
+    },
+    {
+      "name": "pre_d18_source_and_documents_preserved",
+      "passed": true,
+      "details": {
+        "revision": "1.0.1",
+        "files": 104,
+        "errors": []
+      }
+    },
+    {
+      "name": "current_baseline_manifest_matches",
+      "passed": true,
+      "details": {
+        "files": 376,
+        "modified_or_missing": []
+      }
+    },
+    {
+      "name": "application_scripts_assets_data_unchanged",
+      "passed": true,
+      "details": {
+        "protected_files": 75,
+        "changes": []
+      }
+    },
+    {
+      "name": "local_markdown_targets_resolve",
+      "passed": true,
+      "details": {
+        "checked": 718,
+        "broken": [],
+        "scope": "File targets only;remote availability/heading fragments not certified."
+      }
+    },
+    {
+      "name": "canonical_ids_counts_unique_definitions",
+      "passed": true,
+      "details": {
+        "counts": {
+          "GOAL": {
+            "count": 3,
+            "unique": 3,
+            "expected": 3
+          },
+          "FR": {
+            "count": 19,
+            "unique": 19,
+            "expected": 19
+          },
+          "NFR": {
+            "count": 8,
+            "unique": 8,
+            "expected": 8
+          },
+          "BR": {
+            "count": 13,
+            "unique": 13,
+            "expected": 13
+          },
+          "R": {
+            "count": 6,
+            "unique": 6,
+            "expected": 6
+          },
+          "C": {
+            "count": 9,
+            "unique": 9,
+            "expected": 9
+          },
+          "A": {
+            "count": 3,
+            "unique": 3,
+            "expected": 3
+          },
+          "D": {
+            "count": 29,
+            "unique": 29,
+            "expected": 29
+          },
+          "US": {
+            "count": 14,
+            "unique": 14,
+            "expected": 14
+          },
+          "AC": {
+            "count": 63,
+            "unique": 63,
+            "expected": 63
+          },
+          "PDF-AC": {
+            "count": 12,
+            "unique": 12,
+            "expected": 12
+          }
+        },
+        "duplicate_ac": [],
+        "scope": "Definition sites only;cross-reference occurrences are not duplicate definitions."
+      }
+    },
+    {
+      "name": "approved_66_book_codes_match_implementation",
+      "passed": true,
+      "details": {
+        "codes": 66,
+        "catalogue_rows": 66,
+        "scope": "Approved catalogue versus implementation;not Android UI execution."
+      }
+    },
+    {
+      "name": "all_mvp_fr_have_observable_ac_and_all_ac_link_to_fr",
+      "passed": true,
+      "details": {
+        "ac_count": 63,
+        "mvp_fr_count": 15,
+        "problems": [],
+        "must_without_ac": [],
+        "scope": "Structural linkage;observable wording also reviewed manually;not application test result."
+      }
+    },
+    {
+      "name": "legacy_us_ac_identifiers_retained",
+      "passed": true,
+      "details": {
+        "old_ac": 48,
+        "retained_ac": 48,
+        "old_us": 12,
+        "retained_us": 12
+      }
+    },
+    {
+      "name": "pdf_acceptance_ids_and_text_preserved",
+      "passed": true,
+      "details": {
+        "criteria": 12
+      }
+    },
+    {
+      "name": "test_registry_case_names_scope_evidence_valid",
+      "passed": true,
+      "details": {
+        "registered": 172,
+        "recorded_browser": 29,
+        "executed_component_or_sample": 128,
+        "planned_not_run": 15,
+        "problems": [],
+        "tests_rerun_by_document_validator": false
+      }
+    },
+    {
+      "name": "traceability_complete_unique_references",
+      "passed": true,
+      "details": {
+        "rows": 52,
+        "missing_items": [],
+        "ac_not_linked": [],
+        "problems": [],
+        "scope": "Relationships are not proof that all tests ran or passed."
+      }
+    },
+    {
+      "name": "traceability_registry_links_bidirectional",
+      "passed": true,
+      "details": {
+        "unsupported_or_missing_pairs": []
+      }
+    },
+    {
+      "name": "legacy_paths_have_single_current_authority",
+      "passed": true,
+      "details": {
+        "redirects": 10,
+        "bad": []
+      }
+    },
+    {
+      "name": "complete_spec_and_handover_entry_points",
+      "passed": true,
+      "details": {
+        "missing": []
+      }
+    },
+    {
+      "name": "native_evidence_and_explicit_pending_sources",
+      "passed": true,
+      "details": {
+        "source_files_checked": 45,
+        "changed_sources": [
+          "app/src/main/AndroidManifest.xml",
+          "app/src/androidTest/java/vn/ngoiloibible/FeedbackFormTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/FeedbackGatewayTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/ReaderInteractionTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/SearchHighlightUiTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt",
+          "app/src/debug/assets/bible_content.json",
+          "app/src/debug/assets/bible_content.manifest.json",
+          "app/src/main/java/vn/ngoiloibible/AppState.kt",
+          "app/src/main/java/vn/ngoiloibible/BibleViewModel.kt",
+          "app/src/main/java/vn/ngoiloibible/data/BibleContentLoader.kt",
+          "app/src/main/java/vn/ngoiloibible/data/FeedbackGateway.kt",
+          "app/src/main/java/vn/ngoiloibible/data/PersonalStateStore.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/ReaderScreen.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/Screens.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/Theme.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/BibleModels.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/BibleSearch.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/Feedback.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt",
+          "backend/feedback-apps-script/Code.gs",
+          "backend/feedback-apps-script/test.cjs",
+          "app/build.gradle.kts",
+          "app/gradle.lockfile"
+        ],
+        "local_apk": "hash verified",
+        "pending_source_record_valid": true,
+        "build_configuration_only_delta_verified": true,
+        "compiled_runtime_delta_device_NOT_RUN": [
+          "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt"
+        ],
+        "native_files": [
+          "build.gradle.kts",
+          "gradlew",
+          "app/build.gradle.kts",
+          "app/src/androidTest/java/vn/ngoiloibible/FeedbackFormTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/FeedbackGatewayTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/PersonalStateStoreTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/PrototypeParityTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/ReaderInteractionTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/ReaderSmokeTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/SearchHighlightUiTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/SettingsRevisionTest.kt",
+          "app/src/androidTest/java/vn/ngoiloibible/data/FeedbackGateway.kt",
+          "app/src/main/AndroidManifest.xml",
+          "app/src/main/java/vn/ngoiloibible/AppState.kt",
+          "app/src/main/java/vn/ngoiloibible/BibleViewModel.kt",
+          "app/src/main/java/vn/ngoiloibible/MainActivity.kt",
+          "app/src/main/java/vn/ngoiloibible/data/BibleContentLoader.kt",
+          "app/src/main/java/vn/ngoiloibible/data/PersonalStateStore.kt",
+          "app/src/main/java/vn/ngoiloibible/data/SampleContentLoader.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/BibleApp.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/ReaderScreen.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/Screens.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/Sheets.kt",
+          "app/src/main/java/vn/ngoiloibible/ui/Theme.kt",
+          "core/build.gradle.kts",
+          "core/src/main/kotlin/vn/ngoiloibible/core/BibleModels.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/BibleSearch.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/BookLabels.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/ContentPackageContract.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/Feedback.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/SearchHighlight.kt",
+          "core/src/main/kotlin/vn/ngoiloibible/core/SearchHistory.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/BibleContentTest.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/BibleSearchTest.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/ContentPackageContractTest.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/FeedbackTest.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/SearchEnhancementsTest.kt",
+          "core/src/test/kotlin/vn/ngoiloibible/core/SearchHighlightTest.kt",
+          "reports/builds/20261029-release-assets-01/DO_NOT_UPLOAD-release-smoke.apk"
+        ],
+        "scope": "Recorded0.4.0 evidence remains historical;current execution status is bound separately by source/APK hashes in the change record."
+      }
+    },
+    {
+      "name": "full_content_provenance_and_runtime_match",
+      "passed": true,
+      "details": {
+        "counts": {
+          "books": 66,
+          "chapters": 1189,
+          "verse_units": 31082,
+          "covered_verse_labels": 31086,
+          "range_units": 4,
+          "source_gaps": 15
+        },
+        "errors": [],
+        "limitation": "Source preservation and mechanically derived labels only;not proofreading or licensing approval."
+      }
+    },
+    {
+      "name": "release_content_staging_integrity",
+      "passed": true,
+      "details": {
+        "errors": [],
+        "scope": "Technical staging only;no rights or publication approval."
+      }
+    }
+  ],
+  "git_observations": [
+    {
+      "command": [
+        "git",
+        "rev-parse",
+        "--show-toplevel"
+      ],
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    {
+      "command": [
+        "git",
+        "branch",
+        "--show-current"
+      ],
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: not a git repository (or any of the parent directories): .git"
+    },
+    {
+      "command": [
+        "git",
+        "status",
+        "--short",
+        "--branch"
+      ],
+      "exit_code": 128,
+      "stdout": "",
+      "stderr": "fatal: not a git repository (or any of the parent directories): .git"
+    }
+  ],
+  "tests_rerun_by_document_validator": false,
+  "native_test_evidence": "reports/android/native-summary.json",
+  "browser_tests_rerun": false,
+  "pending_android_changes": true,
+  "product_scope": "D-29;docs1.1.13;policy URL integration compiled;device verification pending;not public release or full MVP acceptance",
+  "not_certified": [
+    "Full native acceptance or public release readiness",
+    "Bible licensing/full proofreading",
+    "Live Figma state",
+    "Production feedback recipient/transport"
+  ],
+  "known_open_work": "See technical specification,verification and handover."
+}

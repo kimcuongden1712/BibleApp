@@ -1,0 +1,26 @@
+{
+  "status": "PASS_LOCAL_POLICY_UPDATE_REMOTE_NOT_VERIFIED",
+  "source": "Owner explicit confirmation;continuation D-29/CHG-015",
+  "date": "2026-10-29",
+  "checks": {
+    "retention_12_months": true,
+    "deletion_email": true,
+    "effective_and_updated_date": true,
+    "unapproved_response_sla_absent": true,
+    "draft_placeholders_removed": true,
+    "html_contains_retention_and_dates": true
+  },
+  "files_sha256": {
+    "docs/releases/1.0.0/privacy-policy.vi.md": "23dbf789c72d8f643a199784fc71af360e3cb1adeca463bf6c57a76604a4351c",
+    "release/privacy-policy.html": "bb23b505e44442868bd1db753818b328c284f3d6164caf2f966615fc59e0127f"
+  },
+  "public_site_changed": false,
+  "public_site_rechecked": false,
+  "app_source_changed": false,
+  "new_build_or_upload": false,
+  "limitations": [
+    "Owner must update and publish Google Sites page",
+    "No 30-day response or deletion SLA approved",
+    "No hash-specific whole-policy/public-release approval inferred"
+  ]
+}

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.ngoiloibible.core.SearchHighlightTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2026-10-29T04:14:30.116Z" hostname="AT89_DESK" time="0.049">
+  <properties/>
+  <testcase name="duplicate query tokens do not create duplicate styles" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.027"/>
+  <testcase name="accent-free and uppercase query marks original Vietnamese characters" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.001"/>
+  <testcase name="reference search does not mark unrelated book and number words in verse text" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.0"/>
+  <testcase name="strict matching does not highlight a plain spelling for an accented word" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.001"/>
+  <testcase name="strict NFC query maps back to decomposed display spelling" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.001"/>
+  <testcase name="lowercase expansion maps to the single original display character" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.002"/>
+  <testcase name="overlapping literal token matches merge without extending unrelated text" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.001"/>
+  <testcase name="whole-word boundaries reject partial words and include repeated matches" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.001"/>
+  <testcase name="decomposed combining marks belong to the entire highlighted original word" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.0"/>
+  <testcase name="combining-only query token does not create an empty highlight range" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.0"/>
+  <testcase name="empty and punctuation-only queries have no text highlight" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.0"/>
+  <testcase name="literal punctuation in a whitespace token is not split into separate words" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.0"/>
+  <testcase name="offsets after supplementary Unicode use original UTF16 positions" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.004"/>
+  <testcase name="context-sensitive lowercase retains whole-string engine matching" classname="vn.ngoiloibible.core.SearchHighlightTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,10 @@
+{
+  "method": "GET",
+  "email_sent": false,
+  "checked_at_utc": "2026-10-26T02:58:04.292501+00:00",
+  "endpoint": "https://script.google.com/macros/s/AKfycbwO8fX1pBpAtTQFql4c5tHq-moYlM9VNPTer4BE_5CK2K8VNvtKUjinMteoU-EqhwOMWw/exec",
+  "status": "unavailable",
+  "http_status": 200,
+  "response_host": "script.google.com",
+  "error_type": "JSONDecodeError"
+}
